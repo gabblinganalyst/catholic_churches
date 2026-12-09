@@ -1,0 +1,29 @@
+# Catholic Churches in Mandaluyong, Metro Manila
+
+- **Last checked:** 2026-12-09
+- **Churches listed:** 10
+- **Diocese(s):** Metropolitan Archdiocese of Manila
+
+## Notes
+
+- **Hybrid verified tiers:** Church identity, type, diocese, and Plus Code location are verified from GCatholic.org; street addresses, clergy, and office contacts are enriched from official diocesan directories; parish websites, RSS feeds, and bulletins are verified live on first-party parish domains.
+- `-` means no verifiable value was published in the verified sources at the time of checking — it does not mean the church lacks that service, staff member, or account.
+
+## Churches
+
+| Name | Type | Diocese | Address | Mass schedule | Mass languages | Parish priest name | Parish priest email | Parish priest phone number | Assistant parish priest name | Assistant parish priest email | Assistant parish priest phone number | Office operating hours | Office email | Office phone number | Secretariat name | Secretariat email | Secretariat phone number | Sacristan name | Sacristan email | Sacristan phone number | URL to homepage | URL to newsletter | URL to events | URL to RSS feed | URL to Instagram | URL to TikTok | URL to YouTube | URL to Threads | URL to X | URL to WhatsApp | URL to Telegram | URL to Facebook | URL to LinkedIn | GCatholic |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Archdiocesan Shrine of Divine Mercy | Shrine | Metropolitan Archdiocese of Manila | Maysilo Circle, Boni Ave. Mandaluyong City<br>Plus Code: 7Q63H2GM+HH | - | - | Rev. Fr. Wilmer Rosario | - | - | - | - | - | - | mercydivine1223@yahoo.com | 8531-4598, 8533-1035 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | <a href="https://gcatholic.org/churches/asia-east/42998" title="GCatholic">42998</a> |
+| Chapel of the Eucharistic Lord | Chapel | Metropolitan Archdiocese of Manila | SM Megamall Mandaluyong City<br>Plus Code: 7Q63H3M5+Q2 | - | - | - | - | - | - | - | - | - | chapel.lord@gmail.com | 8638-8801 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | <a href="https://gcatholic.org/churches/asia-east/62368" title="GCatholic">62368</a> |
+| Church of Our Lady of Fatima | Parish, Church | Metropolitan Archdiocese of Manila | 4S Liko cor, Mariveles Streets Brgy. Highway Hills Mandaluyong City<br>Plus Code: 7Q63H2JW+8R | - | - | - | - | - | - | - | - | - | fatima1013@gmail.com | 8532-8400 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | <a href="https://gcatholic.org/churches/asia-east/62312" title="GCatholic">62312</a> |
+| Church of Our Lady of the Abandoned | Parish, Church | Metropolitan Archdiocese of Manila | 811 Coronado St. Hulo Mandaluyong City<br>Plus Code: 7Q63H29M+5P | - | - | - | - | - | - | - | - | - | polaparishmanda@gmail.com, polaparish@yahoo.com.ph | Tel 8531-1349, 8655-2919, Telefax 8532-7756 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | <a href="https://gcatholic.org/churches/asia-east/62320" title="GCatholic">62320</a> |
+| Church of San Felipe Neri | Parish, Church | Metropolitan Archdiocese of Manila | Boni ave. Cor. Aglipay St. Mandaluyong City<br>Plus Code: 7Q63H2PG+CG | - | - | - | - | - | - | - | - | - | sanfelipeneri_1863@yahoo.com | 8531-2931, 8534-9891 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | <a href="https://gcatholic.org/churches/asia-east/62344" title="GCatholic">62344</a> |
+| Church of San Roque | Parish, Church | Metropolitan Archdiocese of Manila | San Roque St. Barangka, Ilaya 1554 Mandaluyong City<br>Plus Code: 7Q63H2FV+3X | - | - | - | - | - | - | - | - | - | sanroquemandaluyong@yahoo.com | 8533-9929, 8531-0009 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | <a href="https://gcatholic.org/churches/asia-east/62357" title="GCatholic">62357</a> |
+| Church of St. Dominic Savio | Parish, Church | Metropolitan Archdiocese of Manila | 49 Pag asa St., Mandaluyong City<br>Plus Code: 7Q63H2RH+52 | - | - | Rev. Fr. Eduardo Hila | - | - | - | - | - | - | savioparish@gmail.com | 8903-6247, 8531-7776 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | <a href="https://gcatholic.org/churches/asia-east/62332" title="GCatholic">62332</a> |
+| Church of St. Francis of Assisi | Parish, Church | Metropolitan Archdiocese of Manila | St. Francis St. cor. Shaw blvd Wack Wack Greenhills east, Mandaluyong City<br>Plus Code: 7Q63H3H4+MP | - | - | Rev. Fr. Uldarico Camus | - | - | - | - | - | - | st_francis_manda@yahoo.oom | 8631-6359, 8631-6357 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | <a href="https://gcatholic.org/churches/asia-east/62331" title="GCatholic">62331</a> |
+| Church of the Sacred Heart of Jesus | Parish, Church | Metropolitan Archdiocese of Manila | Welfareville Compound Mandaluyong City<br>Plus Code: 7Q63H2PM+9M | - | - | Rev. Fr. Alvin Fullon | - | - | - | - | - | - | rcamshjp@gmail.com | 8531-8539, 8534-4331 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | <a href="https://gcatholic.org/churches/asia-east/62327" title="GCatholic">62327</a> |
+| Santuario de San Jose | Shrine | Metropolitan Archdiocese of Manila | Duke cor. Buffalo Sts. Greenhills East subd. Mandaluyong City<br>Plus Code: 7Q63J323+44 | - | - | Rev. Fr. Gerbert Cabaylo | - | - | - | - | - | - | santuariodesanjose@ymail.com | 8725-2044 or 8724-4139 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | <a href="https://gcatholic.org/churches/asia-east/62366" title="GCatholic">62366</a> |
+
+---
+
+[← Back to Metro Manila](README.md) · [Repository root](../../README.md)

@@ -1,0 +1,44 @@
+{
+  "ignores": [
+    {
+      "check": "P2",
+      "path": "singapore/**",
+      "reason": "Publicly published Catholic parish office emails"
+    },
+    {
+      "check": "P2",
+      "path": "philippines/**",
+      "reason": "Publicly published Catholic parish office emails"
+    },
+    {
+      "check": "P4",
+      "path": "singapore/**",
+      "reason": "Publicly published Catholic parish office phone numbers"
+    },
+    {
+      "check": "P4",
+      "path": "philippines/**",
+      "reason": "Publicly published Catholic parish office phone numbers"
+    },
+    {
+      "check": "P6",
+      "path": "singapore/README.md",
+      "reason": "Public parish phone numbers and Drive IDs trigger Luhn regex"
+    },
+    {
+      "check": "P6",
+      "path": "philippines/**",
+      "reason": "Public parish phone numbers and URLs trigger Luhn regex"
+    },
+    {
+      "check": "P8",
+      "path": "singapore/**",
+      "reason": "Public Catholic church street addresses & postal codes"
+    },
+    {
+      "check": "P8",
+      "path": "philippines/**",
+      "reason": "Public Catholic church street addresses & postal codes"
+    }
+  ]
+}

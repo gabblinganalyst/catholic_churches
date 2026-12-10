@@ -7,7 +7,7 @@ A curated, verified directory of Catholic churches organized by country and city
 | Country / Region | Churches | Last Checked |
 | --- | ---: | --- |
 | [Singapore](singapore/) | 33 | 2026-11-30 |
-| [Philippines — Metro Manila (16 cities)](philippines/metro_manila/) | 358 | 2026-12-09 |
+| [Philippines — Metro Manila (16 cities)](philippines/metro_manila/) | 358 | 2026-12-10 |
 
 ### Metro Manila Cities (16)
 

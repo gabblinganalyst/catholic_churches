@@ -1,0 +1,3215 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:archdiocese-of-nueva-segovia",
+    "slug": "archdiocese-of-nueva-segovia",
+    "country_iso2": "ph",
+    "name": "Archdiocese of Nueva Segovia",
+    "short_name": "Nueva Segovia",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "nueva-segovia",
+    "ecclesiastical_province_name": "Nueva Segovia",
+    "parent_archdiocese_slug": null,
+    "prelate": "Marlo M. Peralta, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/marlo-m-peralta-d-d/",
+    "official_website": null,
+    "social_url": "https://www.facebook.com/ArchdioceseofNuevaSegovia/",
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/nseg0",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/nseg0",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "social_url"
+        ]
+      }
+    ],
+    "aliases": [
+      "Ilocos Sur",
+      "Vigan"
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 45,
+    "parishes_url": "./data/v1/ph/parishes/archdiocese-of-nueva-segovia.json"
+  },
+  "vicariates": [],
+  "parish_count": 45,
+  "parishes": [
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-louis",
+      "slug": "church-of-st-louis",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Louis",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Alangan",
+        "region": "National Capital Region",
+        "formatted": "Alangan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/71605"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/71605",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:monastery-of-christ-of-the-desert",
+      "slug": "monastery-of-christ-of-the-desert",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Monastery of Christ of the Desert",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Monastery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Alangan",
+        "region": "National Capital Region",
+        "formatted": "Alangan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/71604"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/71604",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-our-lady-of-lourdes",
+      "slug": "church-of-our-lady-of-lourdes",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Alilem",
+        "region": "National Capital Region",
+        "formatted": "Alilem, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58998"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58998",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:immaculate-conception-minor-seminary",
+      "slug": "immaculate-conception-minor-seminary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Immaculate Conception Minor Seminary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ayusan Sur",
+        "region": "National Capital Region",
+        "formatted": "Ayusan Sur, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59011"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59011",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-our-lady-of-lourdes-banayoyo",
+      "slug": "church-of-our-lady-of-lourdes-banayoyo",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Banayoyo",
+        "region": "National Capital Region",
+        "formatted": "Banayoyo, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59002"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59002",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-augustine",
+      "slug": "church-of-st-augustine",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Augustine",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish, Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bantay",
+        "region": "National Capital Region",
+        "formatted": "Bantay, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58974"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58974",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-the-most-holy-name-of-jesus",
+      "slug": "church-of-the-most-holy-name-of-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Most Holy Name of Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Burgos",
+        "region": "National Capital Region",
+        "formatted": "Burgos, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58989"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58989",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-mark-the-evangelist",
+      "slug": "church-of-st-mark-the-evangelist",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Mark the Evangelist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cabugao",
+        "region": "National Capital Region",
+        "formatted": "Cabugao, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58981"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58981",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-john-of-sahagun",
+      "slug": "church-of-st-john-of-sahagun",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. John of Sahagun",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Candon",
+        "region": "National Capital Region",
+        "formatted": "Candon, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59000"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59000",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-our-lady-of-hope",
+      "slug": "church-of-our-lady-of-hope",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Hope",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caoayan",
+        "region": "National Capital Region",
+        "formatted": "Caoayan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58977"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58977",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-the-holy-child-of-prague",
+      "slug": "church-of-the-holy-child-of-prague",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Child of Prague",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cervantes",
+        "region": "National Capital Region",
+        "formatted": "Cervantes, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58997"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58997",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-our-lady-of-lourdes-del-pilar",
+      "slug": "church-of-our-lady-of-lourdes-del-pilar",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Del Pilar",
+        "region": "National Capital Region",
+        "formatted": "Del Pilar, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59008"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59008",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-the-sacred-heart-of-jesus",
+      "slug": "church-of-the-sacred-heart-of-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart of Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Galimuyod",
+        "region": "National Capital Region",
+        "formatted": "Galimuyod, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59006"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59006",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-our-lady-of-fatima",
+      "slug": "church-of-our-lady-of-fatima",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lidlidda",
+        "region": "National Capital Region",
+        "formatted": "Lidlidda, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59003"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59003",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-francis-xavier",
+      "slug": "church-of-st-francis-xavier",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lungog",
+        "region": "National Capital Region",
+        "formatted": "Lungog, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58986"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58986",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-william-the-hermit",
+      "slug": "church-of-st-william-the-hermit",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. William the Hermit",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Magsingal",
+        "region": "National Capital Region",
+        "formatted": "Magsingal, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58984"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58984",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nagbukel",
+        "region": "National Capital Region",
+        "formatted": "Nagbukel, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58988"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58988",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-lucy",
+      "slug": "church-of-st-lucy",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Lucy",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Narvacan",
+        "region": "National Capital Region",
+        "formatted": "Narvacan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58987"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58987",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-christ-the-king",
+      "slug": "church-of-christ-the-king",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Christ the King",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Paing",
+        "region": "National Capital Region",
+        "formatted": "Paing, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58978"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58978",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-lorenzo-ruiz",
+      "slug": "church-of-st-lorenzo-ruiz",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Lorenzo Ruiz",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Puro",
+        "region": "National Capital Region",
+        "formatted": "Puro, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58979"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58979",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quirino",
+        "region": "National Capital Region",
+        "formatted": "Quirino, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58996"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58996",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-joseph-salcedo",
+      "slug": "church-of-st-joseph-salcedo",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Salcedo",
+        "region": "National Capital Region",
+        "formatted": "Salcedo, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59007"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59007",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-michael-the-archangel",
+      "slug": "church-of-st-michael-the-archangel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Michael the Archangel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Emilio",
+        "region": "National Capital Region",
+        "formatted": "San Emilio, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59004"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59004",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-stephen-protomartyr",
+      "slug": "church-of-st-stephen-protomartyr",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Stephen Protomartyr",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Esteban",
+        "region": "National Capital Region",
+        "formatted": "San Esteban, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58990"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58990",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-ildephonse",
+      "slug": "church-of-st-ildephonse",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Ildephonse",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Ildefonso",
+        "region": "National Capital Region",
+        "formatted": "San Ildefonso, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58973"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58973",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-isidore-the-farmer",
+      "slug": "church-of-st-isidore-the-farmer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Isidore the Farmer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Isidro",
+        "region": "National Capital Region",
+        "formatted": "San Isidro, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58983"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58983",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-john-the-baptist",
+      "slug": "church-of-st-john-the-baptist",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. John the Baptist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Juan",
+        "region": "National Capital Region",
+        "formatted": "San Juan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58982"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58982",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-vincent-ferrer",
+      "slug": "church-of-st-vincent-ferrer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Vincent Ferrer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Vicente",
+        "region": "National Capital Region",
+        "formatted": "San Vicente, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58975"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58975",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-catherine-of-alexandria-santa",
+      "slug": "church-of-st-catherine-of-alexandria-santa",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Catherine of Alexandria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Santa",
+        "region": "National Capital Region",
+        "formatted": "Santa, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58985"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58985",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-catherine-of-alexandria",
+      "slug": "church-of-st-catherine-of-alexandria",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Catherine of Alexandria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Santa Catalina",
+        "region": "National Capital Region",
+        "formatted": "Santa Catalina, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58976"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58976",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-joseph-the-worker",
+      "slug": "church-of-st-joseph-the-worker",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph the Worker",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Santa Cruz",
+        "region": "National Capital Region",
+        "formatted": "Santa Cruz, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58991"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58991",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-the-immaculate-conception-santa-cruz",
+      "slug": "church-of-the-immaculate-conception-santa-cruz",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Santa Cruz",
+        "region": "National Capital Region",
+        "formatted": "Santa Cruz, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58992"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58992",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:archdiocesan-shrine-of-st-lucy",
+      "slug": "archdiocesan-shrine-of-st-lucy",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Archdiocesan Shrine of St. Lucy",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish, Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Santa Lucia",
+        "region": "National Capital Region",
+        "formatted": "Santa Lucia, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59010"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59010",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:basilica-of-our-lady-of-the-assumption",
+      "slug": "basilica-of-our-lady-of-the-assumption",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Basilica of Our Lady of the Assumption",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Pro-Cathedral, Minor Basilica, Diocesan Shrine, World Heritage Site, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Santa Maria",
+        "region": "National Capital Region",
+        "formatted": "Santa Maria, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/4152"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/4152",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-james-the-greater",
+      "slug": "church-of-st-james-the-greater",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. James the Greater",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Santiago",
+        "region": "National Capital Region",
+        "formatted": "Santiago, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59001"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59001",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-dominic-of-guzman",
+      "slug": "church-of-st-dominic-of-guzman",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Dominic of Guzman",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Santo Domingo",
+        "region": "National Capital Region",
+        "formatted": "Santo Domingo, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58972"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58972",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-our-lady-of-guadalupe",
+      "slug": "church-of-our-lady-of-guadalupe",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Guadalupe",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sevilla",
+        "region": "National Capital Region",
+        "formatted": "Sevilla, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58993"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58993",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-joseph-the-worker-sigay",
+      "slug": "church-of-st-joseph-the-worker-sigay",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph the Worker",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sigay",
+        "region": "National Capital Region",
+        "formatted": "Sigay, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59009"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59009",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:basilica-of-st-nicolas-of-tolentino",
+      "slug": "basilica-of-st-nicolas-of-tolentino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Basilica of St. Nicolas of Tolentino",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Minor Basilica, Shrine, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sinait",
+        "region": "National Capital Region",
+        "formatted": "Sinait, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/6591"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/6591",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:chapel-of-santo-cristo-milagroso",
+      "slug": "chapel-of-santo-cristo-milagroso",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of Santo Cristo Milagroso",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sinait",
+        "region": "National Capital Region",
+        "formatted": "Sinait, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/148787"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/148787",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-anthony-of-padua",
+      "slug": "church-of-st-anthony-of-padua",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Anthony of Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sugpon",
+        "region": "National Capital Region",
+        "formatted": "Sugpon, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58999"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58999",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-st-andrew-the-apostle",
+      "slug": "church-of-st-andrew-the-apostle",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Andrew the Apostle",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Suyo",
+        "region": "National Capital Region",
+        "formatted": "Suyo, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58994"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58994",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-conversion-of-st-augustine",
+      "slug": "church-of-conversion-of-st-augustine",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Conversion of St. Augustine",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tagudin",
+        "region": "National Capital Region",
+        "formatted": "Tagudin, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/58995"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/58995",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:church-of-our-lady-help-of-christians",
+      "slug": "church-of-our-lady-help-of-christians",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Help of Christians",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Talogtog",
+        "region": "National Capital Region",
+        "formatted": "Talogtog, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59005"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59005",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia:metropolitan-cathedral-of-the-conversion-of-st-paul-the-apostle",
+      "slug": "metropolitan-cathedral-of-the-conversion-of-st-paul-the-apostle",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "archdiocese-of-nueva-segovia",
+      "jurisdiction_name": "Archdiocese of Nueva Segovia",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Metropolitan Cathedral of the Conversion of St. Paul the Apostle",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, World Heritage Site, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Vigan City",
+        "region": "National Capital Region",
+        "formatted": "Vigan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/1756"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/1756",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

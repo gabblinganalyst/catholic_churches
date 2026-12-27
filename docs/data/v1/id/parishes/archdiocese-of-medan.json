@@ -1,0 +1,5150 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "id",
+  "jurisdiction": {
+    "id": "id:archdiocese-of-medan",
+    "slug": "archdiocese-of-medan",
+    "country_iso2": "id",
+    "name": "Archdiocese of Medan",
+    "short_name": "Medan",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Medan",
+    "ecclesiastical_province_slug": "medan",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/meda0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/meda0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 73,
+    "parishes_url": "./data/v1/id/parishes/archdiocese-of-medan.json"
+  },
+  "vicariates": [],
+  "parish_count": 73,
+  "parishes": [
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-pius-x",
+      "slug": "gereja-santo-pius-x",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Pius X",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Aek Kanopan",
+        "region": "Sumatera Utara",
+        "formatted": "Aek Kanopan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76303"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76303",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-fransiskus-dari-asisi",
+      "slug": "gereja-santo-fransiskus-dari-asisi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus dari Asisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Aek Nabara",
+        "region": "Sumatera Utara",
+        "formatted": "Aek Nabara, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117632"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117632",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-petrus",
+      "slug": "gereja-santo-petrus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Peter",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Asir-asir Asia",
+        "region": "Aceh",
+        "formatted": "Asir-asir Asia, Aceh, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117645"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117645",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-yosef",
+      "slug": "gereja-santo-yosef",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yosef",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Balige",
+        "region": "Sumatera Utara",
+        "formatted": "Balige, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117636"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117636",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-hati-maha-kudus-yesus",
+      "slug": "gereja-hati-maha-kudus-yesus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Hati Maha Kudus Yesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Banda Aceh",
+        "region": "Aceh",
+        "formatted": "Banda Aceh, Aceh, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76301"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76301",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-sang-penebus",
+      "slug": "gereja-sang-penebus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Sang Penebus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bandar Baru",
+        "region": "Sumatera Utara",
+        "formatted": "Bandar Baru, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117612"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117612",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santa-agatha",
+      "slug": "gereja-santa-agatha",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Agatha",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Agatha",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Batang Kuis",
+        "region": "Sumatera Utara",
+        "formatted": "Batang Kuis, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117595"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117595",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-fransiskus-assisi",
+      "slug": "gereja-santo-fransiskus-assisi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Berastagi",
+        "region": "Sumatera Utara",
+        "formatted": "Berastagi, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117608"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117608",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-bunda-pertolongan-abadi",
+      "slug": "gereja-bunda-pertolongan-abadi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Bunda Pertolongan Abadi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Binjai",
+        "region": "Sumatera Utara",
+        "formatted": "Binjai, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117603"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117603",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:patung-yesus-kristus",
+      "slug": "patung-yesus-kristus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Patung Yesus Kristus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bukit Sibea-bea",
+        "region": "Sumatera Utara",
+        "formatted": "Bukit Sibea-bea, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/140617"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/140617",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-petrus-rasul",
+      "slug": "gereja-santo-petrus-rasul",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus Rasul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cinta Damai",
+        "region": "Sumatera Utara",
+        "formatted": "Cinta Damai, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117628"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117628",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-yosep",
+      "slug": "gereja-santo-yosep",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yosep",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Deli Tua",
+        "region": "Sumatera Utara",
+        "formatted": "Deli Tua, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117593"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117593",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-paskalis",
+      "slug": "gereja-santo-paskalis",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paskalis",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Pascal",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Diski",
+        "region": "Sumatera Utara",
+        "formatted": "Diski, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117605"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117605",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-fidelis",
+      "slug": "gereja-santo-fidelis",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fidelis",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dolok Sanggul",
+        "region": "Sumatera Utara",
+        "formatted": "Dolok Sanggul, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76304"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76304",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santa-perawan-maria-diangkat-ke-surga",
+      "slug": "gereja-santa-perawan-maria-diangkat-ke-surga",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Perawan Maria diangkat ke Surga",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kabanjahe",
+        "region": "Sumatera Utara",
+        "formatted": "Kabanjahe, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76300"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76300",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-petrus-dan-paulus",
+      "slug": "gereja-santo-petrus-dan-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus dan Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kabanjahe",
+        "region": "Sumatera Utara",
+        "formatted": "Kabanjahe, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117607"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117607",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-sakramen-mahakudus",
+      "slug": "gereja-sakramen-mahakudus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Sakramen Mahakudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kisaran",
+        "region": "Sumatera Utara",
+        "formatted": "Kisaran, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117629"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117629",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santa-maria",
+      "slug": "gereja-santa-maria",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Mary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuta Ateueh",
+        "region": "Aceh",
+        "formatted": "Kuta Ateueh, Aceh, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117644"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117644",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-damian",
+      "slug": "gereja-santo-damian",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Damian",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lau Baleng",
+        "region": "Sumatera Utara",
+        "formatted": "Lau Baleng, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117609"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117609",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-yosef-lawe-desky",
+      "slug": "gereja-santo-yosef-lawe-desky",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yosef",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lawe Desky",
+        "region": "Aceh",
+        "formatted": "Lawe Desky, Aceh, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117614"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117614",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-mikael",
+      "slug": "gereja-santo-mikael",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Mikael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Michael",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lhokseumawe",
+        "region": "Aceh",
+        "formatted": "Lhokseumawe, Aceh, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117646"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117646",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-koenraad-parzham",
+      "slug": "gereja-santo-koenraad-parzham",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Koenraad Parzham",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lintongnihuta",
+        "region": "Sumatera Utara",
+        "formatted": "Lintongnihuta, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117635"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117635",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-gembala-baik",
+      "slug": "gereja-gembala-baik",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Gembala Baik",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lubuk Pakam",
+        "region": "Sumatera Utara",
+        "formatted": "Lubuk Pakam, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117594"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117594",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-kristus-raja",
+      "slug": "gereja-kristus-raja",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Raja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan",
+        "region": "Sumatera Utara",
+        "formatted": "Medan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76295"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76295",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-antonius",
+      "slug": "gereja-santo-antonius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Antonius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan",
+        "region": "Sumatera Utara",
+        "formatted": "Medan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76299"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76299",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-konrad",
+      "slug": "gereja-santo-konrad",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Konrad",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan",
+        "region": "Sumatera Utara",
+        "formatted": "Medan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76297"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76297",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-paulus",
+      "slug": "gereja-santo-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan",
+        "region": "Sumatera Utara",
+        "formatted": "Medan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76294"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76294",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-petrus-medan",
+      "slug": "gereja-santo-petrus-medan",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan",
+        "region": "Sumatera Utara",
+        "formatted": "Medan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76293"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76293",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-yohanes-penginjil",
+      "slug": "gereja-santo-yohanes-penginjil",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Penginjil",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan",
+        "region": "Sumatera Utara",
+        "formatted": "Medan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76296"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76296",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-yosef-medan",
+      "slug": "gereja-santo-yosef-medan",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yosef",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan",
+        "region": "Sumatera Utara",
+        "formatted": "Medan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76298"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76298",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:graha-maria-annai-velangkanni",
+      "slug": "graha-maria-annai-velangkanni",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Graha Maria Annai Velangkanni",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan",
+        "region": "Sumatera Utara",
+        "formatted": "Medan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110912"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110912",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:katedral-santa-perawan-maria-yang-dikandung-tanpa-noda",
+      "slug": "katedral-santa-perawan-maria-yang-dikandung-tanpa-noda",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Katedral Santa Perawan Maria yang Dikandung Tanpa Noda",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan",
+        "region": "Sumatera Utara",
+        "formatted": "Medan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3538"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3538",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-padre-pio",
+      "slug": "gereja-padre-pio",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Padre Pio",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan Helvetia",
+        "region": "Sumatera Utara",
+        "formatted": "Medan Helvetia, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117601"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117601",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-fransiskus-dari-assisi",
+      "slug": "gereja-santo-fransiskus-dari-assisi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus dari Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan Padang Bulan",
+        "region": "Sumatera Utara",
+        "formatted": "Medan Padang Bulan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117599"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117599",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-maria-ratu-rosari",
+      "slug": "gereja-santo-maria-ratu-rosari",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Maria Ratu Rosari",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Medan Tanjung Selamat",
+        "region": "Sumatera Utara",
+        "formatted": "Medan Tanjung Selamat, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117600"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117600",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-paulus-onan-runggu",
+      "slug": "gereja-santo-paulus-onan-runggu",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Onan Runggu",
+        "region": "Sumatera Utara",
+        "formatted": "Onan Runggu, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117641"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117641",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-yohanes-pembaptis",
+      "slug": "gereja-santo-yohanes-pembaptis",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Pembaptis",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pakkat",
+        "region": "Sumatera Utara",
+        "formatted": "Pakkat, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117634"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117634",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-fransiskus-assisi-palipi",
+      "slug": "gereja-santo-fransiskus-assisi-palipi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Palipi",
+        "region": "Sumatera Utara",
+        "formatted": "Palipi, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117642"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117642",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-paulus-pangkalan-brandan",
+      "slug": "gereja-santo-paulus-pangkalan-brandan",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pangkalan Brandan",
+        "region": "Sumatera Utara",
+        "formatted": "Pangkalan Brandan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117606"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117606",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-mikael-pangururan",
+      "slug": "gereja-santo-mikael-pangururan",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Mikael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pangururan",
+        "region": "Sumatera Utara",
+        "formatted": "Pangururan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76305"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76305",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-fidelis-parapat",
+      "slug": "gereja-santo-fidelis-parapat",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fidelis",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Parapat",
+        "region": "Sumatera Utara",
+        "formatted": "Parapat, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117624"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117624",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santa-lusia",
+      "slug": "gereja-santa-lusia",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Lusia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Parlilitan",
+        "region": "Sumatera Utara",
+        "formatted": "Parlilitan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117633"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117633",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-petrus-dan-paulus-parongil",
+      "slug": "gereja-santo-petrus-dan-paulus-parongil",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus dan Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Parongil",
+        "region": "Sumatera Utara",
+        "formatted": "Parongil, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117618"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117618",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-yoseph",
+      "slug": "gereja-santo-yoseph",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yoseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Parsoburan",
+        "region": "Sumatera Utara",
+        "formatted": "Parsoburan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117637"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117637",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-stefanus-martir",
+      "slug": "gereja-santo-stefanus-martir",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Stefanus Martir",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pematang Raya",
+        "region": "Sumatera Utara",
+        "formatted": "Pematang Raya, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117625"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117625",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-fransiskus-asisi",
+      "slug": "gereja-santo-fransiskus-asisi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Asisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pematang Siantar",
+        "region": "Sumatera Utara",
+        "formatted": "Pematang Siantar, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117622"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117622",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-joseph",
+      "slug": "gereja-santo-joseph",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pematang Siantar",
+        "region": "Sumatera Utara",
+        "formatted": "Pematang Siantar, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117621"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117621",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-laurentius-a-brindisi",
+      "slug": "gereja-santo-laurentius-a-brindisi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Laurentius a Brindisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pematang Siantar",
+        "region": "Sumatera Utara",
+        "formatted": "Pematang Siantar, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/76302"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/76302",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-petrus-dan-paulus-pematang-siantar",
+      "slug": "gereja-santo-petrus-dan-paulus-pematang-siantar",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus dan Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pematang Siantar",
+        "region": "Sumatera Utara",
+        "formatted": "Pematang Siantar, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117620"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117620",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:seminari-menengah-christus-sacerdos",
+      "slug": "seminari-menengah-christus-sacerdos",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminari Menengah Christus Sacerdos",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pematang Siantar",
+        "region": "Sumatera Utara",
+        "formatted": "Pematang Siantar, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150527"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150527",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-kristus-raja-perdagangan",
+      "slug": "gereja-kristus-raja-perdagangan",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Raja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Perdagangan",
+        "region": "Sumatera Utara",
+        "formatted": "Perdagangan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117623"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117623",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-petrus-rasul-rantau-parapat",
+      "slug": "gereja-santo-petrus-rasul-rantau-parapat",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus Rasul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rantau Parapat",
+        "region": "Sumatera Utara",
+        "formatted": "Rantau Parapat, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117631"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117631",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gua-maria-bunda-pertolongan-abadi",
+      "slug": "gua-maria-bunda-pertolongan-abadi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gua Maria Bunda Pertolongan Abadi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rantau Prapat",
+        "region": "Sumatera Utara",
+        "formatted": "Rantau Prapat, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/152216"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/152216",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santa-lusia-salak",
+      "slug": "gereja-santa-lusia-salak",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Lusia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Salak",
+        "region": "Sumatera Utara",
+        "formatted": "Salak, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117619"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117619",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-fransiskus-dari-asisi-saribudolok",
+      "slug": "gereja-santo-fransiskus-dari-asisi-saribudolok",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus dari Asisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Saribudolok",
+        "region": "Sumatera Utara",
+        "formatted": "Saribudolok, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117613"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117613",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-agustinus",
+      "slug": "gereja-santo-agustinus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Agustinus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sei Rampah",
+        "region": "Sumatera Utara",
+        "formatted": "Sei Rampah, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117597"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117597",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-kristoforus",
+      "slug": "gereja-santo-kristoforus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Kristoforus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Siborongborong",
+        "region": "Sumatera Utara",
+        "formatted": "Siborongborong, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117638"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117638",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santa-maria-pertolongan-orang-kristen",
+      "slug": "gereja-santa-maria-pertolongan-orang-kristen",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria Pertolongan Orang Kristen",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sidikalang",
+        "region": "Sumatera Utara",
+        "formatted": "Sidikalang, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117615"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117615",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-fransiskus-xaverius",
+      "slug": "gereja-santo-fransiskus-xaverius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Xaverius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Francis Xavier",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Simalingkar B",
+        "region": "Sumatera Utara",
+        "formatted": "Simalingkar B, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117602"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117602",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:seminari-tor-interdiosesan-regio-sumatera-santo-markus",
+      "slug": "seminari-tor-interdiosesan-regio-sumatera-santo-markus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminari TOR Interdiosesan Regio Sumatera Santo Markus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sinaksak",
+        "region": "Sumatera Utara",
+        "formatted": "Sinaksak, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150528"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150528",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-beato-dionysius",
+      "slug": "gereja-beato-dionysius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Beato Dionysius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sumbul",
+        "region": "Sumatera Utara",
+        "formatted": "Sumbul, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117617"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117617",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-kristus-raja-tanah-jawa",
+      "slug": "gereja-kristus-raja-tanah-jawa",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Raja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tanah Jawa",
+        "region": "Sumatera Utara",
+        "formatted": "Tanah Jawa, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117626"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117626",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-mikael-tanjungbalai",
+      "slug": "gereja-santo-mikael-tanjungbalai",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Mikael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tanjungbalai",
+        "region": "Sumatera Utara",
+        "formatted": "Tanjungbalai, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117630"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117630",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santa-maria-tarutung",
+      "slug": "gereja-santa-maria-tarutung",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tarutung",
+        "region": "Sumatera Utara",
+        "formatted": "Tarutung, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117639"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117639",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-joseph-tebing-tinggi",
+      "slug": "gereja-santo-joseph-tebing-tinggi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tebing Tinggi",
+        "region": "Sumatera Utara",
+        "formatted": "Tebing Tinggi, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117598"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117598",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-antonius-padua",
+      "slug": "gereja-santo-antonius-padua",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Antonius Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tiga Dolok",
+        "region": "Sumatera Utara",
+        "formatted": "Tiga Dolok, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117627"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117627",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santa-katarina",
+      "slug": "gereja-santa-katarina",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Katarina",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Catherine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tiga Juhar",
+        "region": "Sumatera Utara",
+        "formatted": "Tiga Juhar, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117596"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117596",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santa-monika",
+      "slug": "gereja-santa-monika",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Monika",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Monica",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tiga Nderket",
+        "region": "Sumatera Utara",
+        "formatted": "Tiga Nderket, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117611"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117611",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-fransiskus-assisi-tigabinanga",
+      "slug": "gereja-santo-fransiskus-assisi-tigabinanga",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tigabinanga",
+        "region": "Sumatera Utara",
+        "formatted": "Tigabinanga, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117610"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117610",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-maria-dari-gunung-karmel",
+      "slug": "gereja-maria-dari-gunung-karmel",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Maria dari Gunung Karmel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tigalingga",
+        "region": "Sumatera Utara",
+        "formatted": "Tigalingga, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117616"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117616",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-antonio-mario-claret",
+      "slug": "gereja-santo-antonio-mario-claret",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Antonio Mario Claret",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tomok Simanindo",
+        "region": "Sumatera Utara",
+        "formatted": "Tomok Simanindo, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117640"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117640",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-yohanes-paulus-ii",
+      "slug": "gereja-santo-yohanes-paulus-ii",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Paulus II",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tuntungan",
+        "region": "Sumatera Utara",
+        "formatted": "Tuntungan, Sumatera Utara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117604"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117604",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-medan:gereja-santo-antonius-padua-ujong-baroh",
+      "slug": "gereja-santo-antonius-padua-ujong-baroh",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-medan",
+      "jurisdiction_name": "Archdiocese of Medan",
+      "ecclesiastical_province_slug": "medan",
+      "ecclesiastical_province_name": "Medan",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Antonius Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Anthony of Padua",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ujong Baroh",
+        "region": "Aceh",
+        "formatted": "Ujong Baroh, Aceh, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117643"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117643",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

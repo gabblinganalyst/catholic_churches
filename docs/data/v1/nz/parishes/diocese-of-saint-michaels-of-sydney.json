@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "nz",
+  "jurisdiction": {
+    "id": "nz:diocese-of-saint-michaels-of-sydney",
+    "slug": "diocese-of-saint-michaels-of-sydney",
+    "country_iso2": "nz",
+    "name": "Diocese of Saint Michael’s of Sydney",
+    "short_name": "Saint Michael’s of Sydney",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Greek-Melkite",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zmic0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/zmic0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/nz/parishes/diocese-of-saint-michaels-of-sydney.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

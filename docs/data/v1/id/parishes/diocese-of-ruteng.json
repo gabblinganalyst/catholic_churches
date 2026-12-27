@@ -1,0 +1,4450 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "id",
+  "jurisdiction": {
+    "id": "id:diocese-of-ruteng",
+    "slug": "diocese-of-ruteng",
+    "country_iso2": "id",
+    "name": "Diocese of Ruteng",
+    "short_name": "Ruteng",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Ende",
+    "ecclesiastical_province_slug": "ende",
+    "parent_archdiocese_slug": "archdiocese-of-ende",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/rute0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/rute0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 63,
+    "parishes_url": "./data/v1/id/parishes/diocese-of-ruteng.json"
+  },
+  "vicariates": [],
+  "parish_count": 63,
+  "parishes": [
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-antonius-padua",
+      "slug": "gereja-santo-antonius-padua",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Antonius Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bea Mese",
+        "region": "National Capital Region",
+        "formatted": "Bea Mese, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136627"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136627",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-damian",
+      "slug": "gereja-santo-damian",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Damian",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bea Muring",
+        "region": "National Capital Region",
+        "formatted": "Bea Muring, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136635"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136635",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-mikhael",
+      "slug": "gereja-santo-mikhael",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Mikhael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Beanio",
+        "region": "National Capital Region",
+        "formatted": "Beanio, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77546"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77546",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-yusup",
+      "slug": "gereja-santo-yusup",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yusup",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Benteng Jawa",
+        "region": "National Capital Region",
+        "formatted": "Benteng Jawa, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77547"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77547",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-antonius",
+      "slug": "gereja-santo-antonius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Antonius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Beokina",
+        "region": "National Capital Region",
+        "formatted": "Beokina, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136567"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136567",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-gregorius",
+      "slug": "gereja-santo-gregorius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Gregorius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Borong",
+        "region": "National Capital Region",
+        "formatted": "Borong, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136589"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136589",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santa-maria-dari-fatima",
+      "slug": "gereja-santa-maria-dari-fatima",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria dari Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cancar",
+        "region": "National Capital Region",
+        "formatted": "Cancar, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77559"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77559",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-leonardo-porto-mauritio",
+      "slug": "gereja-santo-leonardo-porto-mauritio",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Leonardo Porto Mauritio",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Leonard of Port Maurice",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Carep",
+        "region": "National Capital Region",
+        "formatted": "Carep, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77557"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77557",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-vitalis",
+      "slug": "gereja-santo-vitalis",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Vitalis",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cewonikit",
+        "region": "National Capital Region",
+        "formatted": "Cewonikit, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136568"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136568",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-petrus",
+      "slug": "gereja-santo-petrus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Colol",
+        "region": "National Capital Region",
+        "formatted": "Colol, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136590"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136590",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-petrus-dan-paulus",
+      "slug": "gereja-santo-petrus-dan-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus dan Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dampek",
+        "region": "National Capital Region",
+        "formatted": "Dampek, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136630"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136630",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-petrus-dan-paulus-denge",
+      "slug": "gereja-santo-petrus-dan-paulus-denge",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus dan Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Denge",
+        "region": "National Capital Region",
+        "formatted": "Denge, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136569"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136569",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-nikolaus",
+      "slug": "gereja-santo-nikolaus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Nikolaus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Golo Dukal",
+        "region": "National Capital Region",
+        "formatted": "Golo Dukal, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136570"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136570",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-stefanus",
+      "slug": "gereja-santo-stefanus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Stefanus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Iteng",
+        "region": "National Capital Region",
+        "formatted": "Iteng, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136571"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136571",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-hieronimus-emilianus",
+      "slug": "gereja-santo-hieronimus-emilianus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Hieronimus Emilianus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Jerome Emiliani",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jawang",
+        "region": "National Capital Region",
+        "formatted": "Jawang, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136588"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136588",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-ekaristi-kudus",
+      "slug": "gereja-ekaristi-kudus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Ekaristi Kudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ka Redong",
+        "region": "National Capital Region",
+        "formatted": "Ka Redong, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136572"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136572",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-fransiskus-asisi",
+      "slug": "gereja-santo-fransiskus-asisi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Asisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Karot",
+        "region": "National Capital Region",
+        "formatted": "Karot, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136573"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136573",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-yosef",
+      "slug": "gereja-santo-yosef",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yosef",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kisol",
+        "region": "National Capital Region",
+        "formatted": "Kisol, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136591"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136591",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-mikhael-kumba",
+      "slug": "gereja-santo-mikhael-kumba",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Mikhael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kumba",
+        "region": "National Capital Region",
+        "formatted": "Kumba, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77558"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77558",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-klaus",
+      "slug": "gereja-santo-klaus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Klaus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuwu",
+        "region": "National Capital Region",
+        "formatted": "Kuwu, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136574"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136574",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-pio",
+      "slug": "gereja-santo-pio",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Pio",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Langke Majok",
+        "region": "National Capital Region",
+        "formatted": "Langke Majok, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136575"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136575",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santa-maria-pembantu-abadi",
+      "slug": "gereja-santa-maria-pembantu-abadi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria Pembantu Abadi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lawir",
+        "region": "National Capital Region",
+        "formatted": "Lawir, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136592"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136592",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-kelemens-hofbauer",
+      "slug": "gereja-santo-kelemens-hofbauer",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Kelemens Hofbauer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lempang Paji",
+        "region": "National Capital Region",
+        "formatted": "Lempang Paji, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136633"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136633",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santa-theresia-dari-kanak-kanak-yesus",
+      "slug": "gereja-santa-theresia-dari-kanak-kanak-yesus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Theresia dari Kanak-kanak Yesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lengko Ajang",
+        "region": "National Capital Region",
+        "formatted": "Lengko Ajang, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77549"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77549",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-yohanes-pemandi",
+      "slug": "gereja-santo-yohanes-pemandi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Pemandi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lengko Elar",
+        "region": "National Capital Region",
+        "formatted": "Lengko Elar, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136634"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136634",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-fransiskus-xaverius",
+      "slug": "gereja-santo-fransiskus-xaverius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Xaverius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Loce",
+        "region": "National Capital Region",
+        "formatted": "Loce, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77544"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77544",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-salib-suci",
+      "slug": "gereja-salib-suci",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Salib Suci",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mamba",
+        "region": "National Capital Region",
+        "formatted": "Mamba, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136593"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136593",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-paulus",
+      "slug": "gereja-santo-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mano",
+        "region": "National Capital Region",
+        "formatted": "Mano, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136594"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136594",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santa-theresia-dari-kalkuta",
+      "slug": "gereja-santa-theresia-dari-kalkuta",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Theresia dari Kalkuta",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mbata",
+        "region": "National Capital Region",
+        "formatted": "Mbata, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136595"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136595",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-kristus-raja",
+      "slug": "gereja-kristus-raja",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Raja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mbaumuku",
+        "region": "National Capital Region",
+        "formatted": "Mbaumuku, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136576"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136576",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-antonius-mbeling",
+      "slug": "gereja-santo-antonius-mbeling",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Antonius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mbeling",
+        "region": "National Capital Region",
+        "formatted": "Mbeling, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136596"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136596",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-karolus",
+      "slug": "gereja-santo-karolus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Karolus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Charles",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Meda",
+        "region": "National Capital Region",
+        "formatted": "Meda, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77545"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77545",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-agustinus",
+      "slug": "gereja-santo-agustinus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Agustinus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mok",
+        "region": "National Capital Region",
+        "formatted": "Mok, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136597"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136597",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-ambrosius",
+      "slug": "gereja-santo-ambrosius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Ambrosius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mombok",
+        "region": "National Capital Region",
+        "formatted": "Mombok, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136636"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136636",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-pius-x",
+      "slug": "gereja-santo-pius-x",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Pius X",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mukun",
+        "region": "National Capital Region",
+        "formatted": "Mukun, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136598"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136598",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-wilhelmus",
+      "slug": "gereja-santo-wilhelmus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Wilhelmus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nangalanang",
+        "region": "National Capital Region",
+        "formatted": "Nangalanang, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136599"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136599",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-hati-yesus-amat-kudus",
+      "slug": "gereja-hati-yesus-amat-kudus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Hati Yesus Amat Kudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nanu",
+        "region": "National Capital Region",
+        "formatted": "Nanu, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136577"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136577",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santa-maria-bunda-segala-bangsa",
+      "slug": "gereja-santa-maria-bunda-segala-bangsa",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria Bunda Segala Bangsa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Narang",
+        "region": "National Capital Region",
+        "formatted": "Narang, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136578"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136578",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-wihelmus",
+      "slug": "gereja-santo-wihelmus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Wihelmus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ngkor",
+        "region": "National Capital Region",
+        "formatted": "Ngkor, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136579"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136579",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-kristus-raja-pagal",
+      "slug": "gereja-kristus-raja-pagal",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Raja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pagal",
+        "region": "National Capital Region",
+        "formatted": "Pagal, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136626"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136626",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-monfort",
+      "slug": "gereja-santo-monfort",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Monfort",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Poco",
+        "region": "National Capital Region",
+        "formatted": "Poco, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136580"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136580",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-fransiskus-xaverius-poka",
+      "slug": "gereja-santo-fransiskus-xaverius-poka",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Xaverius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Poka",
+        "region": "National Capital Region",
+        "formatted": "Poka, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136581"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136581",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-arnoldus-jansen",
+      "slug": "gereja-santo-arnoldus-jansen",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Arnoldus Jansen",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ponggeok",
+        "region": "National Capital Region",
+        "formatted": "Ponggeok, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136582"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136582",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-hati-maha-kudus-tuhan-yesus",
+      "slug": "gereja-hati-maha-kudus-tuhan-yesus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Hati Maha Kudus Tuhan Yesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pota",
+        "region": "National Capital Region",
+        "formatted": "Pota, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136631"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136631",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santa-perawan-maria-diangkat-ke-surga",
+      "slug": "gereja-santa-perawan-maria-diangkat-ke-surga",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Perawan Maria Diangkat ke Surga",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rejeng",
+        "region": "National Capital Region",
+        "formatted": "Rejeng, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136583"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136583",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santa-maria-ratu-rosario-tersuci",
+      "slug": "gereja-santa-maria-ratu-rosario-tersuci",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria Ratu Rosario Tersuci",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Reo",
+        "region": "National Capital Region",
+        "formatted": "Reo, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77543"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77543",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-thomas-morus",
+      "slug": "gereja-santo-thomas-morus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Thomas Morus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Robek",
+        "region": "National Capital Region",
+        "formatted": "Robek, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136628"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136628",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-roh-kudus",
+      "slug": "gereja-roh-kudus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Roh Kudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rua",
+        "region": "National Capital Region",
+        "formatted": "Rua, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136584"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136584",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:katedral-santo-yosef-dan-santa-maria-asumpta",
+      "slug": "katedral-santo-yosef-dan-santa-maria-asumpta",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Katedral Santo Yosef dan Santa Maria Asumpta",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ruteng",
+        "region": "National Capital Region",
+        "formatted": "Ruteng, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3536"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3536",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santa-maria-assumpta",
+      "slug": "gereja-santa-maria-assumpta",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria Assumpta",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sita",
+        "region": "National Capital Region",
+        "formatted": "Sita, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77556"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77556",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-hubertus",
+      "slug": "gereja-santo-hubertus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Hubertus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sok",
+        "region": "National Capital Region",
+        "formatted": "Sok, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136600"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136600",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:seminari-menengah-pius-xii",
+      "slug": "seminari-menengah-pius-xii",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminari Menengah Pius XII",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tanah Rata",
+        "region": "National Capital Region",
+        "formatted": "Tanah Rata, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150553"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150553",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-petrus-tanggar",
+      "slug": "gereja-santo-petrus-tanggar",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tanggar",
+        "region": "National Capital Region",
+        "formatted": "Tanggar, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136601"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136601",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-robertus-bellarminus",
+      "slug": "gereja-santo-robertus-bellarminus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Robertus Bellarminus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tilir",
+        "region": "National Capital Region",
+        "formatted": "Tilir, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136602"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136602",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-roh-kudus-timung",
+      "slug": "gereja-roh-kudus-timung",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Roh Kudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Timung",
+        "region": "National Capital Region",
+        "formatted": "Timung, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136585"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136585",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-ratu-para-rasul-dan-santo-hendrikus",
+      "slug": "gereja-ratu-para-rasul-dan-santo-hendrikus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Ratu Para Rasul dan Santo Hendrikus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Todo",
+        "region": "National Capital Region",
+        "formatted": "Todo, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136586"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136586",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santa-maria-imaculata",
+      "slug": "gereja-santa-maria-imaculata",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria Imaculata",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wae Kajong",
+        "region": "National Capital Region",
+        "formatted": "Wae Kajong, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136629"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136629",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-kabar-gembira",
+      "slug": "gereja-kabar-gembira",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kabar Gembira",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wae Rana",
+        "region": "National Capital Region",
+        "formatted": "Wae Rana, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136604"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136604",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-arnoldus-yansen-dan-santo-yosef-freinademetz",
+      "slug": "gereja-santo-arnoldus-yansen-dan-santo-yosef-freinademetz",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Arnoldus Yansen dan Santo Yosef Freinademetz",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waelengga",
+        "region": "National Capital Region",
+        "formatted": "Waelengga, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136603"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136603",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-yakobus",
+      "slug": "gereja-santo-yakobus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yakobus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wangkung",
+        "region": "National Capital Region",
+        "formatted": "Wangkung, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136587"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136587",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-eduardus",
+      "slug": "gereja-santo-eduardus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Eduardus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Watunggong",
+        "region": "National Capital Region",
+        "formatted": "Watunggong, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/136632"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/136632",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-agustinus-weleng",
+      "slug": "gereja-santo-agustinus-weleng",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Agustinus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Weleng",
+        "region": "National Capital Region",
+        "formatted": "Weleng, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77548"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77548",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-ruteng:gereja-santo-maksimilianus-kolbe",
+      "slug": "gereja-santo-maksimilianus-kolbe",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-ruteng",
+      "jurisdiction_name": "Diocese of Ruteng",
+      "ecclesiastical_province_slug": "ende",
+      "ecclesiastical_province_name": "Ende",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Maksimilianus Kolbe",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wukir",
+        "region": "National Capital Region",
+        "formatted": "Wukir, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/77550"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/77550",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

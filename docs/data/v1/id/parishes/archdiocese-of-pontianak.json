@@ -1,0 +1,3260 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "id",
+  "jurisdiction": {
+    "id": "id:archdiocese-of-pontianak",
+    "slug": "archdiocese-of-pontianak",
+    "country_iso2": "id",
+    "name": "Archdiocese of Pontianak",
+    "short_name": "Pontianak",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Pontianak",
+    "ecclesiastical_province_slug": "pontianak",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pont0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/pont0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 46,
+    "parishes_url": "./data/v1/id/parishes/archdiocese-of-pontianak.json"
+  },
+  "vicariates": [],
+  "parish_count": 46,
+  "parishes": [
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-yohanes-paulus",
+      "slug": "gereja-santo-yohanes-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. John Paul",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ambawang Kuala",
+        "region": "National Capital Region",
+        "formatted": "Ambawang Kuala, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153469"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153469",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-pius-x",
+      "slug": "gereja-santo-pius-x",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Pius X",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bengkayang",
+        "region": "National Capital Region",
+        "formatted": "Bengkayang, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/87094"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/87094",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-pius",
+      "slug": "gereja-santo-pius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Pius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Pius",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Benua Indah",
+        "region": "National Capital Region",
+        "formatted": "Benua Indah, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153462"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153462",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-paulus",
+      "slug": "gereja-santo-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Paul",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cabang Kiri",
+        "region": "National Capital Region",
+        "formatted": "Cabang Kiri, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153464"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153464",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-agustinus-dan-santo-matias",
+      "slug": "gereja-santo-agustinus-dan-santo-matias",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Agustinus dan Santo Matias",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Darit",
+        "region": "National Capital Region",
+        "formatted": "Darit, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135864"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135864",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santa-theresia",
+      "slug": "gereja-santa-theresia",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Theresia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Delta Kapuas",
+        "region": "National Capital Region",
+        "formatted": "Delta Kapuas, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/87092"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/87092",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-carolus-borromeus",
+      "slug": "gereja-santo-carolus-borromeus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Carolus Borromeus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Charles Borromeo",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Durian",
+        "region": "National Capital Region",
+        "formatted": "Durian, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153468"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153468",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-mikael",
+      "slug": "gereja-santo-mikael",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Mikael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jagoi Babang",
+        "region": "National Capital Region",
+        "formatted": "Jagoi Babang, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135875"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135875",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-mater-dolorosa",
+      "slug": "gereja-mater-dolorosa",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Mater Dolorosa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jelimpo",
+        "region": "National Capital Region",
+        "formatted": "Jelimpo, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135869"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135869",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-yusuf",
+      "slug": "gereja-santo-yusuf",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yusuf",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Karangan",
+        "region": "National Capital Region",
+        "formatted": "Karangan, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/152281"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/152281",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:rumah-retret-costantini",
+      "slug": "rumah-retret-costantini",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Rumah Retret Costantini",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Korek",
+        "region": "National Capital Region",
+        "formatted": "Korek, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153463"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153463",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-agustinus-hippo",
+      "slug": "gereja-santo-agustinus-hippo",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Agustinus Hippo",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ledo",
+        "region": "National Capital Region",
+        "formatted": "Ledo, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135876"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135876",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-petrus",
+      "slug": "gereja-santo-petrus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Peter",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Limbung",
+        "region": "National Capital Region",
+        "formatted": "Limbung, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153461"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153461",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-yosep",
+      "slug": "gereja-santo-yosep",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yosep",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lingga Dalam",
+        "region": "National Capital Region",
+        "formatted": "Lingga Dalam, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153466"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153466",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-paulus-dari-salib-mandor",
+      "slug": "gereja-santo-paulus-dari-salib-mandor",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paulus Dari Salib Mandor",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mandor",
+        "region": "National Capital Region",
+        "formatted": "Mandor, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135870"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135870",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-fransiskus-xaverius",
+      "slug": "gereja-santo-fransiskus-xaverius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Xaverius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mempawah Hilir",
+        "region": "National Capital Region",
+        "formatted": "Mempawah Hilir, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135871"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135871",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-petrus-dan-paulus",
+      "slug": "gereja-santo-petrus-dan-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus dan Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Menjalin",
+        "region": "National Capital Region",
+        "formatted": "Menjalin, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135865"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135865",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-monfort",
+      "slug": "gereja-santo-monfort",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Monfort",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Monterado",
+        "region": "National Capital Region",
+        "formatted": "Monterado, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135874"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135874",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-salib-suci",
+      "slug": "gereja-salib-suci",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Salib Suci",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ngabang",
+        "region": "National Capital Region",
+        "formatted": "Ngabang, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/87099"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/87099",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santa-maria",
+      "slug": "gereja-santa-maria",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nyarumkop",
+        "region": "National Capital Region",
+        "formatted": "Nyarumkop, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/87097"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/87097",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:seminari-menengah-santo-paulus",
+      "slug": "seminari-menengah-santo-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminari Menengah Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nyarumkop",
+        "region": "National Capital Region",
+        "formatted": "Nyarumkop, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150532"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150532",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-yohanes-pemandi",
+      "slug": "gereja-santo-yohanes-pemandi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Pemandi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pahauman",
+        "region": "National Capital Region",
+        "formatted": "Pahauman, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135867"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135867",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-fransiskus-asisi",
+      "slug": "gereja-santo-fransiskus-asisi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Asisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pakumbang",
+        "region": "National Capital Region",
+        "formatted": "Pakumbang, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/87098"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/87098",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-yosep-pemangkat",
+      "slug": "gereja-santo-yosep-pemangkat",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yosep",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pemangkat",
+        "region": "National Capital Region",
+        "formatted": "Pemangkat, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/87095"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/87095",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-bunda-maria",
+      "slug": "gereja-bunda-maria",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Bunda Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pontianak",
+        "region": "National Capital Region",
+        "formatted": "Pontianak, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135860"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135860",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-gembala-baik",
+      "slug": "gereja-gembala-baik",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Gembala Baik",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pontianak",
+        "region": "National Capital Region",
+        "formatted": "Pontianak, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135862"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135862",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-keluarga-kudus",
+      "slug": "gereja-keluarga-kudus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Keluarga Kudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pontianak",
+        "region": "National Capital Region",
+        "formatted": "Pontianak, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135861"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135861",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-maria-ratu-pencinta-damai",
+      "slug": "gereja-maria-ratu-pencinta-damai",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Maria Ratu Pencinta Damai",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pontianak",
+        "region": "National Capital Region",
+        "formatted": "Pontianak, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135859"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135859",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santa-sesilia",
+      "slug": "gereja-santa-sesilia",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Sesilia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pontianak",
+        "region": "National Capital Region",
+        "formatted": "Pontianak, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/87102"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/87102",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-stella-maris",
+      "slug": "gereja-stella-maris",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stella Maris",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pontianak",
+        "region": "National Capital Region",
+        "formatted": "Pontianak, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/87101"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/87101",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:katedral-santo-yosef",
+      "slug": "katedral-santo-yosef",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Katedral Santo Yosef",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pontianak",
+        "region": "National Capital Region",
+        "formatted": "Pontianak, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3546"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3546",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:seminari-tinggi-antonino-ventimiglia",
+      "slug": "seminari-tinggi-antonino-ventimiglia",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminari Tinggi Antonino Ventimiglia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pontianak",
+        "region": "National Capital Region",
+        "formatted": "Pontianak, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150531"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150531",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-yosep-pontianak-utara",
+      "slug": "gereja-santo-yosep-pontianak-utara",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yosep",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pontianak Utara",
+        "region": "National Capital Region",
+        "formatted": "Pontianak Utara, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153470"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153470",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-yosep-samalantan",
+      "slug": "gereja-santo-yosep-samalantan",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yosep",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Samalantan",
+        "region": "National Capital Region",
+        "formatted": "Samalantan, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135873"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135873",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-kristus-raja",
+      "slug": "gereja-kristus-raja",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Raja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sambas",
+        "region": "National Capital Region",
+        "formatted": "Sambas, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135877"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135877",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-petrus-sanggau-ledo",
+      "slug": "gereja-santo-petrus-sanggau-ledo",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sanggau Ledo",
+        "region": "National Capital Region",
+        "formatted": "Sanggau Ledo, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135872"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135872",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-yohanes",
+      "slug": "gereja-santo-yohanes",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. John",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sangku Tapah",
+        "region": "National Capital Region",
+        "formatted": "Sangku Tapah, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153467"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153467",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-yohanes-maria-vianney",
+      "slug": "gereja-santo-yohanes-maria-vianney",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Maria Vianney",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Serimbu",
+        "region": "National Capital Region",
+        "formatted": "Serimbu, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135866"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135866",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santa-theresia-dari-kanak-kanak-yesus",
+      "slug": "gereja-santa-theresia-dari-kanak-kanak-yesus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Theresia dari Kanak-Kanak Yesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Simpang Tiga",
+        "region": "National Capital Region",
+        "formatted": "Simpang Tiga, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135868"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135868",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-fransiskus-asisi-singkawang",
+      "slug": "gereja-santo-fransiskus-asisi-singkawang",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Asisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Singkawang",
+        "region": "National Capital Region",
+        "formatted": "Singkawang, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/87096"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/87096",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-fidelis",
+      "slug": "gereja-santo-fidelis",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fidelis",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sungai Ambawang",
+        "region": "National Capital Region",
+        "formatted": "Sungai Ambawang, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/135863"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/135863",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-christophorus",
+      "slug": "gereja-santo-christophorus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Christophorus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sungai Pinyuh",
+        "region": "National Capital Region",
+        "formatted": "Sungai Pinyuh, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/87093"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/87093",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-agustinus",
+      "slug": "gereja-santo-agustinus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Agustinus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sungai Raya",
+        "region": "National Capital Region",
+        "formatted": "Sungai Raya, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117562"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117562",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-hieronimus",
+      "slug": "gereja-santo-hieronimus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Hieronimus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tanjung Hulu",
+        "region": "National Capital Region",
+        "formatted": "Tanjung Hulu, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/87100"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/87100",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-bernard",
+      "slug": "gereja-santo-bernard",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Bernard",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Bernard",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Teluk Dalam",
+        "region": "National Capital Region",
+        "formatted": "Teluk Dalam, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153465"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153465",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-pontianak:gereja-santo-yosep-tiang-tanjung",
+      "slug": "gereja-santo-yosep-tiang-tanjung",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-pontianak",
+      "jurisdiction_name": "Archdiocese of Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "ecclesiastical_province_name": "Pontianak",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yosep",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tiang Tanjung",
+        "region": "National Capital Region",
+        "formatted": "Tiang Tanjung, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/152280"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/152280",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

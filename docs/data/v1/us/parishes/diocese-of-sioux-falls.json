@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-sioux-falls",
+    "slug": "diocese-of-sioux-falls",
+    "country_iso2": "us",
+    "name": "Diocese of Sioux Falls",
+    "short_name": "Sioux Falls",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Saint Paul and Minneapolis",
+    "ecclesiastical_province_slug": "saint-paul-and-minneapolis",
+    "parent_archdiocese_slug": "archdiocese-of-saint-paul-and-minneapolis",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/siou1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/siou1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-sioux-falls.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

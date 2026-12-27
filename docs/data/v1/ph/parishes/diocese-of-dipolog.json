@@ -1,0 +1,3142 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:diocese-of-dipolog",
+    "slug": "diocese-of-dipolog",
+    "country_iso2": "ph",
+    "name": "Diocese of Dipolog",
+    "short_name": "Dipolog",
+    "type": "suffragan_diocese",
+    "type_label": "Suffragan Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "ozamiz",
+    "ecclesiastical_province_name": "Ozamiz",
+    "parent_archdiocese_slug": "archdiocese-of-ozamiz",
+    "prelate": "Severo C. Caermare, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/severo-c-caermare-d-d/",
+    "official_website": "https://romancatholicdipolog.wordpress.com/",
+    "social_url": null,
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/dipo0",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/dipo0",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "official_website"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 44,
+    "parishes_url": "./data/v1/ph/parishes/diocese-of-dipolog.json"
+  },
+  "vicariates": [],
+  "parish_count": 44,
+  "parishes": [
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-james-the-greater",
+      "slug": "church-of-st-james-the-greater",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. James the Greater",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Baliguian",
+        "region": "National Capital Region",
+        "formatted": "Baliguian, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64137"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64137",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-our-lady-of-mercy",
+      "slug": "church-of-our-lady-of-mercy",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Mercy",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Barcelona",
+        "region": "National Capital Region",
+        "formatted": "Barcelona, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64103"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64103",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-james-the-greater-dapitan-city",
+      "slug": "church-of-st-james-the-greater-dapitan-city",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. James the Greater",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dapitan City",
+        "region": "National Capital Region",
+        "formatted": "Dapitan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64101"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64101",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-therese-of-the-child-jesus",
+      "slug": "church-of-st-therese-of-the-child-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Therese of the Child Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dapitan City",
+        "region": "National Capital Region",
+        "formatted": "Dapitan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64102"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64102",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:cathedral-of-our-lady-of-the-holy-rosary",
+      "slug": "cathedral-of-our-lady-of-the-holy-rosary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cathedral of Our Lady of the Holy Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dipolog City",
+        "region": "National Capital Region",
+        "formatted": "Dipolog City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/1752"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/1752",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-santa-isabel",
+      "slug": "church-of-santa-isabel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santa Isabel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dipolog City",
+        "region": "National Capital Region",
+        "formatted": "Dipolog City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64142"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64142",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:cor-jesu-seminary",
+      "slug": "cor-jesu-seminary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cor Jesu Seminary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dipolog City",
+        "region": "National Capital Region",
+        "formatted": "Dipolog City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64141"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64141",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-santo-nino-de-dohinob",
+      "slug": "church-of-santo-nino-de-dohinob",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santo Niño de Dohinob",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dohinob",
+        "region": "National Capital Region",
+        "formatted": "Dohinob, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/148777"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/148777",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-joseph-spouse-of-mary",
+      "slug": "church-of-st-joseph-spouse-of-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph Spouse of Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Galas",
+        "region": "National Capital Region",
+        "formatted": "Galas, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64114"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64114",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-our-mother-of-perpetual-help",
+      "slug": "church-of-our-mother-of-perpetual-help",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Mother of Perpetual Help",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Godod",
+        "region": "National Capital Region",
+        "formatted": "Godod, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64131"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64131",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-anthony-de-padua",
+      "slug": "church-of-st-anthony-de-padua",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Anthony de Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Gulayon",
+        "region": "National Capital Region",
+        "formatted": "Gulayon, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64116"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64116",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-isidore",
+      "slug": "church-of-st-isidore",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Isidore",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Gutalac",
+        "region": "National Capital Region",
+        "formatted": "Gutalac, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64135"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64135",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-augustine",
+      "slug": "church-of-st-augustine",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Augustine",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jose Dalman",
+        "region": "National Capital Region",
+        "formatted": "Jose Dalman, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64122"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64122",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-joseph-labrador",
+      "slug": "church-of-st-joseph-labrador",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph Labrador",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kalawit",
+        "region": "National Capital Region",
+        "formatted": "Kalawit, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64136"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64136",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-francis-xavier",
+      "slug": "church-of-st-francis-xavier",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Katipunan",
+        "region": "National Capital Region",
+        "formatted": "Katipunan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64119"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64119",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-the-risen-christ",
+      "slug": "church-of-the-risen-christ",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Risen Christ",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "La Libertad",
+        "region": "National Capital Region",
+        "formatted": "La Libertad, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64106"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64106",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-vincent-ferrer",
+      "slug": "church-of-st-vincent-ferrer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Vincent Ferrer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Labason",
+        "region": "National Capital Region",
+        "formatted": "Labason, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64133"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64133",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-vincent-ferrer-leon-b-postigo",
+      "slug": "church-of-st-vincent-ferrer-leon-b-postigo",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Vincent Ferrer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Leon B. Postigo",
+        "region": "National Capital Region",
+        "formatted": "Leon B. Postigo, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64128"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64128",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-the-assumption-of-mary",
+      "slug": "church-of-the-assumption-of-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Assumption of Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Liloy",
+        "region": "National Capital Region",
+        "formatted": "Liloy, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64130"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64130",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-santo-nino",
+      "slug": "church-of-santo-nino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santo Niño",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Malayal",
+        "region": "National Capital Region",
+        "formatted": "Malayal, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64139"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64139",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-our-mother-of-perpetual-help-manukan",
+      "slug": "church-of-our-mother-of-perpetual-help-manukan",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Mother of Perpetual Help",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Manukan",
+        "region": "National Capital Region",
+        "formatted": "Manukan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64121"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64121",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-francis-xavier-mutia",
+      "slug": "church-of-st-francis-xavier-mutia",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mutia",
+        "region": "National Capital Region",
+        "formatted": "Mutia, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64111"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64111",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-vincent-ferrer-obay",
+      "slug": "church-of-st-vincent-ferrer-obay",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Vincent Ferrer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Obay",
+        "region": "National Capital Region",
+        "formatted": "Obay, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64108"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64108",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:shrine-of-st-vincent-ferrer",
+      "slug": "shrine-of-st-vincent-ferrer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Shrine of St. Vincent Ferrer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish, Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Olingan",
+        "region": "National Capital Region",
+        "formatted": "Olingan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64117"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64117",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-vincent-ferrer-patawag",
+      "slug": "church-of-st-vincent-ferrer-patawag",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Vincent Ferrer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Patawag",
+        "region": "National Capital Region",
+        "formatted": "Patawag, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64134"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64134",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-the-immaculate-heart-of-mary",
+      "slug": "church-of-the-immaculate-heart-of-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Heart of Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Piñan",
+        "region": "National Capital Region",
+        "formatted": "Piñan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64110"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64110",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-isidore-the-farmer",
+      "slug": "church-of-st-isidore-the-farmer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Isidore the Farmer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Polanco",
+        "region": "National Capital Region",
+        "formatted": "Polanco, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64107"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64107",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-our-lady-of-fatima",
+      "slug": "church-of-our-lady-of-fatima",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rizal",
+        "region": "National Capital Region",
+        "formatted": "Rizal, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64104"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64104",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Roxas",
+        "region": "National Capital Region",
+        "formatted": "Roxas, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64120"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64120",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-vincent-ferrer-salug",
+      "slug": "church-of-st-vincent-ferrer-salug",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Vincent Ferrer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Salug",
+        "region": "National Capital Region",
+        "formatted": "Salug, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64129"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64129",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-vincent-ferrer-san-pedro",
+      "slug": "church-of-st-vincent-ferrer-san-pedro",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Vincent Ferrer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Pedro",
+        "region": "National Capital Region",
+        "formatted": "San Pedro, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64109"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64109",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-our-lady-of-fatima-santa-filomena",
+      "slug": "church-of-our-lady-of-fatima-santa-filomena",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Santa Filomena",
+        "region": "National Capital Region",
+        "formatted": "Santa Filomena, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64118"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64118",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-philip-benizi",
+      "slug": "church-of-st-philip-benizi",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Philip Benizi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sergio Osmeña",
+        "region": "National Capital Region",
+        "formatted": "Sergio Osmeña, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64112"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64112",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-santo-nino-siari",
+      "slug": "church-of-santo-nino-siari",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santo Niño",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Siari",
+        "region": "National Capital Region",
+        "formatted": "Siari, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64124"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64124",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:shrine-of-divine-mercy",
+      "slug": "shrine-of-divine-mercy",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Shrine of Divine Mercy",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Siari",
+        "region": "National Capital Region",
+        "formatted": "Siari, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64125"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64125",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-isidore-the-farmer-siayan",
+      "slug": "church-of-st-isidore-the-farmer-siayan",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Isidore the Farmer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Siayan",
+        "region": "National Capital Region",
+        "formatted": "Siayan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64127"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64127",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sibuco",
+        "region": "National Capital Region",
+        "formatted": "Sibuco, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64140"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64140",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-anne",
+      "slug": "church-of-st-anne",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Anne",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sibutad",
+        "region": "National Capital Region",
+        "formatted": "Sibutad, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64105"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64105",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-john-neumann",
+      "slug": "church-of-st-john-neumann",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. John Neumann",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sicayab",
+        "region": "National Capital Region",
+        "formatted": "Sicayab, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64113"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64113",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-st-joseph-the-worker",
+      "slug": "church-of-st-joseph-the-worker",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph the Worker",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sindangan",
+        "region": "National Capital Region",
+        "formatted": "Sindangan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64126"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64126",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-santo-nino-sinuyak",
+      "slug": "church-of-santo-nino-sinuyak",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santo Niño",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sinuyak",
+        "region": "National Capital Region",
+        "formatted": "Sinuyak, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64123"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64123",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-the-holy-cross",
+      "slug": "church-of-the-holy-cross",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Siocon",
+        "region": "National Capital Region",
+        "formatted": "Siocon, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64138"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64138",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-our-mother-of-perpetual-help-tampilisan",
+      "slug": "church-of-our-mother-of-perpetual-help-tampilisan",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Mother of Perpetual Help",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tampilisan",
+        "region": "National Capital Region",
+        "formatted": "Tampilisan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64132"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64132",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-dipolog:church-of-our-lady-of-fatima-turno",
+      "slug": "church-of-our-lady-of-fatima-turno",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-dipolog",
+      "jurisdiction_name": "Diocese of Dipolog",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Turno",
+        "region": "National Capital Region",
+        "formatted": "Turno, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64115"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64115",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

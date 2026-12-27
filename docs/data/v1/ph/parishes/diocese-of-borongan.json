@@ -1,0 +1,2430 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:diocese-of-borongan",
+    "slug": "diocese-of-borongan",
+    "country_iso2": "ph",
+    "name": "Diocese of Borongan",
+    "short_name": "Borongan",
+    "type": "suffragan_diocese",
+    "type_label": "Suffragan Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "palo",
+    "ecclesiastical_province_name": "Palo",
+    "parent_archdiocese_slug": "archdiocese-of-palo",
+    "prelate": null,
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": null,
+    "official_website": null,
+    "social_url": null,
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/boro0",
+      "cbcp_listed": false
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/boro0",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 34,
+    "parishes_url": "./data/v1/ph/parishes/diocese-of-borongan.json"
+  },
+  "vicariates": [],
+  "parish_count": 34,
+  "parishes": [
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-raymund-nonnatus",
+      "slug": "church-of-st-raymund-nonnatus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Raymund Nonnatus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Arteche",
+        "region": "National Capital Region",
+        "formatted": "Arteche, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64882"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64882",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-lawrence-the-martyr",
+      "slug": "church-of-st-lawrence-the-martyr",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Lawrence the Martyr",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Balangiga",
+        "region": "National Capital Region",
+        "formatted": "Balangiga, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51620"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51620",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-bonaventure",
+      "slug": "church-of-st-bonaventure",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Bonaventure",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Balangkayan",
+        "region": "National Capital Region",
+        "formatted": "Balangkayan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64867"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64867",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:cathedral-of-the-nativity-of-the-blessed-virgin-mary",
+      "slug": "cathedral-of-the-nativity-of-the-blessed-virgin-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cathedral of the Nativity of the Blessed Virgin Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Borongan City",
+        "region": "National Capital Region",
+        "formatted": "Borongan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3015"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3015",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:seminario-de-jesus-nazareno",
+      "slug": "seminario-de-jesus-nazareno",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminario de Jesus Nazareno",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Borongan City",
+        "region": "National Capital Region",
+        "formatted": "Borongan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64884"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64884",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-our-lady-of-salvation",
+      "slug": "church-of-our-lady-of-salvation",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Salvation",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Buabua",
+        "region": "National Capital Region",
+        "formatted": "Buabua, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64872"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64872",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-lorenzo-ruiz-de-manila",
+      "slug": "church-of-st-lorenzo-ruiz-de-manila",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Lorenzo Ruiz de Manila",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Buenavista",
+        "region": "National Capital Region",
+        "formatted": "Buenavista, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64870"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64870",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-our-lady-queen-of-angels",
+      "slug": "church-of-our-lady-queen-of-angels",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Queen of Angels",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Can-avid",
+        "region": "National Capital Region",
+        "formatted": "Can-avid, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64877"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64877",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-john-the-baptist",
+      "slug": "church-of-st-john-the-baptist",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. John the Baptist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Casuguran",
+        "region": "National Capital Region",
+        "formatted": "Casuguran, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64869"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64869",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Concepcion",
+        "region": "National Capital Region",
+        "formatted": "Concepcion, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64883"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64883",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-joachim-the-patriarch",
+      "slug": "church-of-st-joachim-the-patriarch",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joachim the Patriarch",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dolores",
+        "region": "National Capital Region",
+        "formatted": "Dolores, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51624"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51624",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-joseph-husband-of-mary",
+      "slug": "church-of-st-joseph-husband-of-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph, Husband of Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "General MacArthur",
+        "region": "National Capital Region",
+        "formatted": "General MacArthur, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51631"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51631",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-our-lady-of-remedies",
+      "slug": "church-of-our-lady-of-remedies",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Remedies",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Giporlos",
+        "region": "National Capital Region",
+        "formatted": "Giporlos, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64875"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64875",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-our-lady-of-the-immaculate-conception",
+      "slug": "church-of-our-lady-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Guiuan",
+        "region": "National Capital Region",
+        "formatted": "Guiuan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51622"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51622",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-our-lady-of-seven-sorrows",
+      "slug": "church-of-our-lady-of-seven-sorrows",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Seven Sorrows",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hernani",
+        "region": "National Capital Region",
+        "formatted": "Hernani, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51628"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51628",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-john-the-baptist-hinolaso",
+      "slug": "church-of-st-john-the-baptist-hinolaso",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. John the Baptist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hinolaso",
+        "region": "National Capital Region",
+        "formatted": "Hinolaso, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64879"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64879",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-our-lady-of-the-most-holy-rosary",
+      "slug": "church-of-our-lady-of-the-most-holy-rosary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Most Holy Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jipapad",
+        "region": "National Capital Region",
+        "formatted": "Jipapad, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64880"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64880",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-the-assumption-of-our-lady",
+      "slug": "church-of-the-assumption-of-our-lady",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Assumption of Our Lady",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lalawigan",
+        "region": "National Capital Region",
+        "formatted": "Lalawigan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51619"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51619",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-santo-nino",
+      "slug": "church-of-santo-nino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santo Niño",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lawaan",
+        "region": "National Capital Region",
+        "formatted": "Lawaan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64876"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64876",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-anthony-of-padua",
+      "slug": "church-of-st-anthony-of-padua",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Anthony of Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Llorente",
+        "region": "National Capital Region",
+        "formatted": "Llorente, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51629"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51629",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-isidore-the-farmer",
+      "slug": "church-of-st-isidore-the-farmer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Isidore the Farmer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Maslog",
+        "region": "National Capital Region",
+        "formatted": "Maslog, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64878"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64878",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-our-lady-of-the-most-holy-rosary-matarinao",
+      "slug": "church-of-our-lady-of-the-most-holy-rosary-matarinao",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Most Holy Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Matarinao",
+        "region": "National Capital Region",
+        "formatted": "Matarinao, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64873"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64873",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-roch",
+      "slug": "church-of-st-roch",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Roch",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Maydolong",
+        "region": "National Capital Region",
+        "formatted": "Maydolong, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64866"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64866",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-our-lady-of-mount-carmel",
+      "slug": "church-of-our-lady-of-mount-carmel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Mount Carmel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Maypangdan",
+        "region": "National Capital Region",
+        "formatted": "Maypangdan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64865"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64865",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-francis-of-assisi",
+      "slug": "church-of-st-francis-of-assisi",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Francis of Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mercedes",
+        "region": "National Capital Region",
+        "formatted": "Mercedes, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64874"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64874",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-peter-of-alcantara",
+      "slug": "church-of-st-peter-of-alcantara",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Peter of Alcantara",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Oras",
+        "region": "National Capital Region",
+        "formatted": "Oras, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51625"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51625",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-nicholas-of-tolentine",
+      "slug": "church-of-st-nicholas-of-tolentine",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Nicholas of Tolentine",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quinapondan",
+        "region": "National Capital Region",
+        "formatted": "Quinapondan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51626"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51626",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-isidore-the-farmer-salcedo",
+      "slug": "church-of-st-isidore-the-farmer-salcedo",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Isidore the Farmer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Salcedo",
+        "region": "National Capital Region",
+        "formatted": "Salcedo, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51627"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51627",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-our-lady-of-the-seven-sorrows",
+      "slug": "church-of-our-lady-of-the-seven-sorrows",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Seven Sorrows",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Julian",
+        "region": "National Capital Region",
+        "formatted": "San Julian, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51630"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51630",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-mary-magdalene",
+      "slug": "church-of-st-mary-magdalene",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Mary Magdalene",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Policarpo",
+        "region": "National Capital Region",
+        "formatted": "San Policarpo, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64881"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64881",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-the-holy-cross",
+      "slug": "church-of-the-holy-cross",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sapao",
+        "region": "National Capital Region",
+        "formatted": "Sapao, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64871"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64871",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-anthony-of-padua-sulangan",
+      "slug": "church-of-st-anthony-of-padua-sulangan",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Anthony of Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sulangan",
+        "region": "National Capital Region",
+        "formatted": "Sulangan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64868"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64868",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-ignatius-of-loyola",
+      "slug": "church-of-st-ignatius-of-loyola",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Ignatius of Loyola",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sulat",
+        "region": "National Capital Region",
+        "formatted": "Sulat, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51623"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51623",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-borongan:church-of-st-james-the-greater",
+      "slug": "church-of-st-james-the-greater",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-borongan",
+      "jurisdiction_name": "Diocese of Borongan",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. James the Greater",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taft",
+        "region": "National Capital Region",
+        "formatted": "Taft, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/51621"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/51621",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

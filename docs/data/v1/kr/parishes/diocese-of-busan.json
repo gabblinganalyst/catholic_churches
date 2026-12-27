@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "kr",
+  "jurisdiction": {
+    "id": "kr:diocese-of-busan",
+    "slug": "diocese-of-busan",
+    "country_iso2": "kr",
+    "name": "Diocese of Busan 부산",
+    "short_name": "Busan 부산",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Daegu 대구",
+    "ecclesiastical_province_slug": "daegu",
+    "parent_archdiocese_slug": "archdiocese-of-daegu",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pusa0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/pusa0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/kr/parishes/diocese-of-busan.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

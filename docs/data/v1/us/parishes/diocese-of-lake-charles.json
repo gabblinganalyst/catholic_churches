@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-lake-charles",
+    "slug": "diocese-of-lake-charles",
+    "country_iso2": "us",
+    "name": "Diocese of Lake Charles",
+    "short_name": "Lake Charles",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "New Orleans",
+    "ecclesiastical_province_slug": "new-orleans",
+    "parent_archdiocese_slug": "archdiocese-of-new-orleans",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/lake0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/lake0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-lake-charles.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

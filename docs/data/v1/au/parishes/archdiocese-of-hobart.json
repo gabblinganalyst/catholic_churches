@@ -1,0 +1,5850 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "au",
+  "jurisdiction": {
+    "id": "au:archdiocese-of-hobart",
+    "slug": "archdiocese-of-hobart",
+    "country_iso2": "au",
+    "name": "Archdiocese of Hobart",
+    "short_name": "Hobart",
+    "type": "archdiocese",
+    "type_label": "Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/hoba0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/hoba0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 83,
+    "parishes_url": "./data/v1/au/parishes/archdiocese-of-hobart.json"
+  },
+  "vicariates": [],
+  "parish_count": 83,
+  "parishes": [
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-brendans",
+      "slug": "church-of-st-brendans",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Brendans",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Kingston-Channel Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Alonnah",
+        "region": "National Capital Region",
+        "formatted": "Alonnah, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40793"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40793",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-francis-xavier",
+      "slug": "church-of-st-francis-xavier",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "West Tamar Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Beaconsfield",
+        "region": "National Capital Region",
+        "formatted": "Beaconsfield, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40847"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40847",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-corpus-christi",
+      "slug": "church-of-corpus-christi",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Corpus Christi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Bellerive-Lindisfarne Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bellerive",
+        "region": "National Capital Region",
+        "formatted": "Bellerive, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40769"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40769",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:bicheno-community-church",
+      "slug": "bicheno-community-church",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Bicheno Community Church",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bicheno",
+        "region": "National Capital Region",
+        "formatted": "Bicheno, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40844"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40844",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-andrew",
+      "slug": "church-of-st-andrew",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Andrew",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Central Tasmania Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bothwell",
+        "region": "National Capital Region",
+        "formatted": "Bothwell, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40780"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40780",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-paul",
+      "slug": "church-of-st-paul",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Bridgewater-Brighton-Claremont Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bridgewater",
+        "region": "National Capital Region",
+        "formatted": "Bridgewater, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40772"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40772",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-mary",
+      "slug": "church-of-st-mary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Scottsdale Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bridport",
+        "region": "National Capital Region",
+        "formatted": "Bridport, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40839"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40839",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-marys-star-of-the-sea",
+      "slug": "church-of-st-marys-star-of-the-sea",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary’s Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Burnie",
+        "region": "National Capital Region",
+        "formatted": "Burnie, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40803"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40803",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:marist-regional-college-chapel",
+      "slug": "marist-regional-college-chapel",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Marist Regional College Chapel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Burnie",
+        "region": "National Capital Region",
+        "formatted": "Burnie, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40804"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40804",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-michael",
+      "slug": "church-of-st-michael",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Michael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Campbell Town Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Campbell Town",
+        "region": "National Capital Region",
+        "formatted": "Campbell Town, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40821"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40821",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-monica",
+      "slug": "church-of-st-monica",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Monica",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Glenorchy Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Chigwell",
+        "region": "National Capital Region",
+        "formatted": "Chigwell, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40782"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40782",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-bernard",
+      "slug": "church-of-st-bernard",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernard",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Bridgewater-Brighton-Claremont Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Claremont",
+        "region": "National Capital Region",
+        "formatted": "Claremont, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40773"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40773",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-patrick",
+      "slug": "church-of-st-patrick",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Richmond Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Colebrook",
+        "region": "National Capital Region",
+        "formatted": "Colebrook, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40798"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40798",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-our-lady-star-of-the-sea",
+      "slug": "church-of-our-lady-star-of-the-sea",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "King Island Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Currie King Island",
+        "region": "National Capital Region",
+        "formatted": "Currie King Island, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40810"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40810",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-james",
+      "slug": "church-of-st-james",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St James",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Huon Valley Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cygnet",
+        "region": "National Capital Region",
+        "formatted": "Cygnet, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40785"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40785",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-holy-redeemer",
+      "slug": "church-of-the-holy-redeemer",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Redeemer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Meander Valley Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Deloraine",
+        "region": "National Capital Region",
+        "formatted": "Deloraine, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40836"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40836",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-our-lady-of-lourdes",
+      "slug": "church-of-our-lady-of-lourdes",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Mersey Leven Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Devonport",
+        "region": "National Capital Region",
+        "formatted": "Devonport, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40811"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40811",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-mary-our-hope",
+      "slug": "church-of-st-mary-our-hope",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary Our Hope",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Huon Valley Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dover",
+        "region": "National Capital Region",
+        "formatted": "Dover, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40787"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40787",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:st-martin-anglican-church",
+      "slug": "st-martin-anglican-church",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St Martin Anglican Church",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunalley",
+        "region": "National Capital Region",
+        "formatted": "Dunalley, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40799"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40799",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-colman",
+      "slug": "church-of-st-colman",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Colman",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Central Tasmania Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ellendale",
+        "region": "National Capital Region",
+        "formatted": "Ellendale, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40776"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40776",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Fingal",
+        "region": "National Capital Region",
+        "formatted": "Fingal, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40842"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40842",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-joseph-geeveston",
+      "slug": "church-of-st-joseph-geeveston",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Huon Valley Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Geeveston",
+        "region": "National Capital Region",
+        "formatted": "Geeveston, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40786"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40786",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-our-lady-star-of-the-sea-george-town",
+      "slug": "church-of-our-lady-star-of-the-sea-george-town",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "George Town Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "George Town",
+        "region": "National Capital Region",
+        "formatted": "George Town, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40825"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40825",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-canice",
+      "slug": "church-of-st-canice",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Canice",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "West Tamar Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Glengarry",
+        "region": "National Capital Region",
+        "formatted": "Glengarry, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40846"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40846",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-john",
+      "slug": "church-of-st-john",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Glenorchy Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Glenorchy",
+        "region": "National Capital Region",
+        "formatted": "Glenorchy, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40781"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40781",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-joseph-hobart",
+      "slug": "church-of-st-joseph-hobart",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Hobart Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hobart",
+        "region": "National Capital Region",
+        "formatted": "Hobart, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40783"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40783",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-transfiguration-of-our-lord-and-saviour-jesus-christ",
+      "slug": "church-of-the-transfiguration-of-our-lord-and-saviour-jesus-christ",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Transfiguration of our Lord and Saviour Jesus Christ",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hobart",
+        "region": "National Capital Region",
+        "formatted": "Hobart, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/69946"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/69946",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:st-marys-cathedral",
+      "slug": "st-marys-cathedral",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St Mary’s Cathedral",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hobart",
+        "region": "National Capital Region",
+        "formatted": "Hobart, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/2309"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/2309",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-finn-barr",
+      "slug": "church-of-st-finn-barr",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Finn Barr",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Launceston Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Invermay",
+        "region": "National Capital Region",
+        "formatted": "Invermay, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40831"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40831",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "George Town Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Karoola",
+        "region": "National Capital Region",
+        "formatted": "Karoola, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40826"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40826",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-holy-spirit",
+      "slug": "church-of-the-holy-spirit",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Spirit",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Kingston-Channel Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kettering",
+        "region": "National Capital Region",
+        "formatted": "Kettering, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40792"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40792",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-aloysius",
+      "slug": "church-of-st-aloysius",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Aloysius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Kingston-Channel Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kingston",
+        "region": "National Capital Region",
+        "formatted": "Kingston, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40790"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40790",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-christ-the-priest",
+      "slug": "church-of-christ-the-priest",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Christ the Priest",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Kingston-Channel Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kingston Beach",
+        "region": "National Capital Region",
+        "formatted": "Kingston Beach, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40789"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40789",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-patrick-latrobe",
+      "slug": "church-of-st-patrick-latrobe",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Mersey Leven Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Latrobe",
+        "region": "National Capital Region",
+        "formatted": "Latrobe, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40815"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40815",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-apostles",
+      "slug": "church-of-the-apostles",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Apostles",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Launceston Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Launceston",
+        "region": "National Capital Region",
+        "formatted": "Launceston, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40830"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40830",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-anne",
+      "slug": "church-of-st-anne",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anne",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "George Town Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lilydale",
+        "region": "National Capital Region",
+        "formatted": "Lilydale, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40827"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40827",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-incarnation",
+      "slug": "church-of-the-incarnation",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Incarnation",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Bellerive-Lindisfarne Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lindisfarne",
+        "region": "National Capital Region",
+        "formatted": "Lindisfarne, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40770"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40770",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-augustine",
+      "slug": "church-of-st-augustine",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Augustine",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Kings Meadows Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Longford",
+        "region": "National Capital Region",
+        "formatted": "Longford, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40829"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40829",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:shrine-of-our-lady-of-victories",
+      "slug": "shrine-of-our-lady-of-victories",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Shrine of Our Lady of Victories",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lutana",
+        "region": "National Capital Region",
+        "formatted": "Lutana, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/148769"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/148769",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-our-lady-of-the-sacred-heart",
+      "slug": "church-of-our-lady-of-the-sacred-heart",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mangana",
+        "region": "National Capital Region",
+        "formatted": "Mangana, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40843"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40843",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-therese",
+      "slug": "church-of-st-therese",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Therese",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Moonah-Lutana Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Moonah",
+        "region": "National Capital Region",
+        "formatted": "Moonah, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40794"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40794",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-peter",
+      "slug": "church-of-st-peter",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Central Tasmania Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "New Norfolk",
+        "region": "National Capital Region",
+        "formatted": "New Norfolk, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40775"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40775",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-sacred-heart-new-town",
+      "slug": "church-of-the-sacred-heart-new-town",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "New Town",
+        "region": "National Capital Region",
+        "formatted": "New Town, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40768"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40768",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-sacred-heart-newstead",
+      "slug": "church-of-the-sacred-heart-newstead",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Launceston Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Newstead",
+        "region": "National Capital Region",
+        "formatted": "Newstead, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40832"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40832",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-paul-oatlands",
+      "slug": "church-of-st-paul-oatlands",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Central Tasmania Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Oatlands",
+        "region": "National Capital Region",
+        "formatted": "Oatlands, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40777"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40777",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Central Tasmania Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ouse",
+        "region": "National Capital Region",
+        "formatted": "Ouse, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40779"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40779",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-mary-penguin",
+      "slug": "church-of-st-mary-penguin",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Mersey Leven Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Penguin",
+        "region": "National Capital Region",
+        "formatted": "Penguin, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40813"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40813",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-matthew",
+      "slug": "church-of-st-matthew",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Matthew",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Bridgewater-Brighton-Claremont Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pontville",
+        "region": "National Capital Region",
+        "formatted": "Pontville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40774"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40774",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:mass-centre-of-st-joseph",
+      "slug": "mass-centre-of-st-joseph",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Mass Centre of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Port Sorell",
+        "region": "National Capital Region",
+        "formatted": "Port Sorell, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40816"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40816",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:st-patricks-college-chapel",
+      "slug": "st-patricks-college-chapel",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St Patrick’s College Chapel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Prospect Vale",
+        "region": "National Capital Region",
+        "formatted": "Prospect Vale, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40834"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40834",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-joseph-queenstown",
+      "slug": "church-of-st-joseph-queenstown",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "West Coast Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Queenstown",
+        "region": "National Capital Region",
+        "formatted": "Queenstown, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40817"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40817",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-mary-of-the-cross",
+      "slug": "church-of-st-mary-of-the-cross",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary of the Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Huon Valley Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ranelagh",
+        "region": "National Capital Region",
+        "formatted": "Ranelagh, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40788"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40788",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-john-the-evangelist",
+      "slug": "church-of-st-john-the-evangelist",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John the Evangelist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Richmond Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Richmond",
+        "region": "National Capital Region",
+        "formatted": "Richmond, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40795"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40795",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-sacred-heart-ringarooma",
+      "slug": "church-of-the-sacred-heart-ringarooma",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Scottsdale Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ringarooma",
+        "region": "National Capital Region",
+        "formatted": "Ringarooma, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40838"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40838",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-francis-of-assisi",
+      "slug": "church-of-st-francis-of-assisi",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis of Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "West Tamar Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Riverside",
+        "region": "National Capital Region",
+        "formatted": "Riverside, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40845"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40845",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-john-paul-ii",
+      "slug": "church-of-st-john-paul-ii",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John Paul II",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Bellerive-Lindisfarne Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rokeby",
+        "region": "National Capital Region",
+        "formatted": "Rokeby, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40771"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40771",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-joseph-rosebery",
+      "slug": "church-of-st-joseph-rosebery",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "West Coast Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rosebery",
+        "region": "National Capital Region",
+        "formatted": "Rosebery, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40819"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40819",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-our-lady-of-the-sacred-heart-ross",
+      "slug": "church-of-our-lady-of-the-sacred-heart-ross",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Campbell Town Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ross",
+        "region": "National Capital Region",
+        "formatted": "Ross, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40823"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40823",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-canice-sandy-bay",
+      "slug": "church-of-st-canice-sandy-bay",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Canice",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Sandy Bay Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sandy Bay",
+        "region": "National Capital Region",
+        "formatted": "Sandy Bay, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40801"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40801",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-holy-spirit-sandy-bay",
+      "slug": "church-of-the-holy-spirit-sandy-bay",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Spirit",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Sandy Bay Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sandy Bay",
+        "region": "National Capital Region",
+        "formatted": "Sandy Bay, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40800"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40800",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-patrick-scottsdale",
+      "slug": "church-of-st-patrick-scottsdale",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Scottsdale Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Scottsdale",
+        "region": "National Capital Region",
+        "formatted": "Scottsdale, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40837"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40837",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-holy-cross",
+      "slug": "church-of-the-holy-cross",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Mersey Leven Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sheffield",
+        "region": "National Capital Region",
+        "formatted": "Sheffield, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40812"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40812",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-peter-chanel",
+      "slug": "church-of-st-peter-chanel",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter Chanel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Circular Head Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Smithton",
+        "region": "National Capital Region",
+        "formatted": "Smithton, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40808"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40808",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-mary-snug",
+      "slug": "church-of-st-mary-snug",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Kingston-Channel Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Snug",
+        "region": "National Capital Region",
+        "formatted": "Snug, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40791"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40791",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-sacred-heart-somerset",
+      "slug": "church-of-the-sacred-heart-somerset",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Somerset",
+        "region": "National Capital Region",
+        "formatted": "Somerset, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40805"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40805",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-thomas",
+      "slug": "church-of-st-thomas",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Richmond Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sorell",
+        "region": "National Capital Region",
+        "formatted": "Sorell, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40797"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40797",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-francis-xavier-south-hobart",
+      "slug": "church-of-st-francis-xavier-south-hobart",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Hobart Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "South Hobart",
+        "region": "National Capital Region",
+        "formatted": "South Hobart, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40784"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40784",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-helena-and-st-stanislaus",
+      "slug": "church-of-st-helena-and-st-stanislaus",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Helena and St Stanislaus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "St Helens",
+        "region": "National Capital Region",
+        "formatted": "St Helens, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40841"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40841",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-mary-of-the-assumption",
+      "slug": "church-of-st-mary-of-the-assumption",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary of the Assumption",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "St Marys",
+        "region": "National Capital Region",
+        "formatted": "St Marys, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40840"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40840",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-our-star-of-the-sea",
+      "slug": "church-of-our-star-of-the-sea",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Circular Head Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Stanley",
+        "region": "National Capital Region",
+        "formatted": "Stanley, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40809"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40809",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:holy-trinity-anglican-church",
+      "slug": "holy-trinity-anglican-church",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Holy Trinity Anglican Church",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Strahan",
+        "region": "National Capital Region",
+        "formatted": "Strahan, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40820"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40820",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-our-lady-of-the-perpetual-succour",
+      "slug": "church-of-our-lady-of-the-perpetual-succour",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Perpetual Succour",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Campbell Town Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Swansea",
+        "region": "National Capital Region",
+        "formatted": "Swansea, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40822"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40822",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-pius-x",
+      "slug": "church-of-st-pius-x",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Pius X",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Sandy Bay Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taroona",
+        "region": "National Capital Region",
+        "formatted": "Taroona, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40802"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40802",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-anne-triabunna",
+      "slug": "church-of-st-anne-triabunna",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anne",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Richmond Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Triabunna",
+        "region": "National Capital Region",
+        "formatted": "Triabunna, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40796"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40796",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-brigid",
+      "slug": "church-of-st-brigid",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Brigid",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Central Tasmania Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tunnack",
+        "region": "National Capital Region",
+        "formatted": "Tunnack, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40778"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40778",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-sacred-heart-ulverstone",
+      "slug": "church-of-the-sacred-heart-ulverstone",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Mersey Leven Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ulverstone",
+        "region": "National Capital Region",
+        "formatted": "Ulverstone, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40814"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40814",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:carmelite-monastery",
+      "slug": "carmelite-monastery",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Carmelite Monastery",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Monastery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "West Launceston",
+        "region": "National Capital Region",
+        "formatted": "West Launceston, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40833"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40833",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-the-holy-trinity",
+      "slug": "church-of-the-holy-trinity",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Trinity",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Meander Valley Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Westbury",
+        "region": "National Capital Region",
+        "formatted": "Westbury, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40835"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40835",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-paul-whitemark",
+      "slug": "church-of-st-paul-whitemark",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Flinders Island Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Whitemark",
+        "region": "National Capital Region",
+        "formatted": "Whitemark, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40824"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40824",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-brigid-wynyard",
+      "slug": "church-of-st-brigid-wynyard",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Brigid",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wynyard",
+        "region": "National Capital Region",
+        "formatted": "Wynyard, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40806"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40806",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-joseph-yolla",
+      "slug": "church-of-st-joseph-yolla",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Yolla",
+        "region": "National Capital Region",
+        "formatted": "Yolla, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40807"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40807",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-peter-youngtown",
+      "slug": "church-of-st-peter-youngtown",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Kings Meadows Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Youngtown",
+        "region": "National Capital Region",
+        "formatted": "Youngtown, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40828"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40828",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:archdiocese-of-hobart:church-of-st-fursaeus",
+      "slug": "church-of-st-fursaeus",
+      "country_iso2": "au",
+      "jurisdiction_slug": "archdiocese-of-hobart",
+      "jurisdiction_name": "Archdiocese of Hobart",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Fursaeus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "West Coast Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Zeehan",
+        "region": "National Capital Region",
+        "formatted": "Zeehan, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40818"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40818",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

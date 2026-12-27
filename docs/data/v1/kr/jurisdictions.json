@@ -1,0 +1,554 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "kr",
+  "country_name": "South Korea",
+  "accessed_at": "2026-12-27",
+  "total_jurisdictions": 16,
+  "enriched_jurisdictions": 0,
+  "total_parishes": 0,
+  "type_counts": {
+    "metropolitan_archdiocese": 3,
+    "suffragan_diocese": 12,
+    "military_ordinariate": 1
+  },
+  "ecclesiastical_provinces": [
+    {
+      "slug": "daegu",
+      "name": "Daegu 대구",
+      "jurisdiction_count": 5,
+      "parish_count": 0
+    },
+    {
+      "slug": "gwangju",
+      "name": "Gwangju 광주",
+      "jurisdiction_count": 3,
+      "parish_count": 0
+    },
+    {
+      "slug": "seoul",
+      "name": "Seoul 서울",
+      "jurisdiction_count": 7,
+      "parish_count": 0
+    },
+    {
+      "slug": "immediately-subject-to-holy-see",
+      "name": "Immediately Subject to Holy See",
+      "jurisdiction_count": 1,
+      "parish_count": 0
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "kr:archdiocese-of-daegu",
+      "slug": "archdiocese-of-daegu",
+      "country_iso2": "kr",
+      "name": "Archdiocese of Daegu 대구",
+      "short_name": "Daegu 대구",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Daegu 대구",
+      "ecclesiastical_province_slug": "daegu",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/taeg0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/taeg0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/archdiocese-of-daegu.json"
+    },
+    {
+      "id": "kr:archdiocese-of-gwangju",
+      "slug": "archdiocese-of-gwangju",
+      "country_iso2": "kr",
+      "name": "Archdiocese of Gwangju 광주",
+      "short_name": "Gwangju 광주",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Gwangju 광주",
+      "ecclesiastical_province_slug": "gwangju",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kwan0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kwan0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/archdiocese-of-gwangju.json"
+    },
+    {
+      "id": "kr:archdiocese-of-seoul",
+      "slug": "archdiocese-of-seoul",
+      "country_iso2": "kr",
+      "name": "Archdiocese of Seoul 서울",
+      "short_name": "Seoul 서울",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Seoul 서울",
+      "ecclesiastical_province_slug": "seoul",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/seou0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/seou0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/archdiocese-of-seoul.json"
+    },
+    {
+      "id": "kr:diocese-of-andong",
+      "slug": "diocese-of-andong",
+      "country_iso2": "kr",
+      "name": "Diocese of Andong 안동",
+      "short_name": "Andong 안동",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Daegu 대구",
+      "ecclesiastical_province_slug": "daegu",
+      "parent_archdiocese_slug": "archdiocese-of-daegu",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ando0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ando0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-andong.json"
+    },
+    {
+      "id": "kr:diocese-of-busan",
+      "slug": "diocese-of-busan",
+      "country_iso2": "kr",
+      "name": "Diocese of Busan 부산",
+      "short_name": "Busan 부산",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Daegu 대구",
+      "ecclesiastical_province_slug": "daegu",
+      "parent_archdiocese_slug": "archdiocese-of-daegu",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pusa0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/pusa0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-busan.json"
+    },
+    {
+      "id": "kr:diocese-of-cheongju",
+      "slug": "diocese-of-cheongju",
+      "country_iso2": "kr",
+      "name": "Diocese of Cheongju 청주",
+      "short_name": "Cheongju 청주",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Daegu 대구",
+      "ecclesiastical_province_slug": "daegu",
+      "parent_archdiocese_slug": "archdiocese-of-daegu",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/chon0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/chon0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-cheongju.json"
+    },
+    {
+      "id": "kr:diocese-of-chuncheon",
+      "slug": "diocese-of-chuncheon",
+      "country_iso2": "kr",
+      "name": "Diocese of Chuncheon 춘천",
+      "short_name": "Chuncheon 춘천",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Seoul 서울",
+      "ecclesiastical_province_slug": "seoul",
+      "parent_archdiocese_slug": "archdiocese-of-seoul",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/chun1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/chun1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-chuncheon.json"
+    },
+    {
+      "id": "kr:diocese-of-daejeon",
+      "slug": "diocese-of-daejeon",
+      "country_iso2": "kr",
+      "name": "Diocese of Daejeon 대전",
+      "short_name": "Daejeon 대전",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Seoul 서울",
+      "ecclesiastical_province_slug": "seoul",
+      "parent_archdiocese_slug": "archdiocese-of-seoul",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/taej0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/taej0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-daejeon.json"
+    },
+    {
+      "id": "kr:diocese-of-incheon",
+      "slug": "diocese-of-incheon",
+      "country_iso2": "kr",
+      "name": "Diocese of Incheon 인천",
+      "short_name": "Incheon 인천",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Seoul 서울",
+      "ecclesiastical_province_slug": "seoul",
+      "parent_archdiocese_slug": "archdiocese-of-seoul",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/inch0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/inch0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-incheon.json"
+    },
+    {
+      "id": "kr:diocese-of-jeju",
+      "slug": "diocese-of-jeju",
+      "country_iso2": "kr",
+      "name": "Diocese of Jeju 제주",
+      "short_name": "Jeju 제주",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Gwangju 광주",
+      "ecclesiastical_province_slug": "gwangju",
+      "parent_archdiocese_slug": "archdiocese-of-gwangju",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/chej0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/chej0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-jeju.json"
+    },
+    {
+      "id": "kr:diocese-of-jeonju",
+      "slug": "diocese-of-jeonju",
+      "country_iso2": "kr",
+      "name": "Diocese of Jeonju 전주",
+      "short_name": "Jeonju 전주",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Gwangju 광주",
+      "ecclesiastical_province_slug": "gwangju",
+      "parent_archdiocese_slug": "archdiocese-of-gwangju",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/chon1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/chon1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-jeonju.json"
+    },
+    {
+      "id": "kr:diocese-of-masan",
+      "slug": "diocese-of-masan",
+      "country_iso2": "kr",
+      "name": "Diocese of Masan 마산",
+      "short_name": "Masan 마산",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Daegu 대구",
+      "ecclesiastical_province_slug": "daegu",
+      "parent_archdiocese_slug": "archdiocese-of-daegu",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/masa1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/masa1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-masan.json"
+    },
+    {
+      "id": "kr:diocese-of-suwon",
+      "slug": "diocese-of-suwon",
+      "country_iso2": "kr",
+      "name": "Diocese of Suwon 수원",
+      "short_name": "Suwon 수원",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Seoul 서울",
+      "ecclesiastical_province_slug": "seoul",
+      "parent_archdiocese_slug": "archdiocese-of-seoul",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/suwo0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/suwo0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-suwon.json"
+    },
+    {
+      "id": "kr:diocese-of-uijeongbu",
+      "slug": "diocese-of-uijeongbu",
+      "country_iso2": "kr",
+      "name": "Diocese of Uijeongbu 의정부",
+      "short_name": "Uijeongbu 의정부",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Seoul 서울",
+      "ecclesiastical_province_slug": "seoul",
+      "parent_archdiocese_slug": "archdiocese-of-seoul",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/uijo0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/uijo0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-uijeongbu.json"
+    },
+    {
+      "id": "kr:diocese-of-wonju",
+      "slug": "diocese-of-wonju",
+      "country_iso2": "kr",
+      "name": "Diocese of Wonju 원주",
+      "short_name": "Wonju 원주",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Seoul 서울",
+      "ecclesiastical_province_slug": "seoul",
+      "parent_archdiocese_slug": "archdiocese-of-seoul",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/wonj0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/wonj0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/diocese-of-wonju.json"
+    },
+    {
+      "id": "kr:military-ordinariate-of-south-korea",
+      "slug": "military-ordinariate-of-south-korea",
+      "country_iso2": "kr",
+      "name": "Military Ordinariate of South Korea",
+      "short_name": "Military Ordinariate of South Korea",
+      "type": "military_ordinariate",
+      "type_label": "Military Ordinariate",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/skor0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/skor0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/kr/parishes/military-ordinariate-of-south-korea.json"
+    }
+  ]
+}

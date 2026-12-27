@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-san-angelo",
+    "slug": "diocese-of-san-angelo",
+    "country_iso2": "us",
+    "name": "Diocese of San Angelo",
+    "short_name": "San Angelo",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "San Antonio",
+    "ecclesiastical_province_slug": "san-antonio",
+    "parent_archdiocese_slug": "archdiocese-of-san-antonio",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zang1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/zang1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-san-angelo.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

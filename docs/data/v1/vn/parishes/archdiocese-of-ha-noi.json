@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "vn",
+  "jurisdiction": {
+    "id": "vn:archdiocese-of-ha-noi",
+    "slug": "archdiocese-of-ha-noi",
+    "country_iso2": "vn",
+    "name": "Archdiocese of Hà Nôi",
+    "short_name": "Hà Nôi",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Hà Nôi",
+    "ecclesiastical_province_slug": "ha-noi",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/hano0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/hano0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/vn/parishes/archdiocese-of-ha-noi.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

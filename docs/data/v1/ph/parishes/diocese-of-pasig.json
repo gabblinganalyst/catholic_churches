@@ -1,0 +1,3305 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:diocese-of-pasig",
+    "slug": "diocese-of-pasig",
+    "country_iso2": "ph",
+    "name": "Diocese of Pasig",
+    "short_name": "Pasig",
+    "type": "suffragan_diocese",
+    "type_label": "Suffragan Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "manila",
+    "ecclesiastical_province_name": "Manila",
+    "parent_archdiocese_slug": "archdiocese-of-manila",
+    "prelate": "Mylo Hubert C. Vergara, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/mylo-hubert-c-vergara-d-d/",
+    "official_website": "https://dioceseofpasig.org/",
+    "social_url": null,
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pasi0",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/pasi0",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "official_website"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 4,
+    "parish_count": 35,
+    "parishes_url": "./data/v1/ph/parishes/diocese-of-pasig.json"
+  },
+  "vicariates": [
+    {
+      "slug": "immaculate-conception",
+      "name": "Immaculate Conception",
+      "parish_count": 10
+    },
+    {
+      "slug": "santo-nino",
+      "name": "Santo Niño",
+      "parish_count": 12
+    },
+    {
+      "slug": "santo-tomas-de-villanueva",
+      "name": "Santo Tomas de Villanueva",
+      "parish_count": 6
+    },
+    {
+      "slug": "st-anne",
+      "name": "St. Anne",
+      "parish_count": 5
+    }
+  ],
+  "parish_count": 35,
+  "parishes": [
+    {
+      "id": "ph:diocese-of-pasig:church-of-san-sebastian",
+      "slug": "church-of-san-sebastian",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of San Sebastian",
+      "alt_name": null,
+      "short_name": "San Sebastian",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "M. H. del Pilar St., Pinagbuhatan Pasig City"
+      },
+      "geo": {
+        "lat": 14.557062,
+        "lng": 121.090688,
+        "plus_code": "7Q63H34R+R7"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Feliciano Gutierrez",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "ssp.parishoffice@gmail.com",
+        "phone": "641-4533",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://parokyanisansebastian.wordpress.com/",
+        "newsletter_url": null,
+        "events_url": "https://parokyanisansebastian.wordpress.com/announcements/",
+        "rss_url": "https://parokyanisansebastian.wordpress.com/feed/",
+        "socials": {
+          "facebook": "https://www.facebook.com/ssppinagbuhatan"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45919"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://parokyanisansebastian.wordpress.com/",
+        "office_phone": "https://parokyanisansebastian.wordpress.com/",
+        "office_email": "https://parokyanisansebastian.wordpress.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45919"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45919",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://parokyanisansebastian.wordpress.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-santa-rosa-de-lima",
+      "slug": "church-of-santa-rosa-de-lima",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of Santa Rosa de Lima",
+      "alt_name": null,
+      "short_name": "Santa Rosa de Lima",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "San Buenaventura Drive Bagong Ilog Pasig City"
+      },
+      "geo": {
+        "lat": 14.567313,
+        "lng": 121.071437,
+        "plus_code": "7Q63H38C+WH"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Friday: 05:30pm, 06:00pm",
+          "Saturday: 06:30am (Filipino), 05:00pm (Filipino)",
+          "Sunday: 06:00am (Filipino), 08:45am, 04:00pm (Filipino), 06:00pm",
+          "Weekdays: 06:30am (Filipino)"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Joefrrey Brian Catuiran",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "starosadelimaparish50@gmail.com",
+        "phone": "891-5129",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://starosadelimaparish.wixsite.com/srdl",
+        "newsletter_url": null,
+        "events_url": "https://starosadelimaparish.wixsite.com/srdl/lists-of-announcements",
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/sta.rosadelimaparish/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45922"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://starosadelimaparish.wixsite.com/srdl",
+        "office_phone": "https://starosadelimaparish.wixsite.com/srdl",
+        "office_email": "https://starosadelimaparish.wixsite.com/srdl",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45922"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45922",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105377",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://starosadelimaparish.wixsite.com/srdl",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:sancta-maria-stella-orientis-oratory",
+      "slug": "sancta-maria-stella-orientis-oratory",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Sancta Maria Stella Orientis Oratory",
+      "alt_name": null,
+      "short_name": "Sancta Maria Stella Orientis",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "Pasig, Metro Manila, Philippines"
+      },
+      "geo": {
+        "lat": 14.579813,
+        "lng": 121.061062,
+        "plus_code": "7Q63H3H6+WC"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "smso@uap.asia, info@uap.asia, uap.cebu@uap.asia",
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://www.uap.asia/chaplaincy",
+        "newsletter_url": null,
+        "events_url": "https://www.uap.asia/announcements",
+        "rss_url": "https://www.uap.asia/blog-feed.xml",
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/66525"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": "https://www.uap.asia/chaplaincy",
+        "vicariate": "https://gcatholic.org/churches/asia-east/66525"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/66525",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://www.uap.asia/chaplaincy",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:chapel-of-san-pedro-calungsod",
+      "slug": "chapel-of-san-pedro-calungsod",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Chapel of San Pedro Calungsod",
+      "alt_name": null,
+      "short_name": "San Pedro Calungsod",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "7/F SM Aura Premier, McKinley Pkwy Taguig City"
+      },
+      "geo": {
+        "lat": 14.546313,
+        "lng": 121.054563,
+        "plus_code": "7Q63G3W3+GR"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Bernardo Carpio",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": "Telephone%20No.:%20403-3372",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://sanpedrocalungsodsmaura.wordpress.com/",
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": "https://sanpedrocalungsodsmaura.wordpress.com/feed/",
+        "socials": {
+          "facebook": "https://facebook.com/pasig.diocese"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/69825"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://sanpedrocalungsodsmaura.wordpress.com/",
+        "office_phone": "https://sanpedrocalungsodsmaura.wordpress.com/",
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/69825"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/69825",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://sanpedrocalungsodsmaura.wordpress.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-maria-reyna-ng-mga-apostol",
+      "slug": "church-of-maria-reyna-ng-mga-apostol",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of Maria, Reyna ng Mga Apostol",
+      "alt_name": null,
+      "short_name": "Maria, Reyna ng Mga Apostol",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Pinagsama Village, Barangay Pinagsama Taguig City"
+      },
+      "geo": {
+        "lat": 14.523687,
+        "lng": 121.056438,
+        "plus_code": "7Q63G3F4+FH"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Amando Litana",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "m_apostoles@yahoo.com",
+        "phone": "553-9104",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://reginaapostolorum.weebly.com/",
+        "newsletter_url": "https://reginaapostolorum.weebly.com/",
+        "events_url": "https://reginaapostolorum.weebly.com/",
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45936"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://reginaapostolorum.weebly.com/",
+        "office_phone": "https://reginaapostolorum.weebly.com/",
+        "office_email": "https://reginaapostolorum.weebly.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45936"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45936",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://reginaapostolorum.weebly.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-our-mother-of-perpetual-help",
+      "slug": "church-of-our-mother-of-perpetual-help",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of Our Mother of Perpetual Help",
+      "alt_name": null,
+      "short_name": "Our Mother of Perpetual Help",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Daang Hari Street cor. St. Rita Street, Perpetual Village,"
+      },
+      "geo": {
+        "lat": 14.473187,
+        "lng": 121.049437,
+        "plus_code": "7Q63F2FX+7Q"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 12:15pm, 06:30pm",
+          "Thursday: 06:30pm",
+          "Friday: 06:30pm",
+          "Saturday: 06:30am, 06:30pm",
+          "Sunday: 06:00am, 07:15am, 08:30am, 09:45am, 04:00pm, 05:15pm, 06:30pm",
+          "Weekdays: 06:30am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "FR. JOSELITO I. JOPSON",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "omphptaguig2015@gmail.com",
+        "phone": "8808-7498",
+        "clerk": "Donalyn Gallardo"
+      },
+      "digital": {
+        "homepage_url": "https://www.omphptaguig.org/",
+        "newsletter_url": "https://www.omphptaguig.org/search/label/parish%20bulletin",
+        "events_url": "https://www.omphptaguig.org/search?updated-max=2023-09-02T01:39:00-07:00&max-results=13",
+        "rss_url": "https://www.omphptaguig.org/feeds/posts/default",
+        "socials": {
+          "facebook": "https://www.facebook.com/omphptaguig/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45938"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://www.omphptaguig.org/",
+        "office_phone": "https://www.omphptaguig.org/",
+        "office_email": "https://www.omphptaguig.org/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45938"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45938",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+          "license": "first_party_public_directory"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129546",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://www.omphptaguig.org/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-santo-nino-taguig",
+      "slug": "church-of-santo-nino-taguig",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of Santo Niño",
+      "alt_name": null,
+      "short_name": "Santo Niño",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Sampaloc St., Zone 1, North Signal Village, Taguig City"
+      },
+      "geo": {
+        "lat": 14.514188,
+        "lng": 121.054063,
+        "plus_code": "7Q63G373+MJ"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Monday: 06:00am",
+          "Tuesday: 06:00am",
+          "Wednesday: 06:00am, 06:00pm",
+          "Thursday: 06:00pm",
+          "Friday: 06:00am, 06:00pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 05:00am, 06:30am, 08:00am, 09:30am, 03:00pm, 04:30pm, 06:00pm, 07:30pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "FR. ORLINDO F. ORDOÑA",
+        "assistant_priests": "FR. MICHAEL V. GAZZINGAN",
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "snptaguig@gmail.com",
+        "phone": "8837-9701",
+        "clerk": "Mary Jane Cortez"
+      },
+      "digital": {
+        "homepage_url": "https://www.stoninodetaguig.org/",
+        "newsletter_url": null,
+        "events_url": "https://www.stoninodetaguig.org/blog",
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45934"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://www.stoninodetaguig.org/",
+        "office_phone": "https://www.stoninodetaguig.org/",
+        "office_email": "https://www.stoninodetaguig.org/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45934"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45934",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+          "license": "first_party_public_directory"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://www.stoninodetaguig.org/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-st-michael",
+      "slug": "church-of-st-michael",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-anne",
+      "vicariate_name": "St. Anne",
+      "name": "Church of St. Michael",
+      "alt_name": null,
+      "short_name": "St. Michael",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "M.L. Quezon Ave., Hagonoy Taguig City"
+      },
+      "geo": {
+        "lat": 14.512812,
+        "lng": 121.069937,
+        "plus_code": "7Q63G379+4X"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:30pm",
+          "Sunday: 04:00am (Filipino), 07:00am (Filipino), 09:00am, 11:00am, 05:15pm, 06:30pm",
+          "Weekdays: 06:30am"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Roberto Carlo Okol",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "smphagonoy2021@gmail.com",
+        "phone": "8273-9033",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://stmichaelparishhagonoy.weebly.com/",
+        "newsletter_url": null,
+        "events_url": "https://stmichaelparishhagonoy.weebly.com/announcements.html",
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/pages/St-Michael-Parish-Hagonoy-Taguig/221049547934736",
+          "x": "https://www.twitter.com/smphagonoy"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45926"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://stmichaelparishhagonoy.weebly.com/",
+        "office_phone": "https://stmichaelparishhagonoy.weebly.com/",
+        "office_email": "https://stmichaelparishhagonoy.weebly.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45926"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45926",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=54059",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://stmichaelparishhagonoy.weebly.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-st-michael-taguig",
+      "slug": "church-of-st-michael-taguig",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of St. Michael",
+      "alt_name": null,
+      "short_name": "St. Michael",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "10TH Street Cor 39th Ave, Bonifacio Global City, Taguig City"
+      },
+      "geo": {
+        "lat": 14.559812,
+        "lng": 121.055312,
+        "plus_code": "7Q63H354+W4"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:30pm",
+          "Sunday: 04:00am (Filipino), 07:00am (Filipino), 09:00am, 11:00am, 05:15pm, 06:30pm",
+          "Weekdays: 06:30am"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "FR. JORGE JESUS A. BELLOSILLO",
+        "assistant_priests": "FR. ELPIDIO M. GENETA, JCL",
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "smap.bgc@gmail.com",
+        "phone": "0917 515 9255",
+        "clerk": "Mary Nicole U. Del Rosario | Eunice Briguera | Jerome Cortez | Realyn A. Sortigosa"
+      },
+      "digital": {
+        "homepage_url": "https://www.stmichaelthearchangelbgc.com/",
+        "newsletter_url": null,
+        "events_url": "https://www.stmichaelthearchangelbgc.com/events-1",
+        "rss_url": "https://www.stmichaelthearchangelbgc.com/home?format=rss",
+        "socials": {
+          "facebook": "https://www.facebook.com/StMichaelParishBGC",
+          "instagram": "https://instagram.com/stmichael.bgc",
+          "x": "https://twitter.com/stmichaelbgc",
+          "youtube": "https://www.youtube.com/channel/UCt7Fk1oeb5DikDl60qY1jVQ"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62250"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://www.stmichaelthearchangelbgc.com/",
+        "office_phone": "https://www.stmichaelthearchangelbgc.com/",
+        "office_email": "https://www.stmichaelthearchangelbgc.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62250"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62250",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+          "license": "first_party_public_directory"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=54059",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://www.stmichaelthearchangelbgc.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-san-agustin",
+      "slug": "church-of-san-agustin",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of San Agustin",
+      "alt_name": null,
+      "short_name": "San Agustin",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "Market Ave., Palatiw, Pasig City"
+      },
+      "geo": {
+        "lat": 14.563312,
+        "lng": 121.084938,
+        "plus_code": "7Q63H37M+8X"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "FR. ALEX M. RUBIO, OAD",
+        "assistant_priests": "FR. IRUDAYARAJ SAMINATHAN, OAD |",
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanagustinparish1995@gmail.com",
+        "phone": "8640-1319",
+        "clerk": "Arlene Zerrudo"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45917"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-immaculate-conception/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-immaculate-conception/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-immaculate-conception/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45917"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45917",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-immaculate-conception/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-san-antonio-abad",
+      "slug": "church-of-san-antonio-abad",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of San Antonio Abad",
+      "alt_name": null,
+      "short_name": "San Antonio Abad",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "Stella Maris Ave., Maybunga Pasig City"
+      },
+      "geo": {
+        "lat": 14.577938,
+        "lng": 121.082187,
+        "plus_code": "7Q63H3HJ+5V"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30pm (English)",
+          "Sunday: 06:00am, 07:30am, 09:00am, 04:00pm, 05:15pm, 06:30pm",
+          "Weekdays: 06:30pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Juvy Coronel",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanantonioabadparish2017@yahoo.com",
+        "phone": "997-8647",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SAAPMaybunga/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/44730"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/pasig/",
+        "office_phone": "https://catholink.ph/pasig/",
+        "office_email": "https://catholink.ph/pasig/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/44730"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/44730",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105375",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-san-guillermo",
+      "slug": "church-of-san-guillermo",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of San Guillermo",
+      "alt_name": null,
+      "short_name": "San Guillermo",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "E. Mendoza St., Buting Pasig City"
+      },
+      "geo": {
+        "lat": 14.555062,
+        "lng": 121.066937,
+        "plus_code": "7Q63H348+2Q"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 07:30am, 06:00pm",
+          "Sunday: 06:00am (English), 09:00am, 06:00pm",
+          "Weekdays: 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Edmond Reynaldo",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanguillermoparish1993@gmail.com",
+        "phone": "7711-88827",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/sanguillermopasig/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45918"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/pasig/",
+        "office_phone": "https://catholink.ph/pasig/",
+        "office_email": "https://catholink.ph/pasig/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45918"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45918",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=54063",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-santa-clara-de-montefalco",
+      "slug": "church-of-santa-clara-de-montefalco",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of Santa Clara de Montefalco",
+      "alt_name": null,
+      "short_name": "Santa Clara de Montefalco",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "C. Raymundo Ave., Caniogan Pasig City"
+      },
+      "geo": {
+        "lat": 14.570687,
+        "lng": 121.080812,
+        "plus_code": "7Q63H3CJ+78"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 07:00am (English), 09:00am (English), 12:00pm, 03:00pm, 05:00pm (English)",
+          "Weekdays: 06:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Darwin Calderon",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "abyronjames19@gmail.com",
+        "phone": "642-3555",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/StaClaradeMontefalcoParish/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45920"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/pasig/",
+        "office_phone": "https://catholink.ph/pasig/",
+        "office_email": "https://catholink.ph/pasig/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45920"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45920",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105374",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-santa-lucia",
+      "slug": "church-of-santa-lucia",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-tomas-de-villanueva",
+      "vicariate_name": "Santo Tomas de Villanueva",
+      "name": "Church of Santa Lucia",
+      "alt_name": null,
+      "short_name": "Santa Lucia",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "Amang Rodriguez Ave., Manggahan, Pasig City"
+      },
+      "geo": {
+        "lat": 14.603437,
+        "lng": 121.092438,
+        "plus_code": "7Q63J33R+9X"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "FR. ARNOLD T. ERAMIZ",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "santalucia_parish@yahoo.com",
+        "phone": "7508-5002",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45930"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45930"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45930",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-santa-marta",
+      "slug": "church-of-santa-marta",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of Santa Marta",
+      "alt_name": null,
+      "short_name": "Santa Marta",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "P. Visitacion, St., Kalawaan Pasig City"
+      },
+      "geo": {
+        "lat": 14.551937,
+        "lng": 121.083313,
+        "plus_code": "7Q63H32M+Q8"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Monday: 06:00am",
+          "Tuesday: 06:00pm",
+          "Wednesday: 06:00am",
+          "Thursday: 06:00pm",
+          "Friday: 06:00pm",
+          "Saturday: 06:00am, 06:00pm, 07:00pm",
+          "Sunday: 06:00am, 07:30am (English), 04:00pm, 05:30pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Melvin Ordañez",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "smpkalawaan@gmail.com",
+        "phone": "949-5142",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SMPKalawaanOfficial/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45921"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/pasig/",
+        "office_phone": "https://catholink.ph/pasig/",
+        "office_email": "https://catholink.ph/pasig/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45921"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45921",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105370",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-santo-nino",
+      "slug": "church-of-santo-nino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-tomas-de-villanueva",
+      "vicariate_name": "Santo Tomas de Villanueva",
+      "name": "Church of Santo Niño",
+      "alt_name": null,
+      "short_name": "Santo Niño",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "Greenpark Village, Pasig City"
+      },
+      "geo": {
+        "lat": 14.605812,
+        "lng": 121.097437,
+        "plus_code": "7Q63J34W+8X"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "FR. RODOLFO A. PARAGAS, JR",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "snpgreenparkpasig1@gmail.com",
+        "phone": "8681-3887",
+        "clerk": "Mark Anthony Rivamonte"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45931"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45931"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45931",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-santo-rosario-de-pasig",
+      "slug": "church-of-santo-rosario-de-pasig",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-tomas-de-villanueva",
+      "vicariate_name": "Santo Tomas de Villanueva",
+      "name": "Church of Santo Rosario de Pasig",
+      "alt_name": null,
+      "short_name": "Santo Rosario de Pasig",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "Ortigas Ave., Rosario, Pasig City"
+      },
+      "geo": {
+        "lat": 14.590813,
+        "lng": 121.087313,
+        "plus_code": "7Q63H3RP+8W"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Tuesday: 12:15pm, 06:00pm",
+          "Wednesday: 12:15pm, 06:00pm",
+          "Thursday: 12:15pm, 06:00pm",
+          "Friday: 12:15pm, 06:00pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:30am, 08:00am, 09:30am, 11:00am, 03:30pm, 05:00pm, 06:30pm, 08:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "FR. ROY M. ROSALES",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "srppasig2018@gmail.com",
+        "phone": "7341-4013",
+        "clerk": "Neriza Catando"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/StoRosarioPasig/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45932"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45932"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45932",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+          "license": "first_party_public_directory"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129551",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-santo-tomas-de-villanueva",
+      "slug": "church-of-santo-tomas-de-villanueva",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-tomas-de-villanueva",
+      "vicariate_name": "Santo Tomas de Villanueva",
+      "name": "Church of Santo Tomas de Villanueva",
+      "alt_name": null,
+      "short_name": "Santo Tomas de Villanueva",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "Evangelista Ave., Santolan, Pasig City"
+      },
+      "geo": {
+        "lat": 14.614062,
+        "lng": 121.082938,
+        "plus_code": "7Q63J37M+J5"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 05:00pm",
+          "Sunday: 07:00am, 09:00am, 04:00pm, 06:00pm",
+          "Weekdays: 05:00pm"
+        ],
+        "mass_languages": [
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "FR. REYNALDO B. REYES",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stvparish2018@gmail.com",
+        "phone": "+63 9451438391",
+        "clerk": "Zaldybar Marquez"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/stvparishsantolan/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45928"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45928"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45928",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+          "license": "first_party_public_directory"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=118810",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-st-jude-thaddeus",
+      "slug": "church-of-st-jude-thaddeus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-tomas-de-villanueva",
+      "vicariate_name": "Santo Tomas de Villanueva",
+      "name": "Church of St. Jude Thaddeus",
+      "alt_name": null,
+      "short_name": "St. Jude Thaddeus",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "Michael Raymond St., Marietta-Romeo Village, Sta. Lucia, Pasig City"
+      },
+      "geo": {
+        "lat": 14.581437,
+        "lng": 121.102938,
+        "plus_code": "7Q63H4J3+H5"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 05:00pm, 06:30pm",
+          "Weekdays: 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "FR. RENIER N. LLORCA",
+        "assistant_priests": "FR. KENNETH ARVIN C. TAYAO",
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "st.judethaddeusparish@yahoo.com",
+        "phone": "Telefax.:",
+        "clerk": "Elain Limpoco / Aaron Paul Hiyao"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/saintjudepasig/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45933"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45933"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45933",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+          "license": "first_party_public_directory"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129552",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": "Holy Family",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "East Capitol Drive, Kapitolyo, Pasig City"
+      },
+      "geo": {
+        "lat": 14.567812,
+        "lng": 121.057563,
+        "plus_code": "7Q63H395+42"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "FR. JOSEPH D. SANTOS",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "hfparish09@gmail.com",
+        "phone": "8631-1940",
+        "clerk": "Eldrick Tinio"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45916"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-immaculate-conception/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-immaculate-conception/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-immaculate-conception/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45916"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45916",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-immaculate-conception/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-tomas-de-villanueva",
+      "vicariate_name": "Santo Tomas de Villanueva",
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": "Immaculate Conception",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "Karangalan Village, Pasig City"
+      },
+      "geo": {
+        "lat": 14.603187,
+        "lng": 121.102563,
+        "plus_code": "7Q63J433+72"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 12:15pm, 05:00pm, 06:30pm",
+          "Sunday: 05:00am, 06:00am, 07:00am, 08:00am, 09:00am, 10:00am, 03:00pm, 04:30pm, 06:00pm, 07:00pm, 08:00pm",
+          "Weekdays: 06:00am, 12:15pm, 05:00pm, 06:30pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "FR. MARK EMMAN H. SESE",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "icpkarangalan@gmail.com",
+        "phone": "7955-5615",
+        "clerk": "Eva Kho"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SimbahanNgPasig/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45929"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45929"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45929",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-tomas/",
+          "license": "first_party_public_directory"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105372",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:immaculate-conception-cathedral",
+      "slug": "immaculate-conception-cathedral",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Immaculate Conception Cathedral",
+      "alt_name": null,
+      "short_name": "Immaculate Conception",
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": "cath. 2003",
+      "address": {
+        "city_or_municipality": "Pasig",
+        "region": "Metro Manila",
+        "formatted": "Plaza Rizal Malinao Pasig City"
+      },
+      "geo": {
+        "lat": 14.560563,
+        "lng": 121.077062,
+        "plus_code": "7Q63H36G+6R"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Mariano Baranda",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "iccpasigparishoffice@gmail.com",
+        "phone": "642-2422 Loc. 122",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/1925"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/pasig/",
+        "office_phone": "https://catholink.ph/pasig/",
+        "office_email": "https://catholink.ph/pasig/",
+        "vicariate": "https://gcatholic.org/churches/asia/1925"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/1925",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:basilica-shrine-of-st-anne",
+      "slug": "basilica-shrine-of-st-anne",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-anne",
+      "vicariate_name": "St. Anne",
+      "name": "Basilica Shrine of St. Anne",
+      "alt_name": null,
+      "short_name": "St. Anne",
+      "designation": "Minor Basilica",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Gen. Luna St. Sta. Ana Taguig City"
+      },
+      "geo": {
+        "lat": 14.526688,
+        "lng": 121.074187,
+        "plus_code": "7Q63G3GF+MM"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Thursday: 05:00pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 05:00am, 06:00am, 06:30am, 08:00am, 09:30am, 03:00pm, 04:30pm, 05:30pm, 06:00pm, 07:15pm",
+          "Weekdays: 06:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Orlando Cantillon",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "rcbpassa@gmail.com",
+        "phone": "648-4434 / 275-1044",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/ShrineofStaAna/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/6652"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/pasig/",
+        "office_phone": "https://catholink.ph/pasig/",
+        "office_email": "https://catholink.ph/pasig/",
+        "vicariate": "https://gcatholic.org/churches/asia/6652"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/6652",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129533",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-our-lady-of-the-holy-rosary",
+      "slug": "church-of-our-lady-of-the-holy-rosary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of Our Lady of the Holy Rosary",
+      "alt_name": null,
+      "short_name": "Our Lady of the Holy Rosary",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Plaza, Lower Bicutan, Taguig City"
+      },
+      "geo": {
+        "lat": 14.489312,
+        "lng": 121.061062,
+        "plus_code": "7Q63F3Q6+PC"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 05:00am (Filipino), 06:30am (Filipino), 08:00am, 09:30am, 03:00pm, 04:30pm (Filipino), 06:00pm, 07:30pm",
+          "Weekdays: 06:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "FR. HOKAN M. SAMSON",
+        "assistant_priests": "FR. JOHN GLENN M. AVILA",
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "st.peterthefishermanparish@gmail.com",
+        "phone": "8401-7392 / 8401-1440",
+        "clerk": "Rochelle Gallo"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/olhrpbicutan/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45937"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45937"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45937",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+          "license": "first_party_public_directory"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=54055",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-sagrada-familia",
+      "slug": "church-of-sagrada-familia",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of Sagrada Familia",
+      "alt_name": null,
+      "short_name": "Sagrada Familia",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Plaza, Lower Bicutan, Taguig City"
+      },
+      "geo": {
+        "lat": 14.470438,
+        "lng": 121.057563,
+        "plus_code": "7Q63F3C5+52"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "FR. HERNANDEZ P. MENDOZA, JR.",
+        "assistant_priests": "FR. CYRIL PAREDES",
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sagradafamiliaparish21@gmail.com",
+        "phone": "Telefax.:",
+        "clerk": "Bon Carlo Cunanan"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45939"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45939"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45939",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-san-vicente-ferrer",
+      "slug": "church-of-san-vicente-ferrer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of San Vicente Ferrer",
+      "alt_name": null,
+      "short_name": "San Vicente Ferrer",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Palar Village, Brgy. Pinagsama, Taguig City"
+      },
+      "geo": {
+        "lat": 14.534188,
+        "lng": 121.056062,
+        "plus_code": "7Q63G3M4+MC"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 04:30am, 06:00am, 06:00pm",
+          "Sunday: 06:00am, 08:30am (English), 03:30pm, 06:00pm",
+          "Weekdays: 06:00am, 07:30am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "FR. LENNEN DECIAR, JR., SSS",
+        "assistant_priests": "FR. EDUARDO P. PAGKALINAWAN, SSS",
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanvicenteferrer.parish1995@gmail.com",
+        "phone": "8889-5117",
+        "clerk": "Madelene Saing"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/svfptaguig.official/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62251"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62251"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62251",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+          "license": "first_party_public_directory"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129547",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-st-ignatius-of-loyola",
+      "slug": "church-of-st-ignatius-of-loyola",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-anne",
+      "vicariate_name": "St. Anne",
+      "name": "Church of St. Ignatius of Loyola",
+      "alt_name": null,
+      "short_name": "St. Ignatius of Loyola",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Gen. Luna St., Ususan Taguig City"
+      },
+      "geo": {
+        "lat": 14.534188,
+        "lng": 121.067688,
+        "plus_code": "7Q63G3M9+M3"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am",
+          "Sunday: 06:00am, 08:00am, 04:00pm",
+          "Weekdays: 06:00am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Emmanuel Hipolito",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "ignaciodeloyolaparish@gmail.com",
+        "phone": "725-1073",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SaintIgnatiusParish/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45924"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/pasig/",
+        "office_phone": "https://catholink.ph/pasig/",
+        "office_email": "https://catholink.ph/pasig/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45924"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45924",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=54056",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-st-john-the-baptist",
+      "slug": "church-of-st-john-the-baptist",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-anne",
+      "vicariate_name": "St. Anne",
+      "name": "Church of St. John the Baptist",
+      "alt_name": null,
+      "short_name": "St. John the Baptist",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "604 Dambanang Kawayan Tipas Taguig City"
+      },
+      "geo": {
+        "lat": 14.541438,
+        "lng": 121.080687,
+        "plus_code": "7Q63G3RJ+H7"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Tuesday: 06:00pm",
+          "Wednesday: 06:00pm",
+          "Thursday: 06:00pm",
+          "Friday: 06:00pm",
+          "Saturday: 06:30am (English), 06:00pm",
+          "Sunday: 06:30am, 08:00am, 04:00pm, 05:30pm, 07:00pm (English)"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Glenn Gaabucayan",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "dksanjuan24@yahoo.com.ph",
+        "phone": "641-0823",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/DambanangKawayanSJBP/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45925"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/pasig/",
+        "office_phone": "https://catholink.ph/pasig/",
+        "office_email": "https://catholink.ph/pasig/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45925"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45925",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129540",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": "St. Joseph",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Blk. 63, Lot 14, Phase 3, Upper Bicutan, Taguig City"
+      },
+      "geo": {
+        "lat": 14.497938,
+        "lng": 121.048813,
+        "plus_code": "7Q63F2XX+5G"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00pm",
+          "Sunday: 05:30am, 10:00am, 03:30pm (English), 06:30pm",
+          "Weekdays: 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "FR. ERROL FIDEL H. MANANQUIL",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "st.josephparishofficial@gmail.com",
+        "phone": "0906-5690155",
+        "clerk": "Jenny Abordonado"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/StJosephParishTaguig/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45940"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45940"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45940",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+          "license": "first_party_public_directory"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=54057",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-st-michael-the-archangel",
+      "slug": "church-of-st-michael-the-archangel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Michael the Archangel",
+      "alt_name": null,
+      "short_name": "St. Michael the Archangel",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "M.L. Quezon Ave., Hagonoy Taguig City"
+      },
+      "geo": {
+        "lat": 14.525688,
+        "lng": 121.044063,
+        "plus_code": "7Q63G2GV+7J"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:30pm",
+          "Sunday: 04:00am (Filipino), 07:00am (Filipino), 09:00am, 11:00am, 05:15pm, 06:30pm",
+          "Weekdays: 06:30am"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Roberto Carlo Okol",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "smphagonoy2021@gmail.com",
+        "phone": "8273-9033",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/148799"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/pasig/",
+        "office_phone": "https://catholink.ph/pasig/",
+        "office_email": "https://catholink.ph/pasig/",
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/148799",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=54059",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-st-peter-the-fisherman",
+      "slug": "church-of-st-peter-the-fisherman",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-anne",
+      "vicariate_name": "St. Anne",
+      "name": "Church of St. Peter the Fisherman",
+      "alt_name": null,
+      "short_name": "St. Peter the Fisherman",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "O.S.J. parish 2012.01",
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Dr. Natividad St. Napindan Taguig City"
+      },
+      "geo": {
+        "lat": 14.539937,
+        "lng": 121.093688,
+        "plus_code": "7Q63G3QV+XF"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am",
+          "Sunday: 06:00am, 07:30am, 06:00pm",
+          "Weekdays: 06:30am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Nemuel Ebite",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "st.peterthefishermanparish@gmail.com",
+        "phone": "275-2448",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SAINTPETERTHEFISHERMANPARISH/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45927"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/pasig/",
+        "office_phone": "https://catholink.ph/pasig/",
+        "office_email": "https://catholink.ph/pasig/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45927"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45927",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/pasig/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=54060",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:personal-parish-of-st-kim-dae-gun",
+      "slug": "personal-parish-of-st-kim-dae-gun",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Personal Parish of St. Kim Dae Gun",
+      "alt_name": null,
+      "short_name": "St. Kim Dae Gun",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Pamayanan, Diego Silang Village, BCDA Compound, Taguig City"
+      },
+      "geo": {
+        "lat": 14.524312,
+        "lng": 121.062313,
+        "plus_code": "7Q63G3F6+PW"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "FR. KIM, KWANWOO, STEPHEN",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "mkdgchurch@gmail.com",
+        "phone": "8828-4542",
+        "clerk": "Julia Park"
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/manilakcc/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110887"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "office_phone": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "office_email": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/110887"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110887",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "diocesan_official",
+          "source_name": "Official Diocesan Directory",
+          "source_url": "https://dioceseofpasig.org/parishes-vicariate-of-santo-nino/",
+          "license": "first_party_public_directory"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=54058",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-san-roque",
+      "slug": "church-of-san-roque",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Roque",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish, Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pateros",
+        "region": "National Capital Region",
+        "formatted": "Pateros, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/44731"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/44731",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:chapel-of-st-gabriel-the-archangel",
+      "slug": "chapel-of-st-gabriel-the-archangel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Chapel of St. Gabriel the Archangel",
+      "alt_name": null,
+      "short_name": "St. Gabriel the Archangel",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Taguig, Metro Manila, Philippines"
+      },
+      "geo": {
+        "lat": 14.556687,
+        "lng": 121.054313,
+        "plus_code": "7Q63H343+MP"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/69824"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/69824"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/69824",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-pasig:church-of-our-lady-of-the-poor",
+      "slug": "church-of-our-lady-of-the-poor",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-pasig",
+      "jurisdiction_name": "Diocese of Pasig",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of Our Lady of the Poor",
+      "alt_name": null,
+      "short_name": "Our Lady of the Poor",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "Our Lady of the Poor episcopally crowned 2018.12.29",
+      "address": {
+        "city_or_municipality": "Taguig",
+        "region": "Metro Manila",
+        "formatted": "Taguig, Metro Manila, Philippines"
+      },
+      "geo": {
+        "lat": 14.508812,
+        "lng": 121.036563,
+        "plus_code": "7Q63G25P+GJ"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45935"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/45935"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/pasi0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45935",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

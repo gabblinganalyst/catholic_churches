@@ -1,0 +1,5990 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "nz",
+  "jurisdiction": {
+    "id": "nz:diocese-of-christchurch",
+    "slug": "diocese-of-christchurch",
+    "country_iso2": "nz",
+    "name": "Diocese of Christchurch",
+    "short_name": "Christchurch",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Wellington",
+    "ecclesiastical_province_slug": "wellington",
+    "parent_archdiocese_slug": "archdiocese-of-wellington",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/chri0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/chri0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 85,
+    "parishes_url": "./data/v1/nz/parishes/diocese-of-christchurch.json"
+  },
+  "vicariates": [],
+  "parish_count": 85,
+  "parishes": [
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-patrick",
+      "slug": "church-of-st-patrick",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Akaroa",
+        "region": "Canterbury",
+        "formatted": "Akaroa, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41760"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41760",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-paul",
+      "slug": "church-of-st-paul",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Albury",
+        "region": "Canterbury",
+        "formatted": "Albury, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41811"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41811",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-holy-passion-of-our-lord",
+      "slug": "church-of-the-holy-passion-of-our-lord",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Passion of Our Lord",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Amberley",
+        "region": "Canterbury",
+        "formatted": "Amberley, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41793"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41793",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-holy-name",
+      "slug": "church-of-the-holy-name",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Name",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of St Augustine of Canterbury",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ashburton",
+        "region": "Canterbury",
+        "formatted": "Ashburton, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41803"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41803",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-monica",
+      "slug": "church-of-st-monica",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Monica",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cave",
+        "region": "Canterbury",
+        "formatted": "Cave, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41819"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41819",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-teresa-of-lisieux",
+      "slug": "church-of-st-teresa-of-lisieux",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Teresa of Lisieux",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Chatham Island",
+        "region": "Chatham Islands",
+        "formatted": "Chatham Island, Chatham Islands, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41771"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41771",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-anthony",
+      "slug": "church-of-st-anthony",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anthony",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cheviot",
+        "region": "Canterbury",
+        "formatted": "Cheviot, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41792"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41792",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:carmelite-monastery",
+      "slug": "carmelite-monastery",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Carmelite Monastery",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Monastery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41759"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41759",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:chapel-of-the-holy-cross",
+      "slug": "chapel-of-the-holy-cross",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of the Holy Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41769"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41769",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-christ-the-king",
+      "slug": "church-of-christ-the-king",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Christ the King",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41765"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41765",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-of-perpetual-help",
+      "slug": "church-of-our-lady-of-perpetual-help",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Perpetual Help",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41764"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41764",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-of-the-assumption",
+      "slug": "church-of-our-lady-of-the-assumption",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Assumption",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41779"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41779",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-of-victories",
+      "slug": "church-of-our-lady-of-victories",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Victories",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41790"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41790",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-star-of-the-sea",
+      "slug": "church-of-our-lady-star-of-the-sea",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41776"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41776",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-ss-peter-and-paul",
+      "slug": "church-of-ss-peter-and-paul",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Ss Peter and Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41778"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41778",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-bernadette",
+      "slug": "church-of-st-bernadette",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernadette",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41780"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41780",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-brendan",
+      "slug": "church-of-st-brendan",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Brendan",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41782"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41782",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-francis-of-assisi",
+      "slug": "church-of-st-francis-of-assisi",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis of Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41783"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41783",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-gregory",
+      "slug": "church-of-st-gregory",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Gregory",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41787"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41787",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-james",
+      "slug": "church-of-st-james",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St James",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of St Mary and St James",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41785"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41785",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41786"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41786",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-joseph-the-worker",
+      "slug": "church-of-st-joseph-the-worker",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph the Worker",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41775"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41775",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-mary",
+      "slug": "church-of-st-mary",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of St Mary and St James",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41784"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41784",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-paul-christchurch",
+      "slug": "church-of-st-paul-christchurch",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41772"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41772",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-peter",
+      "slug": "church-of-st-peter",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41762"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41762",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-pius-x",
+      "slug": "church-of-st-pius-x",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Pius X",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41777"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41777",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-teresa-of-lisieux-christchurch",
+      "slug": "church-of-st-teresa-of-lisieux-christchurch",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Teresa of Lisieux",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41788"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41788",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41766"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41766",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41758"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41758",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-stella-maris",
+      "slug": "church-of-the-stella-maris",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Stella Maris",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41773"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41773",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:former-cathedral-of-the-blessed-sacrament",
+      "slug": "former-cathedral-of-the-blessed-sacrament",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Former Cathedral of the Blessed Sacrament",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Former Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/2262"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/2262",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:korean-community-of-st-paul-chong-hasang",
+      "slug": "korean-community-of-st-paul-chong-hasang",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Korean Community of St Paul Chong Hasang",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41789"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41789",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:maori-community",
+      "slug": "maori-community",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Maori Community",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41791"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41791",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:mission-christchurch",
+      "slug": "mission-christchurch",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Mission",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/37943"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/37943",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:nazareth-house",
+      "slug": "nazareth-house",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Nazareth House",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41770"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41770",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:parish-of-the-holy-trinity",
+      "slug": "parish-of-the-holy-trinity",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Parish of the Holy Trinity",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St Matthew",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41763"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41763",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:pro-cathedral-of-st-mary",
+      "slug": "pro-cathedral-of-st-mary",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Pro-Cathedral of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Pro-Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Christchurch",
+        "region": "Canterbury",
+        "formatted": "Christchurch, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/5560"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/5560",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-holy-rosary",
+      "slug": "church-of-the-holy-rosary",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cobden",
+        "region": "West Coast",
+        "formatted": "Cobden, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41825"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41825",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-help-of-christians",
+      "slug": "church-of-our-lady-help-of-christians",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Help of Christians",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Culverden",
+        "region": "Canterbury",
+        "formatted": "Culverden, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41794"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41794",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-joseph-darfield",
+      "slug": "church-of-st-joseph-darfield",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Darfield",
+        "region": "Canterbury",
+        "formatted": "Darfield, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41781"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41781",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-andrew",
+      "slug": "church-of-st-andrew",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Andrew",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Diamond Harbour",
+        "region": "Canterbury",
+        "formatted": "Diamond Harbour, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41774"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41774",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-patrick-and-all-saints",
+      "slug": "church-of-st-patrick-and-all-saints",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick and All Saints",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Fairlie",
+        "region": "Canterbury",
+        "formatted": "Fairlie, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41810"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41810",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-of-the-snows",
+      "slug": "church-of-our-lady-of-the-snows",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Snows",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Fox Glacier",
+        "region": "West Coast",
+        "formatted": "Fox Glacier, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41833"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41833",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-of-the-alps",
+      "slug": "church-of-our-lady-of-the-alps",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Alps",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Franz Josef",
+        "region": "West Coast",
+        "formatted": "Franz Josef, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41834"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41834",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Geraldine",
+        "region": "Canterbury",
+        "formatted": "Geraldine, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41815"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41815",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-patrick-greymouth",
+      "slug": "church-of-st-patrick-greymouth",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Greymouth",
+        "region": "West Coast",
+        "formatted": "Greymouth, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41824"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41824",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-of-lourdes",
+      "slug": "church-of-our-lady-of-lourdes",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Haast",
+        "region": "West Coast",
+        "formatted": "Haast, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41835"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41835",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-roch",
+      "slug": "church-of-st-roch",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Roch",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hanmer Springs",
+        "region": "Canterbury",
+        "formatted": "Hanmer Springs, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41795"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41795",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-anne",
+      "slug": "church-of-st-anne",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anne",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hari Hari",
+        "region": "West Coast",
+        "formatted": "Hari Hari, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41836"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41836",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-raphael",
+      "slug": "church-of-st-raphael",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Raphael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hawarden",
+        "region": "Canterbury",
+        "formatted": "Hawarden, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41796"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41796",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-mary-hokitika",
+      "slug": "church-of-st-mary-hokitika",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hokitika",
+        "region": "West Coast",
+        "formatted": "Hokitika, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41829"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41829",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-of-the-river",
+      "slug": "church-of-our-lady-of-the-river",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the River",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jacobs River",
+        "region": "West Coast",
+        "formatted": "Jacobs River, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41837"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41837",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-patrick-kaiapoi",
+      "slug": "church-of-st-patrick-kaiapoi",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of St Peter Chanel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kaiapoi",
+        "region": "Canterbury",
+        "formatted": "Kaiapoi, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41800"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41800",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-paul-kokatahi",
+      "slug": "church-of-st-paul-kokatahi",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kokatahi",
+        "region": "West Coast",
+        "formatted": "Kokatahi, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41830"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41830",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-patrick-kumara",
+      "slug": "church-of-st-patrick-kumara",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kumara",
+        "region": "West Coast",
+        "formatted": "Kumara, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41827"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41827",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-john-the-evangelist",
+      "slug": "church-of-st-john-the-evangelist",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John the Evangelist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Leeston",
+        "region": "Canterbury",
+        "formatted": "Leeston, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41807"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41807",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:sanctuary-of-fourviere",
+      "slug": "sanctuary-of-fourviere",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Sanctuary of Fourvière",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Leithfield",
+        "region": "Canterbury",
+        "formatted": "Leithfield, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/148847"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/148847",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:shrine-of-mary-mother-of-light",
+      "slug": "shrine-of-mary-mother-of-light",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Shrine of Mary, Mother of Light",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Leithfield",
+        "region": "Canterbury",
+        "formatted": "Leithfield, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/148846"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/148846",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-patrick-lincoln",
+      "slug": "church-of-st-patrick-lincoln",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lincoln",
+        "region": "Canterbury",
+        "formatted": "Lincoln, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41808"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41808",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-john-the-evangelist-little-river",
+      "slug": "church-of-st-john-the-evangelist-little-river",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John the Evangelist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Little River",
+        "region": "Canterbury",
+        "formatted": "Little River, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41761"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41761",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-brigid",
+      "slug": "church-of-st-brigid",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Brigid",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of St Peter Chanel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Loburn",
+        "region": "Canterbury",
+        "formatted": "Loburn, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41801"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41801",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-of-the-snows-methven",
+      "slug": "church-of-our-lady-of-the-snows-methven",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Snows",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Methven",
+        "region": "Canterbury",
+        "formatted": "Methven, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41804"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41804",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-sacred-heart-ngahere",
+      "slug": "church-of-the-sacred-heart-ngahere",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ngahere",
+        "region": "West Coast",
+        "formatted": "Ngahere, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41826"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41826",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-sacred-heart-oxford",
+      "slug": "church-of-the-sacred-heart-oxford",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of St Peter Chanel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Oxford",
+        "region": "Canterbury",
+        "formatted": "Oxford, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41802"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41802",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-paul-pareora",
+      "slug": "church-of-st-paul-pareora",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pareora",
+        "region": "Canterbury",
+        "formatted": "Pareora, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41818"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41818",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-of-the-antipodes",
+      "slug": "church-of-our-lady-of-the-antipodes",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Antipodes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pitt Island",
+        "region": "Chatham Islands",
+        "formatted": "Pitt Island, Chatham Islands, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41893"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41893",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-mary-pleasant-point",
+      "slug": "church-of-st-mary-pleasant-point",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pleasant Point",
+        "region": "Canterbury",
+        "formatted": "Pleasant Point, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41816"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41816",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-ita",
+      "slug": "church-of-st-ita",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Ita",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rakaia",
+        "region": "Canterbury",
+        "formatted": "Rakaia, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41805"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41805",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-mary-and-st-francis-de-sales",
+      "slug": "church-of-st-mary-and-st-francis-de-sales",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary and St Francis de Sales",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of St Peter Chanel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rangiora",
+        "region": "Canterbury",
+        "formatted": "Rangiora, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41799"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41799",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-resurrection",
+      "slug": "church-of-the-resurrection",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Resurrection",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rolleston",
+        "region": "Canterbury",
+        "formatted": "Rolleston, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41809"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41809",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-patrick-ross",
+      "slug": "church-of-st-patrick-ross",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ross",
+        "region": "West Coast",
+        "formatted": "Ross, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41831"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41831",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-sacred-heart-runanga",
+      "slug": "church-of-the-sacred-heart-runanga",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Runanga",
+        "region": "West Coast",
+        "formatted": "Runanga, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41828"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41828",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:mission",
+      "slug": "mission",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Mission",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Scargill",
+        "region": "Canterbury",
+        "formatted": "Scargill, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41798"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41798",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-andrew-st-andrews",
+      "slug": "church-of-st-andrew-st-andrews",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Andrew",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "St Andrews",
+        "region": "Canterbury",
+        "formatted": "St Andrews, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41820"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41820",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-good-shepherd",
+      "slug": "church-of-the-good-shepherd",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Good Shepherd",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tekapo",
+        "region": "Canterbury",
+        "formatted": "Tekapo, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41812"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41812",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:chapel-of-st-mary-mackillop",
+      "slug": "chapel-of-st-mary-mackillop",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of St Mary MacKillop",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Temuka",
+        "region": "Canterbury",
+        "formatted": "Temuka, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/148848"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/148848",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-joseph-temuka",
+      "slug": "church-of-st-joseph-temuka",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of St Mary MacKillop",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Temuka",
+        "region": "Canterbury",
+        "formatted": "Temuka, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41814"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41814",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-joseph-timaru",
+      "slug": "church-of-st-joseph-timaru",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Timaru",
+        "region": "Canterbury",
+        "formatted": "Timaru, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41822"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41822",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-thomas",
+      "slug": "church-of-st-thomas",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Timaru",
+        "region": "Canterbury",
+        "formatted": "Timaru, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41821"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41821",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-sacred-heart-timaru",
+      "slug": "church-of-the-sacred-heart-timaru",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of the Holy Family",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Timaru",
+        "region": "Canterbury",
+        "formatted": "Timaru, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41817"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41817",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-the-holy-spirit",
+      "slug": "church-of-the-holy-spirit",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Spirit",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tinwald",
+        "region": "Canterbury",
+        "formatted": "Tinwald, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41806"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41806",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-all-saints",
+      "slug": "church-of-all-saints",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of All Saints",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Twizel",
+        "region": "Canterbury",
+        "formatted": "Twizel, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41813"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41813",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-of-the-rosary",
+      "slug": "church-of-our-lady-of-the-rosary",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waiau",
+        "region": "Canterbury",
+        "formatted": "Waiau, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41797"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41797",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-st-patrick-waimate",
+      "slug": "church-of-st-patrick-waimate",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waimate",
+        "region": "Canterbury",
+        "formatted": "Waimate, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41823"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41823",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-christchurch:church-of-our-lady-of-the-woods",
+      "slug": "church-of-our-lady-of-the-woods",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-christchurch",
+      "jurisdiction_name": "Diocese of Christchurch",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Woods",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Whataroa",
+        "region": "West Coast",
+        "formatted": "Whataroa, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41832"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41832",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

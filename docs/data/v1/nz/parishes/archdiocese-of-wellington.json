@@ -1,0 +1,3750 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "nz",
+  "jurisdiction": {
+    "id": "nz:archdiocese-of-wellington",
+    "slug": "archdiocese-of-wellington",
+    "country_iso2": "nz",
+    "name": "Archdiocese of Wellington",
+    "short_name": "Wellington",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Wellington",
+    "ecclesiastical_province_slug": "wellington",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/well0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/well0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 53,
+    "parishes_url": "./data/v1/nz/parishes/archdiocese-of-wellington.json"
+  },
+  "vicariates": [],
+  "parish_count": 53,
+  "parishes": [
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-mary-blenheim",
+      "slug": "church-of-st-mary-blenheim",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Blenheim",
+        "region": "Marlborough District",
+        "formatted": "Blenheim, Marlborough District, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41566"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41566",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-bernard",
+      "slug": "church-of-st-bernard",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernard",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Brooklyn",
+        "region": "Wellington",
+        "formatted": "Brooklyn, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41567"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41567",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-mary",
+      "slug": "church-of-st-mary",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Carterton",
+        "region": "Wellington",
+        "formatted": "Carterton, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41568"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41568",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-teresa",
+      "slug": "church-of-st-teresa",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Teresa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Featherston",
+        "region": "Wellington",
+        "formatted": "Featherston, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41571"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41571",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-francis-de-sales",
+      "slug": "church-of-st-francis-de-sales",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis de Sales",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Island Bay",
+        "region": "Wellington",
+        "formatted": "Island Bay, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41573"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41573",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-ss-peter-and-paul",
+      "slug": "church-of-ss-peter-and-paul",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Ss Peter and Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Johnsonville",
+        "region": "Wellington",
+        "formatted": "Johnsonville, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41574"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41574",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-the-sacred-heart-kaikoura",
+      "slug": "church-of-the-sacred-heart-kaikoura",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kaikoura",
+        "region": "Canterbury",
+        "formatted": "Kaikoura, Canterbury, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41575"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41575",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-benedict",
+      "slug": "church-of-st-benedict",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Benedict",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Khandallah",
+        "region": "Wellington",
+        "formatted": "Khandallah, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41578"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41578",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-stephen",
+      "slug": "church-of-st-stephen",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Stephen",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of Ss Mary and Joseph Hāto Mere me Hohepa",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuku",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Kuku, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41591"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41591",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of Ss Mary and Joseph Hāto Mere me Hohepa",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Levin",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Levin, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41590"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41590",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-our-lady-of-the-rosary",
+      "slug": "church-of-our-lady-of-the-rosary",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lower Hutt",
+        "region": "Wellington",
+        "formatted": "Lower Hutt, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41610"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41610",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-san-antonio",
+      "slug": "church-of-san-antonio",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Antonio",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lower Hutt",
+        "region": "Wellington",
+        "formatted": "Lower Hutt, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41570"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41570",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-ss-peter-and-paul-lower-hutt",
+      "slug": "church-of-ss-peter-and-paul-lower-hutt",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Ss Peter and Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lower Hutt",
+        "region": "Wellington",
+        "formatted": "Lower Hutt, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41580"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41580",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-bernadette",
+      "slug": "church-of-st-bernadette",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernadette",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lower Hutt",
+        "region": "Wellington",
+        "formatted": "Lower Hutt, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41585"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41585",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-francis-xavier",
+      "slug": "church-of-st-francis-xavier",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lower Hutt",
+        "region": "Wellington",
+        "formatted": "Lower Hutt, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41602"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41602",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-martin-de-porres",
+      "slug": "church-of-st-martin-de-porres",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Martin de Porres",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lower Hutt",
+        "region": "Wellington",
+        "formatted": "Lower Hutt, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41565"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41565",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-michael",
+      "slug": "church-of-st-michael",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Michael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lower Hutt",
+        "region": "Wellington",
+        "formatted": "Lower Hutt, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41603"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41603",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-patrick",
+      "slug": "church-of-st-patrick",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lower Hutt",
+        "region": "Wellington",
+        "formatted": "Lower Hutt, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41609"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41609",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lower Hutt",
+        "region": "Wellington",
+        "formatted": "Lower Hutt, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41594"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41594",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-patrick-masterton",
+      "slug": "church-of-st-patrick-masterton",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Masterton",
+        "region": "Wellington",
+        "formatted": "Masterton, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41581"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41581",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-peter-chanel",
+      "slug": "church-of-st-peter-chanel",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter Chanel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Motueka",
+        "region": "Tasman District",
+        "formatted": "Motueka, Tasman District, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41583"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41583",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-francis-of-assisi",
+      "slug": "church-of-st-francis-of-assisi",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis of Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nelson",
+        "region": "Nelson City",
+        "formatted": "Nelson, Nelson City, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41601"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41601",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-mary-nelson",
+      "slug": "church-of-st-mary-nelson",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nelson",
+        "region": "Nelson City",
+        "formatted": "Nelson, Nelson City, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41586"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41586",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:garin-memorial-chapel",
+      "slug": "garin-memorial-chapel",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Garin Memorial Chapel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Wakapuaka Cemetery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nelson",
+        "region": "Nelson City",
+        "formatted": "Nelson, Nelson City, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/150887"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/150887",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-andrew",
+      "slug": "church-of-st-andrew",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Andrew",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Newlands",
+        "region": "Wellington",
+        "formatted": "Newlands, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41587"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41587",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-mary-otaki",
+      "slug": "church-of-st-mary-otaki",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of Ss Mary and Joseph Hāto Mere me Hohepa",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Otaki",
+        "region": "Wellington",
+        "formatted": "Otaki, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41589"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41589",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-our-lady-of-kapiti",
+      "slug": "church-of-our-lady-of-kapiti",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Kāpiti",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Paraparaumu",
+        "region": "Wellington",
+        "formatted": "Paraparaumu, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41577"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41577",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-joseph-picton",
+      "slug": "church-of-st-joseph-picton",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Picton",
+        "region": "Marlborough District",
+        "formatted": "Picton, Marlborough District, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41595"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41595",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-pius-x",
+      "slug": "church-of-st-pius-x",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Pius X",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Porirua",
+        "region": "Wellington",
+        "formatted": "Porirua, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41607"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41607",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-theresa",
+      "slug": "church-of-st-theresa",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Theresa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Porirua",
+        "region": "Wellington",
+        "formatted": "Porirua, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41596"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41596",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Porirua",
+        "region": "Wellington",
+        "formatted": "Porirua, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41597"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41597",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-the-sacred-heart-porirua",
+      "slug": "church-of-the-sacred-heart-porirua",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Te Parihi o te Ngakau Tapu",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Porirua",
+        "region": "Wellington",
+        "formatted": "Porirua, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41606"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41606",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-joseph-pauatahanui",
+      "slug": "church-of-st-joseph-pauatahanui",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pāuatahanui",
+        "region": "Wellington",
+        "formatted": "Pāuatahanui, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/150884"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/150884",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-the-sacred-heart-reefton",
+      "slug": "church-of-the-sacred-heart-reefton",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Reefton",
+        "region": "West Coast",
+        "formatted": "Reefton, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41598"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41598",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-our-lady-of-perpetual-help",
+      "slug": "church-of-our-lady-of-perpetual-help",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Perpetual Help",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Richmond",
+        "region": "Tasman District",
+        "formatted": "Richmond, Tasman District, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41599"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41599",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-the-sacred-heart-takaka",
+      "slug": "church-of-the-sacred-heart-takaka",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Takaka",
+        "region": "Tasman District",
+        "formatted": "Takaka, Tasman District, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41604"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41604",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-our-lady-of-fatima",
+      "slug": "church-of-our-lady-of-fatima",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tawa",
+        "region": "Wellington",
+        "formatted": "Tawa, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41605"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41605",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-our-lady-of-grace",
+      "slug": "church-of-our-lady-of-grace",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Grace",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Upper Hutt",
+        "region": "Wellington",
+        "formatted": "Upper Hutt, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41572"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41572",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-joseph-upper-hutt",
+      "slug": "church-of-st-joseph-upper-hutt",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Upper Hutt",
+        "region": "Wellington",
+        "formatted": "Upper Hutt, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41608"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41608",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-our-lady-of-fatima-waikanae",
+      "slug": "church-of-our-lady-of-fatima-waikanae",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waikanae",
+        "region": "Wellington",
+        "formatted": "Waikanae, Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41576"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41576",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:chapel-of-our-lady-of-compassion",
+      "slug": "chapel-of-our-lady-of-compassion",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of Our Lady of Compassion",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Monastery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/150886"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/150886",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-anne",
+      "slug": "church-of-st-anne",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anne",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41588"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41588",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-anthony",
+      "slug": "church-of-st-anthony",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anthony",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41600"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41600",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-joseph-wellington",
+      "slug": "church-of-st-joseph-wellington",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41584"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41584",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-patrick-wellington",
+      "slug": "church-of-st-patrick-wellington",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41579"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41579",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-thomas-more",
+      "slug": "church-of-st-thomas-more",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas More",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Otari Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41592"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41592",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-the-holy-cross",
+      "slug": "church-of-the-holy-cross",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41582"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41582",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:futuna-chapel",
+      "slug": "futuna-chapel",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Futuna Chapel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/150885"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/150885",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:metropolitan-cathedral-of-the-sacred-heart",
+      "slug": "metropolitan-cathedral-of-the-sacred-heart",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Metropolitan Cathedral of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/2263"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/2263",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:mission",
+      "slug": "mission",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Mission",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/37942"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/37942",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:national-shrine-of-st-mary-of-the-angels",
+      "slug": "national-shrine-of-st-mary-of-the-angels",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "National Shrine of St Mary of the Angels",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "National Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41611"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41611",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:pro-cathedral-of-st-teresa",
+      "slug": "pro-cathedral-of-st-teresa",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Pro-Cathedral of St Teresa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Pro-Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wellington",
+        "region": "Wellington",
+        "formatted": "Wellington, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/6388"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/6388",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:archdiocese-of-wellington:church-of-st-canice",
+      "slug": "church-of-st-canice",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "archdiocese-of-wellington",
+      "jurisdiction_name": "Archdiocese of Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Canice",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Westport",
+        "region": "West Coast",
+        "formatted": "Westport, West Coast, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41612"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41612",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

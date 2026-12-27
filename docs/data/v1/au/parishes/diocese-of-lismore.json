@@ -1,0 +1,5010 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "au",
+  "jurisdiction": {
+    "id": "au:diocese-of-lismore",
+    "slug": "diocese-of-lismore",
+    "country_iso2": "au",
+    "name": "Diocese of Lismore",
+    "short_name": "Lismore",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Sydney",
+    "ecclesiastical_province_slug": "sydney",
+    "parent_archdiocese_slug": "archdiocese-of-sydney",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/lism0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/lism0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 71,
+    "parishes_url": "./data/v1/au/parishes/diocese-of-lismore.json"
+  },
+  "vicariates": [],
+  "parish_count": 71,
+  "parishes": [
+    {
+      "id": "au:diocese-of-lismore:church-of-our-lady-of-the-rosary",
+      "slug": "church-of-our-lady-of-the-rosary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Alstonville",
+        "region": "National Capital Region",
+        "formatted": "Alstonville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40429"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40429",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-francis-xavier",
+      "slug": "church-of-st-francis-xavier",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ballina",
+        "region": "National Capital Region",
+        "formatted": "Ballina, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40431"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40431",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-kevin",
+      "slug": "church-of-st-kevin",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Kevin",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bangalow",
+        "region": "National Capital Region",
+        "formatted": "Bangalow, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40434"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40434",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-patrick",
+      "slug": "church-of-st-patrick",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Beechwood",
+        "region": "National Capital Region",
+        "formatted": "Beechwood, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40492"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40492",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-patrick-bellbrook",
+      "slug": "church-of-st-patrick-bellbrook",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bellbrook",
+        "region": "National Capital Region",
+        "formatted": "Bellbrook, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40469"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40469",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-mary-mother-of-god",
+      "slug": "church-of-mary-mother-of-god",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Mary, Mother of God",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bellingen",
+        "region": "National Capital Region",
+        "formatted": "Bellingen, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40436"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40436",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-camillus",
+      "slug": "church-of-st-camillus",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Camillus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bilambil",
+        "region": "National Capital Region",
+        "formatted": "Bilambil, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40490"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40490",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-patrick-bonalbo",
+      "slug": "church-of-st-patrick-bonalbo",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bonalbo",
+        "region": "National Capital Region",
+        "formatted": "Bonalbo, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40445"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40445",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-corpus-christi",
+      "slug": "church-of-corpus-christi",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Corpus Christi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bowraville",
+        "region": "National Capital Region",
+        "formatted": "Bowraville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40478"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40478",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-our-lady-of-lourdes",
+      "slug": "church-of-our-lady-of-lourdes",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Brunswick Heads",
+        "region": "National Capital Region",
+        "formatted": "Brunswick Heads, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40472"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40472",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-brigid",
+      "slug": "church-of-st-brigid",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Brigid",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Burringbar",
+        "region": "National Capital Region",
+        "formatted": "Burringbar, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40476"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40476",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-finbarr",
+      "slug": "church-of-st-finbarr",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Finbarr",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Byron Bay",
+        "region": "National Capital Region",
+        "formatted": "Byron Bay, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40435"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40435",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-the-holy-spirit",
+      "slug": "church-of-the-holy-spirit",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Spirit",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Byron Bay",
+        "region": "National Capital Region",
+        "formatted": "Byron Bay, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40433"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40433",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-mary",
+      "slug": "church-of-st-mary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Casino",
+        "region": "National Capital Region",
+        "formatted": "Casino, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40443"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40443",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-augustine",
+      "slug": "church-of-st-augustine",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Augustine",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Coffs Harbour",
+        "region": "National Capital Region",
+        "formatted": "Coffs Harbour, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40452"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40452",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-our-lady-of-mount-carmel",
+      "slug": "church-of-our-lady-of-mount-carmel",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Mount Carmel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Comboyne",
+        "region": "National Capital Region",
+        "formatted": "Comboyne, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40441"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40441",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Coraki",
+        "region": "National Capital Region",
+        "formatted": "Coraki, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40456"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40456",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-therese",
+      "slug": "church-of-st-therese",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Therese",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Coramba",
+        "region": "National Capital Region",
+        "formatted": "Coramba, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40454"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40454",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-mary-immaculate",
+      "slug": "church-of-mary-immaculate",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Mary Immaculate",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cowper",
+        "region": "National Capital Region",
+        "formatted": "Cowper, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40449"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40449",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-the-star-of-the-sea",
+      "slug": "church-of-the-star-of-the-sea",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Crescent Head",
+        "region": "National Capital Region",
+        "formatted": "Crescent Head, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40468"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40468",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dorrigo",
+        "region": "National Capital Region",
+        "formatted": "Dorrigo, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40438"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40438",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-dympna",
+      "slug": "church-of-st-dympna",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Dympna",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunoon",
+        "region": "National Capital Region",
+        "formatted": "Dunoon, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40426"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40426",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-john",
+      "slug": "church-of-st-john",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Evans Head",
+        "region": "National Capital Region",
+        "formatted": "Evans Head, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40458"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40458",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-paul",
+      "slug": "church-of-st-paul",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Glenreagh",
+        "region": "National Capital Region",
+        "formatted": "Glenreagh, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40455"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40455",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-patrick-goolmangar",
+      "slug": "church-of-st-patrick-goolmangar",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Goolmangar",
+        "region": "National Capital Region",
+        "formatted": "Goolmangar, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40427"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40427",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:monastery-of-the-divine-child-of-jesus-of-prague-and-our-lady-of-mount-carmel",
+      "slug": "monastery-of-the-divine-child-of-jesus-of-prague-and-our-lady-of-mount-carmel",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Monastery of the Divine Child of Jesus of Prague and Our Lady of Mount Carmel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Monastery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Goonellabah",
+        "region": "National Capital Region",
+        "formatted": "Goonellabah, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40425"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40425",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-mary-grafton",
+      "slug": "church-of-st-mary-grafton",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Former Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Grafton",
+        "region": "National Capital Region",
+        "formatted": "Grafton, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/6377"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/6377",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-dominic",
+      "slug": "church-of-st-dominic",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Dominic",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Harwood",
+        "region": "National Capital Region",
+        "formatted": "Harwood, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40465"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40465",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-john-iluka",
+      "slug": "church-of-st-john-iluka",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Iluka",
+        "region": "National Capital Region",
+        "formatted": "Iluka, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40464"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40464",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-john-the-evangelist",
+      "slug": "church-of-st-john-the-evangelist",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John the Evangelist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kendall",
+        "region": "National Capital Region",
+        "formatted": "Kendall, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40440"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40440",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-anthony",
+      "slug": "church-of-st-anthony",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anthony",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kingscliff",
+        "region": "National Capital Region",
+        "formatted": "Kingscliff, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40459"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40459",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-our-lady-of-sorrows",
+      "slug": "church-of-our-lady-of-sorrows",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Sorrows",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kyogle",
+        "region": "National Capital Region",
+        "formatted": "Kyogle, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40461"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40461",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-the-star-of-the-sea-lake-cathie",
+      "slug": "church-of-the-star-of-the-sea-lake-cathie",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lake Cathie",
+        "region": "National Capital Region",
+        "formatted": "Lake Cathie, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40484"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40484",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-peter-the-fisherman",
+      "slug": "church-of-st-peter-the-fisherman",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter the Fisherman",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Laurieton",
+        "region": "National Capital Region",
+        "formatted": "Laurieton, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40439"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40439",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-john-lawrence",
+      "slug": "church-of-st-john-lawrence",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lawrence",
+        "region": "National Capital Region",
+        "formatted": "Lawrence, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40451"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40451",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lennox Head",
+        "region": "National Capital Region",
+        "formatted": "Lennox Head, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40432"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40432",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:st-carthages-cathedral",
+      "slug": "st-carthages-cathedral",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St Carthage’s Cathedral",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lismore",
+        "region": "National Capital Region",
+        "formatted": "Lismore, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/2410"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/2410",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-peter",
+      "slug": "church-of-st-peter",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Long Flat",
+        "region": "National Capital Region",
+        "formatted": "Long Flat, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40493"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40493",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-agnes",
+      "slug": "church-of-st-agnes",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Agnes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lord Howe Island",
+        "region": "National Capital Region",
+        "formatted": "Lord Howe Island, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40486"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40486",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-mary-maclean",
+      "slug": "church-of-st-mary-maclean",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "MacLean",
+        "region": "National Capital Region",
+        "formatted": "MacLean, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40462"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40462",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-patrick-macksville",
+      "slug": "church-of-st-patrick-macksville",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Macksville",
+        "region": "National Capital Region",
+        "formatted": "Macksville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40479"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40479",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-our-lady-of-perpetual-succour",
+      "slug": "church-of-our-lady-of-perpetual-succour",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Perpetual Succour",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mallanganee",
+        "region": "National Capital Region",
+        "formatted": "Mallanganee, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40444"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40444",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-john-mullumbimby",
+      "slug": "church-of-st-john-mullumbimby",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mullumbimby",
+        "region": "National Capital Region",
+        "formatted": "Mullumbimby, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40471"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40471",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-the-sacred-heart-murwillumbah",
+      "slug": "church-of-the-sacred-heart-murwillumbah",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Murwillumbah",
+        "region": "National Capital Region",
+        "formatted": "Murwillumbah, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40473"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40473",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-our-lady-star-of-the-sea",
+      "slug": "church-of-our-lady-star-of-the-sea",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nambucca Heads",
+        "region": "National Capital Region",
+        "formatted": "Nambucca Heads, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40477"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40477",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-patrick-nimbin",
+      "slug": "church-of-st-patrick-nimbin",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nimbin",
+        "region": "National Capital Region",
+        "formatted": "Nimbin, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40428"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40428",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:chapel-of-christ-the-king",
+      "slug": "chapel-of-christ-the-king",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of Christ the King",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Port Macquarie",
+        "region": "National Capital Region",
+        "formatted": "Port Macquarie, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40483"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40483",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:chapel-of-st-francis-of-assisi",
+      "slug": "chapel-of-st-francis-of-assisi",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of St Francis of Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Port Macquarie",
+        "region": "National Capital Region",
+        "formatted": "Port Macquarie, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40482"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40482",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-agnes-port-macquarie",
+      "slug": "church-of-st-agnes-port-macquarie",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Agnes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Port Macquarie",
+        "region": "National Capital Region",
+        "formatted": "Port Macquarie, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40481"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40481",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-ss-mary-and-ambrose",
+      "slug": "church-of-ss-mary-and-ambrose",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Ss Mary and Ambrose",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pottsville",
+        "region": "National Capital Region",
+        "formatted": "Pottsville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40460"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40460",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-mary-help-of-christians",
+      "slug": "church-of-mary-help-of-christians",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Mary Help of Christians",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sawtell",
+        "region": "National Capital Region",
+        "formatted": "Sawtell, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40487"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40487",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-patrick-smithtown",
+      "slug": "church-of-st-patrick-smithtown",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Smithtown",
+        "region": "National Capital Region",
+        "formatted": "Smithtown, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40470"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40470",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-patrick-south-grafton",
+      "slug": "church-of-st-patrick-south-grafton",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "South Grafton",
+        "region": "National Capital Region",
+        "formatted": "South Grafton, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/67985"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/67985",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-our-lady-help-of-christians",
+      "slug": "church-of-our-lady-help-of-christians",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Help of Christians",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "South Lismore",
+        "region": "National Capital Region",
+        "formatted": "South Lismore, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40488"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40488",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-our-lady-of-perpetual-succour-south-murwillumbah",
+      "slug": "church-of-our-lady-of-perpetual-succour-south-murwillumbah",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Perpetual Succour",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "South Murwillumbah",
+        "region": "National Capital Region",
+        "formatted": "South Murwillumbah, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40475"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40475",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-james",
+      "slug": "church-of-st-james",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St James",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Stewarts River",
+        "region": "National Capital Region",
+        "formatted": "Stewarts River, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40442"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40442",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-pius-x",
+      "slug": "church-of-st-pius-x",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Pius X",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tabulam",
+        "region": "National Capital Region",
+        "formatted": "Tabulam, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40446"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40446",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-christ-the-king",
+      "slug": "church-of-christ-the-king",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Christ the King",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taylors Arm",
+        "region": "National Capital Region",
+        "formatted": "Taylors Arm, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40480"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40480",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-bernard",
+      "slug": "church-of-st-bernard",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernard",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Telegraph Point",
+        "region": "National Capital Region",
+        "formatted": "Telegraph Point, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40485"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40485",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-joseph-tweed-heads",
+      "slug": "church-of-st-joseph-tweed-heads",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tweed Heads",
+        "region": "National Capital Region",
+        "formatted": "Tweed Heads, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40489"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40489",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-columba",
+      "slug": "church-of-st-columba",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Columba",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Uki",
+        "region": "National Capital Region",
+        "formatted": "Uki, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40474"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40474",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-mary-help-of-christians-ulmarra",
+      "slug": "church-of-mary-help-of-christians-ulmarra",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Mary Help of Christians",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ulmarra",
+        "region": "National Capital Region",
+        "formatted": "Ulmarra, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40450"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40450",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-john-of-the-cross",
+      "slug": "church-of-st-john-of-the-cross",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John of the Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Upper Copmanhurst",
+        "region": "National Capital Region",
+        "formatted": "Upper Copmanhurst, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40448"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40448",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-the-holy-name",
+      "slug": "church-of-the-holy-name",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Name",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Urunga",
+        "region": "National Capital Region",
+        "formatted": "Urunga, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40437"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40437",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-patrick-wardell",
+      "slug": "church-of-st-patrick-wardell",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wardell",
+        "region": "National Capital Region",
+        "formatted": "Wardell, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40430"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40430",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-our-lady-of-lourdes-wauchope",
+      "slug": "church-of-our-lady-of-lourdes-wauchope",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wauchope",
+        "region": "National Capital Region",
+        "formatted": "Wauchope, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40491"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40491",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-all-saints",
+      "slug": "church-of-all-saints",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of All Saints",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "West Kempsey",
+        "region": "National Capital Region",
+        "formatted": "West Kempsey, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40466"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40466",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-john-willawarrin",
+      "slug": "church-of-st-john-willawarrin",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Willawarrin",
+        "region": "National Capital Region",
+        "formatted": "Willawarrin, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40467"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40467",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-all-saints-woodburn",
+      "slug": "church-of-all-saints-woodburn",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of All Saints",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Woodburn",
+        "region": "National Capital Region",
+        "formatted": "Woodburn, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40457"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40457",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-francis-xavier-woolgoolga",
+      "slug": "church-of-st-francis-xavier-woolgoolga",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Woolgoolga",
+        "region": "National Capital Region",
+        "formatted": "Woolgoolga, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40453"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40453",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-lismore:church-of-st-james-yamba",
+      "slug": "church-of-st-james-yamba",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-lismore",
+      "jurisdiction_name": "Diocese of Lismore",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St James",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Yamba",
+        "region": "National Capital Region",
+        "formatted": "Yamba, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40463"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40463",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

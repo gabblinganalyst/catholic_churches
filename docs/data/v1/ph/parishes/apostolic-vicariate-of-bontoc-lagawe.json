@@ -1,0 +1,1602 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:apostolic-vicariate-of-bontoc-lagawe",
+    "slug": "apostolic-vicariate-of-bontoc-lagawe",
+    "country_iso2": "ph",
+    "name": "Apostolic Vicariate of Bontoc-Lagawe",
+    "short_name": "Bontoc-Lagawe",
+    "type": "apostolic_vicariate",
+    "type_label": "Apostolic Vicariate",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "parent_archdiocese_slug": null,
+    "prelate": "Valentin C. Dimoc, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/valentin-c-dimoc-d-d/",
+    "official_website": null,
+    "social_url": "https://facebook.com/APOSTOLICVICARIATEOFBONLAG",
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bont0",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/bont0",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "social_url"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 22,
+    "parishes_url": "./data/v1/ph/parishes/apostolic-vicariate-of-bontoc-lagawe.json"
+  },
+  "vicariates": [],
+  "parish_count": 22,
+  "parishes": [
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-san-antonio-de-padua",
+      "slug": "church-of-san-antonio-de-padua",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Antonio de Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Aguinaldo",
+        "region": "Ifugao",
+        "formatted": "Aguinaldo, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63388"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63388",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-our-lady-of-visitation",
+      "slug": "church-of-our-lady-of-visitation",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Visitation",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Alfonso Lista",
+        "region": "Ifugao",
+        "formatted": "Alfonso Lista, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63379"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63379",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-st-therese-of-the-child-jesus",
+      "slug": "church-of-st-therese-of-the-child-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Therese of the Child Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Asipulo",
+        "region": "Ifugao",
+        "formatted": "Asipulo, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63382"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63382",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Banaue",
+        "region": "Ifugao",
+        "formatted": "Banaue, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63381"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63381",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-our-lady-of-lourdes",
+      "slug": "church-of-our-lady-of-lourdes",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bauko",
+        "region": "Mountain Province",
+        "formatted": "Bauko, Mountain Province, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63372"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63372",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:santa-rita-de-cascia-cathedral",
+      "slug": "santa-rita-de-cascia-cathedral",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Santa Rita de Cascia Cathedral",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bontoc",
+        "region": "Mountain Province",
+        "formatted": "Bontoc, Mountain Province, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3068"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3068",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hapao",
+        "region": "Ifugao",
+        "formatted": "Hapao, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63385"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63385",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-st-paul-the-apostle",
+      "slug": "church-of-st-paul-the-apostle",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Paul the Apostle",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hingyon",
+        "region": "Ifugao",
+        "formatted": "Hingyon, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63383"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63383",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-the-holy-family-hungduan",
+      "slug": "church-of-the-holy-family-hungduan",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hungduan",
+        "region": "Ifugao",
+        "formatted": "Hungduan, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/86775"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/86775",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-the-holy-rosary",
+      "slug": "church-of-the-holy-rosary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kayan",
+        "region": "Mountain Province",
+        "formatted": "Kayan, Mountain Province, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63371"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63371",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kiangan",
+        "region": "Ifugao",
+        "formatted": "Kiangan, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63387"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63387",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-st-joseph-kilong",
+      "slug": "church-of-st-joseph-kilong",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kilong",
+        "region": "Mountain Province",
+        "formatted": "Kilong, Mountain Province, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63376"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63376",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:proto-cathedral-of-st-mary-magdalene",
+      "slug": "proto-cathedral-of-st-mary-magdalene",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Proto-Cathedral of St. Mary Magdalene",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Former Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lagawe",
+        "region": "Ifugao",
+        "formatted": "Lagawe, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/6740"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/6740",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-st-francis-of-assisi",
+      "slug": "church-of-st-francis-of-assisi",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Francis of Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lamut",
+        "region": "Ifugao",
+        "formatted": "Lamut, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63380"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63380",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-our-lady-of-assumption",
+      "slug": "church-of-our-lady-of-assumption",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Assumption",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mayoyao",
+        "region": "Ifugao",
+        "formatted": "Mayoyao, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63384"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63384",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-san-roque",
+      "slug": "church-of-san-roque",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Roque",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Natonin",
+        "region": "Mountain Province",
+        "formatted": "Natonin, Mountain Province, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63375"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63375",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-san-gabriel",
+      "slug": "church-of-san-gabriel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Gabriel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Paracelis",
+        "region": "Mountain Province",
+        "formatted": "Paracelis, Mountain Province, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63378"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63378",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-st-joseph-sabangan",
+      "slug": "church-of-st-joseph-sabangan",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sabangan",
+        "region": "Mountain Province",
+        "formatted": "Sabangan, Mountain Province, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63377"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63377",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-our-lady-of-assumption-sadanga",
+      "slug": "church-of-our-lady-of-assumption-sadanga",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Assumption",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sadanga",
+        "region": "Mountain Province",
+        "formatted": "Sadanga, Mountain Province, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63373"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63373",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-the-holy-family-sadsadan",
+      "slug": "church-of-the-holy-family-sadsadan",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sadsadan",
+        "region": "Mountain Province",
+        "formatted": "Sadsadan, Mountain Province, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63374"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63374",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:church-of-santo-nino",
+      "slug": "church-of-santo-nino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santo Niño",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tinoc",
+        "region": "Ifugao",
+        "formatted": "Tinoc, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63386"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63386",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe:shrine-of-divine-mercy",
+      "slug": "shrine-of-divine-mercy",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "jurisdiction_name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Shrine of Divine Mercy",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tungngod",
+        "region": "Ifugao",
+        "formatted": "Tungngod, Ifugao, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/148776"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/148776",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "my",
+  "country_name": "Malaysia",
+  "accessed_at": "2026-12-27",
+  "total_jurisdictions": 9,
+  "enriched_jurisdictions": 9,
+  "total_parishes": 220,
+  "type_counts": {
+    "metropolitan_archdiocese": 3,
+    "suffragan_diocese": 6
+  },
+  "ecclesiastical_provinces": [
+    {
+      "slug": "kota-kinabalu",
+      "name": "Kota Kinabalu",
+      "jurisdiction_count": 3,
+      "parish_count": 36
+    },
+    {
+      "slug": "kuala-lumpur",
+      "name": "Kuala Lumpur",
+      "jurisdiction_count": 3,
+      "parish_count": 140
+    },
+    {
+      "slug": "kuching",
+      "name": "Kuching",
+      "jurisdiction_count": 3,
+      "parish_count": 44
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "my:archdiocese-of-kota-kinabalu",
+      "slug": "archdiocese-of-kota-kinabalu",
+      "country_iso2": "my",
+      "name": "Archdiocese of Kota Kinabalu",
+      "short_name": "Kota Kinabalu",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kota Kinabalu",
+      "ecclesiastical_province_slug": "kota-kinabalu",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kota0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kota0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 19,
+      "parishes_url": "./data/v1/my/parishes/archdiocese-of-kota-kinabalu.json"
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur",
+      "slug": "archdiocese-of-kuala-lumpur",
+      "country_iso2": "my",
+      "name": "Archdiocese of Kuala Lumpur",
+      "short_name": "Kuala Lumpur",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kual0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kual0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 60,
+      "parishes_url": "./data/v1/my/parishes/archdiocese-of-kuala-lumpur.json"
+    },
+    {
+      "id": "my:archdiocese-of-kuching",
+      "slug": "archdiocese-of-kuching",
+      "country_iso2": "my",
+      "name": "Archdiocese of Kuching",
+      "short_name": "Kuching",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kuch0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kuch0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 22,
+      "parishes_url": "./data/v1/my/parishes/archdiocese-of-kuching.json"
+    },
+    {
+      "id": "my:diocese-of-keningau",
+      "slug": "diocese-of-keningau",
+      "country_iso2": "my",
+      "name": "Diocese of Keningau",
+      "short_name": "Keningau",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kota Kinabalu",
+      "ecclesiastical_province_slug": "kota-kinabalu",
+      "parent_archdiocese_slug": "archdiocese-of-kota-kinabalu",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/keni0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/keni0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 12,
+      "parishes_url": "./data/v1/my/parishes/diocese-of-keningau.json"
+    },
+    {
+      "id": "my:diocese-of-melaka-johor",
+      "slug": "diocese-of-melaka-johor",
+      "country_iso2": "my",
+      "name": "Diocese of Melaka-Johor",
+      "short_name": "Melaka-Johor",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "parent_archdiocese_slug": "archdiocese-of-kuala-lumpur",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/mela0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/mela0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 45,
+      "parishes_url": "./data/v1/my/parishes/diocese-of-melaka-johor.json"
+    },
+    {
+      "id": "my:diocese-of-miri",
+      "slug": "diocese-of-miri",
+      "country_iso2": "my",
+      "name": "Diocese of Miri",
+      "short_name": "Miri",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "parent_archdiocese_slug": "archdiocese-of-kuching",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/miri0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/miri0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 7,
+      "parishes_url": "./data/v1/my/parishes/diocese-of-miri.json"
+    },
+    {
+      "id": "my:diocese-of-penang",
+      "slug": "diocese-of-penang",
+      "country_iso2": "my",
+      "name": "Diocese of Penang",
+      "short_name": "Penang",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "parent_archdiocese_slug": "archdiocese-of-kuala-lumpur",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pena0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/pena0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 35,
+      "parishes_url": "./data/v1/my/parishes/diocese-of-penang.json"
+    },
+    {
+      "id": "my:diocese-of-sandakan",
+      "slug": "diocese-of-sandakan",
+      "country_iso2": "my",
+      "name": "Diocese of Sandakan",
+      "short_name": "Sandakan",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kota Kinabalu",
+      "ecclesiastical_province_slug": "kota-kinabalu",
+      "parent_archdiocese_slug": "archdiocese-of-kota-kinabalu",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sand2"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sand2",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 5,
+      "parishes_url": "./data/v1/my/parishes/diocese-of-sandakan.json"
+    },
+    {
+      "id": "my:diocese-of-sibu",
+      "slug": "diocese-of-sibu",
+      "country_iso2": "my",
+      "name": "Diocese of Sibu",
+      "short_name": "Sibu",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "parent_archdiocese_slug": "archdiocese-of-kuching",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sibu0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sibu0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 15,
+      "parishes_url": "./data/v1/my/parishes/diocese-of-sibu.json"
+    }
+  ]
+}

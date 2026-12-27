@@ -1,0 +1,1952 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:diocese-of-butuan",
+    "slug": "diocese-of-butuan",
+    "country_iso2": "ph",
+    "name": "Diocese of Butuan",
+    "short_name": "Butuan",
+    "type": "suffragan_diocese",
+    "type_label": "Suffragan Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "cagayan-de-oro",
+    "ecclesiastical_province_name": "Cagayan de Oro",
+    "parent_archdiocese_slug": "archdiocese-of-cagayan-de-oro",
+    "prelate": "Cosme Damian R. Almedilla, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/cosme-damian-r-almedilla-dd/",
+    "official_website": null,
+    "social_url": "https://www.facebook.com/bxudiocesecommunications/",
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/butu0",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/butu0",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "social_url"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 27,
+    "parishes_url": "./data/v1/ph/parishes/diocese-of-butuan.json"
+  },
+  "vicariates": [],
+  "parish_count": 27,
+  "parishes": [
+    {
+      "id": "ph:diocese-of-butuan:church-of-st-jude-thaddeus",
+      "slug": "church-of-st-jude-thaddeus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Jude Thaddeus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Alviola",
+        "region": "National Capital Region",
+        "formatted": "Alviola, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63870"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63870",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-the-holy-cross",
+      "slug": "church-of-the-holy-cross",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ampayon",
+        "region": "National Capital Region",
+        "formatted": "Ampayon, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63868"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63868",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-st-ezekiel-moreno",
+      "slug": "church-of-st-ezekiel-moreno",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Ezekiel Moreno",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Baan",
+        "region": "National Capital Region",
+        "formatted": "Baan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63869"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63869",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-st-james-the-great",
+      "slug": "church-of-st-james-the-great",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. James the Great",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Buenavista",
+        "region": "National Capital Region",
+        "formatted": "Buenavista, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63878"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63878",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:birhen-sa-kasilak-mindanao-shrine",
+      "slug": "birhen-sa-kasilak-mindanao-shrine",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Birhen Sa Kasilak Mindanao Shrine",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish, Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Butuan City",
+        "region": "National Capital Region",
+        "formatted": "Butuan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63864"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63864",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-our-lady-of-fatima",
+      "slug": "church-of-our-lady-of-fatima",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Butuan City",
+        "region": "National Capital Region",
+        "formatted": "Butuan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63866"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63866",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-our-mother-of-perpetual-help",
+      "slug": "church-of-our-mother-of-perpetual-help",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Mother of Perpetual Help",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Butuan City",
+        "region": "National Capital Region",
+        "formatted": "Butuan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63861"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63861",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-san-isidro-labrador",
+      "slug": "church-of-san-isidro-labrador",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Isidro Labrador",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Butuan City",
+        "region": "National Capital Region",
+        "formatted": "Butuan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63867"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63867",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-san-vicente-ferrer",
+      "slug": "church-of-san-vicente-ferrer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Vicente Ferrer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Butuan City",
+        "region": "National Capital Region",
+        "formatted": "Butuan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63865"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63865",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Butuan City",
+        "region": "National Capital Region",
+        "formatted": "Butuan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63863"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63863",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:diocesan-shrine-of-santo-nino",
+      "slug": "diocesan-shrine-of-santo-nino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Diocesan Shrine of Santo Niño",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish, Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Butuan City",
+        "region": "National Capital Region",
+        "formatted": "Butuan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63862"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63862",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:st-joseph-cathedral-shrine",
+      "slug": "st-joseph-cathedral-shrine",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St. Joseph Cathedral Shrine",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Shrine, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Butuan City",
+        "region": "National Capital Region",
+        "formatted": "Butuan City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/1919"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/1919",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-nuestra-senora-del-rosario",
+      "slug": "church-of-nuestra-senora-del-rosario",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Nuestra Señora del Rosario",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cabadbaran",
+        "region": "National Capital Region",
+        "formatted": "Cabadbaran, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63875"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63875",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-virgen-de-la-candelaria",
+      "slug": "church-of-virgen-de-la-candelaria",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Virgen de la Candelaria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cabadbaran",
+        "region": "National Capital Region",
+        "formatted": "Cabadbaran, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63877"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63877",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-our-lady-of-mount-carmel",
+      "slug": "church-of-our-lady-of-mount-carmel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Mount Carmel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Carmen",
+        "region": "National Capital Region",
+        "formatted": "Carmen, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63880"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63880",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-our-lady-of-assumption",
+      "slug": "church-of-our-lady-of-assumption",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Assumption",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jabonga",
+        "region": "National Capital Region",
+        "formatted": "Jabonga, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63885"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63885",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-the-immaculate-heart-of-mary",
+      "slug": "church-of-the-immaculate-heart-of-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Heart of Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kitcharao",
+        "region": "National Capital Region",
+        "formatted": "Kitcharao, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63886"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63886",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-our-lady-of-snows",
+      "slug": "church-of-our-lady-of-snows",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Snows",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Las Nieves",
+        "region": "National Capital Region",
+        "formatted": "Las Nieves, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63871"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63871",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-santa-cruz",
+      "slug": "church-of-santa-cruz",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santa Cruz",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lingayao",
+        "region": "National Capital Region",
+        "formatted": "Lingayao, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63872"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63872",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-our-lady-of-the-rosary",
+      "slug": "church-of-our-lady-of-the-rosary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Magallanes",
+        "region": "National Capital Region",
+        "formatted": "Magallanes, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63876"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63876",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-st-michael-the-archangel",
+      "slug": "church-of-st-michael-the-archangel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Michael the Archangel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nasipit",
+        "region": "National Capital Region",
+        "formatted": "Nasipit, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63879"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63879",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-st-isidore-the-farmer",
+      "slug": "church-of-st-isidore-the-farmer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Isidore the Farmer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Remedios T. Romualdez",
+        "region": "National Capital Region",
+        "formatted": "Remedios T. Romualdez, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63874"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63874",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-san-isidro-labrador-rizal",
+      "slug": "church-of-san-isidro-labrador-rizal",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Isidro Labrador",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rizal",
+        "region": "National Capital Region",
+        "formatted": "Rizal, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63881"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63881",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-st-james-the-great-santiago",
+      "slug": "church-of-st-james-the-great-santiago",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. James the Great",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Santiago",
+        "region": "National Capital Region",
+        "formatted": "Santiago, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63884"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63884",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-san-miguel-arkanghel",
+      "slug": "church-of-san-miguel-arkanghel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Miguel Arkanghel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Simbalan",
+        "region": "National Capital Region",
+        "formatted": "Simbalan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63882"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63882",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-st-anne",
+      "slug": "church-of-st-anne",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Anne",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tubay",
+        "region": "National Capital Region",
+        "formatted": "Tubay, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63883"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63883",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-butuan:church-of-christ-the-king",
+      "slug": "church-of-christ-the-king",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-butuan",
+      "jurisdiction_name": "Diocese of Butuan",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Christ the King",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tungao",
+        "region": "National Capital Region",
+        "formatted": "Tungao, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/63873"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/63873",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

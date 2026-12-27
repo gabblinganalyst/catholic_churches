@@ -1,0 +1,4380 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "id",
+  "jurisdiction": {
+    "id": "id:archdiocese-of-makassar",
+    "slug": "archdiocese-of-makassar",
+    "country_iso2": "id",
+    "name": "Archdiocese of Makassar",
+    "short_name": "Makassar",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Makassar",
+    "ecclesiastical_province_slug": "makassar",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/maka0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/maka0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 62,
+    "parishes_url": "./data/v1/id/parishes/archdiocese-of-makassar.json"
+  },
+  "vicariates": [],
+  "parish_count": 62,
+  "parishes": [
+    {
+      "id": "id:archdiocese-of-makassar:gereja-kristus-raja",
+      "slug": "gereja-kristus-raja",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Raja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Andalas",
+        "region": "Sulawesi Selatan",
+        "formatted": "Andalas, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110439"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110439",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santa-maria-de-fatima",
+      "slug": "gereja-santa-maria-de-fatima",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria de Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bantaeng",
+        "region": "Sulawesi Selatan",
+        "formatted": "Bantaeng, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110449"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110449",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-yusuf-pekerja",
+      "slug": "gereja-santo-yusuf-pekerja",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yusuf Pekerja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Baras",
+        "region": "Sulawesi Barat",
+        "formatted": "Baras, Sulawesi Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110471"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110471",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-martinus",
+      "slug": "gereja-santo-martinus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Martinus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bone-Bone",
+        "region": "Sulawesi Selatan",
+        "formatted": "Bone-Bone, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110455"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110455",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-stasi-yohanes-maria-vianney",
+      "slug": "gereja-stasi-yohanes-maria-vianney",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Yohanes Maria Vianney",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. John Vianney",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Buntu Burake",
+        "region": "Sulawesi Selatan",
+        "formatted": "Buntu Burake, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/115266"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/115266",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:patung-yesus-memberkati",
+      "slug": "patung-yesus-memberkati",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Patung Yesus Memberkati",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Buntu Burake",
+        "region": "Sulawesi Selatan",
+        "formatted": "Buntu Burake, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/115265"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/115265",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-renya-rosari",
+      "slug": "gereja-renya-rosari",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Renya Rosari",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Deri",
+        "region": "Sulawesi Selatan",
+        "formatted": "Deri, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110465"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110465",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-paulus",
+      "slug": "gereja-santo-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ge’tengan",
+        "region": "Sulawesi Selatan",
+        "formatted": "Ge’tengan, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110458"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110458",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-yoseph-pekerja",
+      "slug": "gereja-santo-yoseph-pekerja",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yoseph Pekerja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Gotong-Gotong",
+        "region": "Sulawesi Selatan",
+        "formatted": "Gotong-Gotong, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110440"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110440",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-maria-ratu-rosari",
+      "slug": "gereja-maria-ratu-rosari",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Maria Ratu Rosari",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kare",
+        "region": "Sulawesi Selatan",
+        "formatted": "Kare, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110441"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110441",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-clemens",
+      "slug": "gereja-santo-clemens",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Clemens",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kendari",
+        "region": "Sulawesi Tenggara",
+        "formatted": "Kendari, Sulawesi Tenggara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110478"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110478",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-fransiskus-xaverius",
+      "slug": "gereja-santo-fransiskus-xaverius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Xaverius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kendari",
+        "region": "Sulawesi Tenggara",
+        "formatted": "Kendari, Sulawesi Tenggara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110479"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110479",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-paulus-kendari",
+      "slug": "gereja-santo-paulus-kendari",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kendari",
+        "region": "Sulawesi Tenggara",
+        "formatted": "Kendari, Sulawesi Tenggara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110480"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110480",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-clemens-kolaka",
+      "slug": "gereja-santo-clemens-kolaka",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Clemens",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kolaka",
+        "region": "Sulawesi Tenggara",
+        "formatted": "Kolaka, Sulawesi Tenggara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110481"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110481",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-maria-bunda-allah",
+      "slug": "gereja-maria-bunda-allah",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Maria Bunda Allah",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kondodewata",
+        "region": "Sulawesi Barat",
+        "formatted": "Kondodewata, Sulawesi Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110464"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110464",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-mikael",
+      "slug": "gereja-santo-mikael",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Mikael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Labasa",
+        "region": "Sulawesi Tenggara",
+        "formatted": "Labasa, Sulawesi Tenggara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110482"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110482",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-yosef",
+      "slug": "gereja-santo-yosef",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yosef",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lamasi",
+        "region": "Sulawesi Selatan",
+        "formatted": "Lamasi, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110452"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110452",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-yohanes-rasul",
+      "slug": "gereja-santo-yohanes-rasul",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Rasul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. John the Apostle",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lolibu",
+        "region": "Sulawesi Tenggara",
+        "formatted": "Lolibu, Sulawesi Tenggara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/151164"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/151164",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-hati-tak-bernoda-santo-perawan-maria",
+      "slug": "gereja-hati-tak-bernoda-santo-perawan-maria",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Hati Tak Bernoda Santo Perawan Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Makale",
+        "region": "Sulawesi Selatan",
+        "formatted": "Makale, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110460"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110460",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-stasi-santo-paulus",
+      "slug": "gereja-stasi-santo-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Paul",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Makale",
+        "region": "Sulawesi Selatan",
+        "formatted": "Makale, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153873"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153873",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-stasi-santo-petrus",
+      "slug": "gereja-stasi-santo-petrus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Peter",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Makale",
+        "region": "Sulawesi Selatan",
+        "formatted": "Makale, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153872"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153872",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-stasi-santo-petrus-kanisius",
+      "slug": "gereja-stasi-santo-petrus-kanisius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santo Petrus Kanisius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Peter Canisius",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Makale",
+        "region": "Sulawesi Selatan",
+        "formatted": "Makale, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153874"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153874",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gua-maria-bumi-rajawali",
+      "slug": "gua-maria-bumi-rajawali",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gua Maria Bumi Rajawali",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Makassar",
+        "region": "Sulawesi Selatan",
+        "formatted": "Makassar, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/151309"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/151309",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:katedral-hati-kudus-yesus-yang-mahakudus",
+      "slug": "katedral-hati-kudus-yesus-yang-mahakudus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Katedral Hati Kudus Yesus yang Mahakudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Makassar",
+        "region": "Sulawesi Selatan",
+        "formatted": "Makassar, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3541"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3541",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:seminari-menengah-santo-petrus-claver",
+      "slug": "seminari-menengah-santo-petrus-claver",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminari Menengah Santo Petrus Claver",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Makassar",
+        "region": "Sulawesi Selatan",
+        "formatted": "Makassar, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150556"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150556",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santa-perawan-maria-diangkat-ke-surga",
+      "slug": "gereja-santa-perawan-maria-diangkat-ke-surga",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Perawan Maria Diangkat Ke Surga",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mamajang",
+        "region": "Sulawesi Selatan",
+        "formatted": "Mamajang, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110442"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110442",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-petrus",
+      "slug": "gereja-santo-petrus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mamasa",
+        "region": "Sulawesi Barat",
+        "formatted": "Mamasa, Sulawesi Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110473"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110473",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santa-maria",
+      "slug": "gereja-santa-maria",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mamuju",
+        "region": "Sulawesi Barat",
+        "formatted": "Mamuju, Sulawesi Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110472"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110472",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-bunda-maria",
+      "slug": "gereja-bunda-maria",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Bunda Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mandai",
+        "region": "Sulawesi Selatan",
+        "formatted": "Mandai, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110447"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110447",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-petrus-mangkutana",
+      "slug": "gereja-santo-petrus-mangkutana",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mangkutana",
+        "region": "Sulawesi Selatan",
+        "formatted": "Mangkutana, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110456"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110456",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-yakobus",
+      "slug": "gereja-santo-yakobus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yakobus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mariso",
+        "region": "Sulawesi Selatan",
+        "formatted": "Mariso, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110443"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110443",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-fransiskus-xaverius-messawa",
+      "slug": "gereja-santo-fransiskus-xaverius-messawa",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Xaverius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Messawa",
+        "region": "Sulawesi Barat",
+        "formatted": "Messawa, Sulawesi Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110474"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110474",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-yohanes-rasul-minanga",
+      "slug": "gereja-santo-yohanes-rasul-minanga",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Rasul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Minanga",
+        "region": "Sulawesi Selatan",
+        "formatted": "Minanga, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110459"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110459",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-petrus-nanggala",
+      "slug": "gereja-santo-petrus-nanggala",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nanggala",
+        "region": "Sulawesi Selatan",
+        "formatted": "Nanggala, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110466"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110466",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-kristus-raja-nonongan",
+      "slug": "gereja-kristus-raja-nonongan",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Raja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nonongan",
+        "region": "Sulawesi Selatan",
+        "formatted": "Nonongan, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110467"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110467",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-petrus-padang-sappa",
+      "slug": "gereja-santo-petrus-padang-sappa",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Padang Sappa",
+        "region": "Sulawesi Selatan",
+        "formatted": "Padang Sappa, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110453"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110453",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-mikael-palopo",
+      "slug": "gereja-santo-mikael-palopo",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Mikael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Palopo",
+        "region": "Sulawesi Selatan",
+        "formatted": "Palopo, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110451"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110451",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-fransiskus-assisi",
+      "slug": "gereja-santo-fransiskus-assisi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Panakkukang",
+        "region": "Sulawesi Selatan",
+        "formatted": "Panakkukang, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110444"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110444",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-petrus-pangli",
+      "slug": "gereja-santo-petrus-pangli",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pangli",
+        "region": "Sulawesi Selatan",
+        "formatted": "Pangli, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110468"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110468",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-petrus-rasul",
+      "slug": "gereja-santo-petrus-rasul",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus Rasul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Parepare",
+        "region": "Sulawesi Selatan",
+        "formatted": "Parepare, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110448"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110448",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santa-perawan-maria-bunda-pengharapan-suci",
+      "slug": "gereja-santa-perawan-maria-bunda-pengharapan-suci",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Perawan Maria Bunda Pengharapan Suci",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Paroki Soppeng",
+        "region": "Sulawesi Selatan",
+        "formatted": "Paroki Soppeng, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110450"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110450",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:pusat-ziarah-maria-segala-bangsa",
+      "slug": "pusat-ziarah-maria-segala-bangsa",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Pusat Ziarah Maria Segala Bangsa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pena",
+        "region": "Sulawesi Barat",
+        "formatted": "Pena, Sulawesi Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/151167"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/151167",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-yoseph",
+      "slug": "gereja-santo-yoseph",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yoseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Polewali",
+        "region": "Sulawesi Barat",
+        "formatted": "Polewali, Sulawesi Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110475"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110475",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-yohanes-pemandi",
+      "slug": "gereja-santo-yohanes-pemandi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Pemandi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Raha",
+        "region": "Sulawesi Tenggara",
+        "formatted": "Raha, Sulawesi Tenggara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110483"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110483",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santa-theresia",
+      "slug": "gereja-santa-theresia",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Theresia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rantepao",
+        "region": "Sulawesi Selatan",
+        "formatted": "Rantepao, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110469"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110469",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-paulus-rantetayo",
+      "slug": "gereja-santo-paulus-rantetayo",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rantetayo",
+        "region": "Sulawesi Selatan",
+        "formatted": "Rantetayo, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110461"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110461",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-maria-ratu-rosari-rantetiku",
+      "slug": "gereja-maria-ratu-rosari-rantetiku",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Maria Ratu Rosari",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Mary Queen of the Rosary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rantetiku",
+        "region": "Sulawesi Selatan",
+        "formatted": "Rantetiku, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/151162"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/151162",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-antonius",
+      "slug": "gereja-santo-antonius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Antonius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rembon",
+        "region": "Sulawesi Selatan",
+        "formatted": "Rembon, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110462"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110462",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-siti-maryam",
+      "slug": "gereja-siti-maryam",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Siti Maryam",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Saluampak",
+        "region": "Sulawesi Selatan",
+        "formatted": "Saluampak, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110454"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110454",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-kristus-imam-agung-abadi",
+      "slug": "gereja-kristus-imam-agung-abadi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Imam Agung Abadi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sangalla",
+        "region": "Sulawesi Selatan",
+        "formatted": "Sangalla, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110463"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110463",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:seminari-tahun-orientasi-rohani-santo-johanes-maria-vianney",
+      "slug": "seminari-tahun-orientasi-rohani-santo-johanes-maria-vianney",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminari Tahun Orientasi Rohani Santo Johanes Maria Vianney",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sanggalla",
+        "region": "Sulawesi Selatan",
+        "formatted": "Sanggalla, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150555"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150555",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:pusat-ziarah-keluarga-kudus-nazaret",
+      "slug": "pusat-ziarah-keluarga-kudus-nazaret",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Pusat Ziarah Keluarga Kudus Nazaret",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sa’pak Bayo-Bayo",
+        "region": "Sulawesi Selatan",
+        "formatted": "Sa’pak Bayo-Bayo, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/151166"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/151166",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-maria-immaculata",
+      "slug": "gereja-maria-immaculata",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Maria Immaculata",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sorowako",
+        "region": "Sulawesi Selatan",
+        "formatted": "Sorowako, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110457"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110457",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-maria-rosa-mystica",
+      "slug": "gereja-maria-rosa-mystica",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Maria Rosa Mystica",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sudiang",
+        "region": "Sulawesi Selatan",
+        "formatted": "Sudiang, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110446"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110446",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-simon-petrus-gembala-baik",
+      "slug": "gereja-simon-petrus-gembala-baik",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Simon Petrus Gembala Baik",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sungguminasa",
+        "region": "Sulawesi Selatan",
+        "formatted": "Sungguminasa, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110485"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110485",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-giovanni-don-bosco",
+      "slug": "gereja-santo-giovanni-don-bosco",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Giovanni don Bosco",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Suppiran",
+        "region": "Sulawesi Selatan",
+        "formatted": "Suppiran, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110477"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110477",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-fransiskus",
+      "slug": "gereja-santo-fransiskus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Francis",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tampo",
+        "region": "Sulawesi Selatan",
+        "formatted": "Tampo, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/151165"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/151165",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-paulus-tello",
+      "slug": "gereja-santo-paulus-tello",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tello",
+        "region": "Sulawesi Selatan",
+        "formatted": "Tello, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110445"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110445",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santo-mikhael",
+      "slug": "gereja-santo-mikhael",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Mikhael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tobadak",
+        "region": "Sulawesi Barat",
+        "formatted": "Tobadak, Sulawesi Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110476"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110476",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-santa-maria-tombang-lambe",
+      "slug": "gereja-santa-maria-tombang-lambe",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tombang Lambe",
+        "region": "Sulawesi Selatan",
+        "formatted": "Tombang Lambe, Sulawesi Selatan, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110470"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110470",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gereja-roh-kudus",
+      "slug": "gereja-roh-kudus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Roh Kudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Unaaha",
+        "region": "Sulawesi Tenggara",
+        "formatted": "Unaaha, Sulawesi Tenggara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/110484"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/110484",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-makassar:gua-maria",
+      "slug": "gua-maria",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-makassar",
+      "jurisdiction_name": "Archdiocese of Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "ecclesiastical_province_name": "Makassar",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gua Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Unaaha",
+        "region": "Sulawesi Tenggara",
+        "formatted": "Unaaha, Sulawesi Tenggara, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/151168"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/151168",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

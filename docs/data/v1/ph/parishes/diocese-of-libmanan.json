@@ -1,0 +1,2232 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:diocese-of-libmanan",
+    "slug": "diocese-of-libmanan",
+    "country_iso2": "ph",
+    "name": "Diocese of Libmanan",
+    "short_name": "Libmanan",
+    "type": "suffragan_diocese",
+    "type_label": "Suffragan Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "caceres",
+    "ecclesiastical_province_name": "Caceres",
+    "parent_archdiocese_slug": "archdiocese-of-caceres",
+    "prelate": "Jose R. Rojas, Jr., D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/jose-r-rojas-jr-d-d/",
+    "official_website": "https://libmanandiocese.org/",
+    "social_url": null,
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/libm0",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/libm0",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "official_website"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 31,
+    "parishes_url": "./data/v1/ph/parishes/diocese-of-libmanan.json"
+  },
+  "vicariates": [],
+  "parish_count": 31,
+  "parishes": [
+    {
+      "id": "ph:diocese-of-libmanan:church-of-our-lady-of-peace-and-good-voyage",
+      "slug": "church-of-our-lady-of-peace-and-good-voyage",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Peace and Good Voyage",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Antipolo",
+        "region": "National Capital Region",
+        "formatted": "Antipolo, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64416"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64416",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-our-lady-of-lourdes",
+      "slug": "church-of-our-lady-of-lourdes",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bahao",
+        "region": "National Capital Region",
+        "formatted": "Bahao, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64427"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64427",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-joseph-the-patriarch",
+      "slug": "church-of-st-joseph-the-patriarch",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph the Patriarch",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bahay",
+        "region": "National Capital Region",
+        "formatted": "Bahay, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64422"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64422",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-nuestra-senora-de-salvacion",
+      "slug": "church-of-nuestra-senora-de-salvacion",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Nuestra Señora de Salvacion",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Banga Caves",
+        "region": "National Capital Region",
+        "formatted": "Banga Caves, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64441"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64441",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-paschal-baylon",
+      "slug": "church-of-st-paschal-baylon",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Paschal Baylon",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Barcelonita",
+        "region": "National Capital Region",
+        "formatted": "Barcelonita, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64423"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64423",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-anthony-of-padua",
+      "slug": "church-of-st-anthony-of-padua",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Anthony of Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Binahian",
+        "region": "National Capital Region",
+        "formatted": "Binahian, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64442"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64442",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-bernardine-of-siena",
+      "slug": "church-of-st-bernardine-of-siena",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Bernardine of Siena",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cabusao",
+        "region": "National Capital Region",
+        "formatted": "Cabusao, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64424"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64424",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-infant-jesus-of-prague",
+      "slug": "church-of-infant-jesus-of-prague",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Infant Jesus of Prague",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Calagbangan",
+        "region": "National Capital Region",
+        "formatted": "Calagbangan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64436"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64436",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-francis-of-assisi",
+      "slug": "church-of-st-francis-of-assisi",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Francis of Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cambalidio",
+        "region": "National Capital Region",
+        "formatted": "Cambalidio, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64429"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64429",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-john-paul-ii",
+      "slug": "church-of-st-john-paul-ii",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. John Paul II",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Casay",
+        "region": "National Capital Region",
+        "formatted": "Casay, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64435"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64435",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-sagrada-familia",
+      "slug": "church-of-sagrada-familia",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Sagrada Familia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Colacling",
+        "region": "National Capital Region",
+        "formatted": "Colacling, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64434"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64434",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-santa-rita-de-cascia",
+      "slug": "church-of-santa-rita-de-cascia",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santa Rita de Cascia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Del Gallego",
+        "region": "National Capital Region",
+        "formatted": "Del Gallego, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64438"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64438",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-san-lorenzo-de-manila",
+      "slug": "church-of-san-lorenzo-de-manila",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Lorenzo de Manila",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Godofredo Reyes Sr.",
+        "region": "National Capital Region",
+        "formatted": "Godofredo Reyes Sr., National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64440"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64440",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:cathedral-of-st-james-the-apostle",
+      "slug": "cathedral-of-st-james-the-apostle",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cathedral of St. James the Apostle",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Libmanan",
+        "region": "National Capital Region",
+        "formatted": "Libmanan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3072"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3072",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-peter-baptist",
+      "slug": "church-of-st-peter-baptist",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Peter Baptist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lupi",
+        "region": "National Capital Region",
+        "formatted": "Lupi, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64433"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64433",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-anthony-of-padua-mambulo-nuevo",
+      "slug": "church-of-st-anthony-of-padua-mambulo-nuevo",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Anthony of Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mambulo Nuevo",
+        "region": "National Capital Region",
+        "formatted": "Mambulo Nuevo, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64428"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64428",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-our-lady-of-miraculous-medal",
+      "slug": "church-of-our-lady-of-miraculous-medal",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Miraculous Medal",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mataoroc",
+        "region": "National Capital Region",
+        "formatted": "Mataoroc, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64418"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64418",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-joseph-the-worker",
+      "slug": "church-of-st-joseph-the-worker",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph the Worker",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Milaor",
+        "region": "National Capital Region",
+        "formatted": "Milaor, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64413"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64413",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-sts-philip-and-james",
+      "slug": "church-of-sts-philip-and-james",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Sts. Philip and James",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Minalabac",
+        "region": "National Capital Region",
+        "formatted": "Minalabac, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64415"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64415",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-michael-the-archangel",
+      "slug": "church-of-st-michael-the-archangel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Michael the Archangel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pamplona",
+        "region": "National Capital Region",
+        "formatted": "Pamplona, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64419"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64419",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-rose-of-lima",
+      "slug": "church-of-st-rose-of-lima",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Rose of Lima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pasacao",
+        "region": "National Capital Region",
+        "formatted": "Pasacao, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64420"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64420",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-the-most-holy-trinity",
+      "slug": "church-of-the-most-holy-trinity",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Most Holy Trinity",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ragay",
+        "region": "National Capital Region",
+        "formatted": "Ragay, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64437"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64437",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-our-lady-of-salvation",
+      "slug": "church-of-our-lady-of-salvation",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Salvation",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Salingogon",
+        "region": "National Capital Region",
+        "formatted": "Salingogon, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64417"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64417",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-anthony-of-padua-san-antonio",
+      "slug": "church-of-st-anthony-of-padua-san-antonio",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Anthony of Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Antonio",
+        "region": "National Capital Region",
+        "formatted": "San Antonio, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64414"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64414",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-john-the-baptist",
+      "slug": "church-of-st-john-the-baptist",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. John the Baptist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Fernando",
+        "region": "National Capital Region",
+        "formatted": "San Fernando, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64421"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64421",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:shrine-of-our-lady-of-pillar",
+      "slug": "shrine-of-our-lady-of-pillar",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Shrine of Our Lady of Pillar",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish, Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Isidro",
+        "region": "National Capital Region",
+        "formatted": "San Isidro, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64426"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64426",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-vincent-ferrer",
+      "slug": "church-of-st-vincent-ferrer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Vincent Ferrer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Vicente",
+        "region": "National Capital Region",
+        "formatted": "San Vicente, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64425"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64425",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-our-lady-of-penafrancia",
+      "slug": "church-of-our-lady-of-penafrancia",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Peñafrancia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sinuknipan",
+        "region": "National Capital Region",
+        "formatted": "Sinuknipan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64439"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64439",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-john-the-baptist-sipocot",
+      "slug": "church-of-st-john-the-baptist-sipocot",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. John the Baptist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sipocot",
+        "region": "National Capital Region",
+        "formatted": "Sipocot, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64430"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64430",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-therese-of-the-child-jesus",
+      "slug": "church-of-st-therese-of-the-child-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Therese of the Child Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tara",
+        "region": "National Capital Region",
+        "formatted": "Tara, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64432"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64432",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-libmanan:church-of-st-pius-x",
+      "slug": "church-of-st-pius-x",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-libmanan",
+      "jurisdiction_name": "Diocese of Libmanan",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Pius X",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Villazar",
+        "region": "National Capital Region",
+        "formatted": "Villazar, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64431"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64431",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "th",
+  "country_name": "Thailand",
+  "accessed_at": "2026-12-27",
+  "total_jurisdictions": 11,
+  "enriched_jurisdictions": 0,
+  "total_parishes": 0,
+  "type_counts": {
+    "metropolitan_archdiocese": 2,
+    "suffragan_diocese": 9
+  },
+  "ecclesiastical_provinces": [
+    {
+      "slug": "bangkok",
+      "name": "Bangkok",
+      "jurisdiction_count": 7,
+      "parish_count": 0
+    },
+    {
+      "slug": "thare-nonseng",
+      "name": "Tharé-Nonseng",
+      "jurisdiction_count": 4,
+      "parish_count": 0
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "th:archdiocese-of-bangkok",
+      "slug": "archdiocese-of-bangkok",
+      "country_iso2": "th",
+      "name": "Archdiocese of Bangkok",
+      "short_name": "Bangkok",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Bangkok",
+      "ecclesiastical_province_slug": "bangkok",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bang1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bang1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/th/parishes/archdiocese-of-bangkok.json"
+    },
+    {
+      "id": "th:archdiocese-of-thare-nonseng",
+      "slug": "archdiocese-of-thare-nonseng",
+      "country_iso2": "th",
+      "name": "Archdiocese of Tharé-Nonseng",
+      "short_name": "Tharé-Nonseng",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Tharé-Nonseng",
+      "ecclesiastical_province_slug": "thare-nonseng",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/thar0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/thar0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/th/parishes/archdiocese-of-thare-nonseng.json"
+    },
+    {
+      "id": "th:diocese-of-chanthaburi",
+      "slug": "diocese-of-chanthaburi",
+      "country_iso2": "th",
+      "name": "Diocese of Chanthaburi",
+      "short_name": "Chanthaburi",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Bangkok",
+      "ecclesiastical_province_slug": "bangkok",
+      "parent_archdiocese_slug": "archdiocese-of-bangkok",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/chan4"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/chan4",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/th/parishes/diocese-of-chanthaburi.json"
+    },
+    {
+      "id": "th:diocese-of-chiang-mai",
+      "slug": "diocese-of-chiang-mai",
+      "country_iso2": "th",
+      "name": "Diocese of Chiang Mai",
+      "short_name": "Chiang Mai",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Bangkok",
+      "ecclesiastical_province_slug": "bangkok",
+      "parent_archdiocese_slug": "archdiocese-of-bangkok",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/chia0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/chia0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/th/parishes/diocese-of-chiang-mai.json"
+    },
+    {
+      "id": "th:diocese-of-chiang-rai",
+      "slug": "diocese-of-chiang-rai",
+      "country_iso2": "th",
+      "name": "Diocese of Chiang Rai",
+      "short_name": "Chiang Rai",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Bangkok",
+      "ecclesiastical_province_slug": "bangkok",
+      "parent_archdiocese_slug": "archdiocese-of-bangkok",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/chia2"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/chia2",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/th/parishes/diocese-of-chiang-rai.json"
+    },
+    {
+      "id": "th:diocese-of-nakhon-ratchasima",
+      "slug": "diocese-of-nakhon-ratchasima",
+      "country_iso2": "th",
+      "name": "Diocese of Nakhon Ratchasima",
+      "short_name": "Nakhon Ratchasima",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Tharé-Nonseng",
+      "ecclesiastical_province_slug": "thare-nonseng",
+      "parent_archdiocese_slug": "archdiocese-of-thare-nonseng",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/nakh0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/nakh0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/th/parishes/diocese-of-nakhon-ratchasima.json"
+    },
+    {
+      "id": "th:diocese-of-nakhon-sawan",
+      "slug": "diocese-of-nakhon-sawan",
+      "country_iso2": "th",
+      "name": "Diocese of Nakhon Sawan",
+      "short_name": "Nakhon Sawan",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Bangkok",
+      "ecclesiastical_province_slug": "bangkok",
+      "parent_archdiocese_slug": "archdiocese-of-bangkok",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/nakh1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/nakh1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/th/parishes/diocese-of-nakhon-sawan.json"
+    },
+    {
+      "id": "th:diocese-of-ratchaburi",
+      "slug": "diocese-of-ratchaburi",
+      "country_iso2": "th",
+      "name": "Diocese of Ratchaburi",
+      "short_name": "Ratchaburi",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Bangkok",
+      "ecclesiastical_province_slug": "bangkok",
+      "parent_archdiocese_slug": "archdiocese-of-bangkok",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ratc0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ratc0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/th/parishes/diocese-of-ratchaburi.json"
+    },
+    {
+      "id": "th:diocese-of-surat-thani",
+      "slug": "diocese-of-surat-thani",
+      "country_iso2": "th",
+      "name": "Diocese of Surat Thani",
+      "short_name": "Surat Thani",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Bangkok",
+      "ecclesiastical_province_slug": "bangkok",
+      "parent_archdiocese_slug": "archdiocese-of-bangkok",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sura1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sura1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/th/parishes/diocese-of-surat-thani.json"
+    },
+    {
+      "id": "th:diocese-of-ubon-ratchathani",
+      "slug": "diocese-of-ubon-ratchathani",
+      "country_iso2": "th",
+      "name": "Diocese of Ubon Ratchathani",
+      "short_name": "Ubon Ratchathani",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Tharé-Nonseng",
+      "ecclesiastical_province_slug": "thare-nonseng",
+      "parent_archdiocese_slug": "archdiocese-of-thare-nonseng",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ubon0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ubon0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/th/parishes/diocese-of-ubon-ratchathani.json"
+    },
+    {
+      "id": "th:diocese-of-udon-thani",
+      "slug": "diocese-of-udon-thani",
+      "country_iso2": "th",
+      "name": "Diocese of Udon Thani",
+      "short_name": "Udon Thani",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Tharé-Nonseng",
+      "ecclesiastical_province_slug": "thare-nonseng",
+      "parent_archdiocese_slug": "archdiocese-of-thare-nonseng",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/udon0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/udon0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/th/parishes/diocese-of-udon-thani.json"
+    }
+  ]
+}

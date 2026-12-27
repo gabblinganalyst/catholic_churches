@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-manchester",
+    "slug": "diocese-of-manchester",
+    "country_iso2": "us",
+    "name": "Diocese of Manchester",
+    "short_name": "Manchester",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Boston",
+    "ecclesiastical_province_slug": "boston",
+    "parent_archdiocese_slug": "archdiocese-of-boston",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/manc0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/manc0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-manchester.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

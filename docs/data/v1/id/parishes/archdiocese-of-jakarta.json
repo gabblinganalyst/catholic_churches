@@ -1,0 +1,6060 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "id",
+  "jurisdiction": {
+    "id": "id:archdiocese-of-jakarta",
+    "slug": "archdiocese-of-jakarta",
+    "country_iso2": "id",
+    "name": "Archdiocese of Jakarta",
+    "short_name": "Jakarta",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Jakarta",
+    "ecclesiastical_province_slug": "jakarta",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/jaka0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/jaka0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 86,
+    "parishes_url": "./data/v1/id/parishes/archdiocese-of-jakarta.json"
+  },
+  "vicariates": [],
+  "parish_count": 86,
+  "parishes": [
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-ibu-theresa",
+      "slug": "gereja-ibu-theresa",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Ibu Theresa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bekasi",
+        "region": "Jawa Barat",
+        "formatted": "Bekasi, Jawa Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43607"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43607",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-clara",
+      "slug": "gereja-santa-clara",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Clara",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bekasi",
+        "region": "Jawa Barat",
+        "formatted": "Bekasi, Jawa Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43606"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43606",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-albertus-agung",
+      "slug": "gereja-santo-albertus-agung",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Albertus Agung",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bekasi",
+        "region": "Jawa Barat",
+        "formatted": "Bekasi, Jawa Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43569"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43569",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-arnoldus-janssen",
+      "slug": "gereja-santo-arnoldus-janssen",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Arnoldus Janssen",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bekasi",
+        "region": "Jawa Barat",
+        "formatted": "Bekasi, Jawa Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43605"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43605",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-bartolomeus",
+      "slug": "gereja-santo-bartolomeus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Bartolomeus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bekasi",
+        "region": "Jawa Barat",
+        "formatted": "Bekasi, Jawa Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43568"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43568",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-mikael",
+      "slug": "gereja-santo-mikael",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Mikael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bekasi",
+        "region": "Jawa Barat",
+        "formatted": "Bekasi, Jawa Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43609"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43609",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-servatius",
+      "slug": "gereja-santo-servatius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Servatius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bekasi",
+        "region": "Jawa Barat",
+        "formatted": "Bekasi, Jawa Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43571"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43571",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-stasi-santo-stanislaus-kostka",
+      "slug": "gereja-stasi-santo-stanislaus-kostka",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santo Stanislaus Kostka",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel of St. Stanislaus Kostka",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bekasi",
+        "region": "Jawa Barat",
+        "formatted": "Bekasi, Jawa Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/116349"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/116349",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-helena",
+      "slug": "gereja-santa-helena",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Helena",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Binong",
+        "region": "Banten",
+        "formatted": "Binong, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43600"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43600",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-damai-kristus",
+      "slug": "gereja-damai-kristus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Damai Kristus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43588"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43588",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-kristus-salvator",
+      "slug": "gereja-kristus-salvator",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Salvator",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43591"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43591",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-maria-bunda-karmel",
+      "slug": "gereja-maria-bunda-karmel",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Maria Bunda Karmel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43594"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43594",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-maria-kusuma-karmel",
+      "slug": "gereja-maria-kusuma-karmel",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Maria Kusuma Karmel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43544"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43544",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-maria-de-fatima",
+      "slug": "gereja-santa-maria-de-fatima",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria de Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43570"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43570",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-maria-imakulata",
+      "slug": "gereja-santa-maria-imakulata",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria Imakulata",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43592"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43592",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-andreas",
+      "slug": "gereja-santo-andreas",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Andreas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43549"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43549",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-kristoforus",
+      "slug": "gereja-santo-kristoforus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Kristoforus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43546"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43546",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-matias-rasul",
+      "slug": "gereja-santo-matias-rasul",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Matias Rasul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/116340"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/116340",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-petrus-dan-paulus",
+      "slug": "gereja-santo-petrus-dan-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus dan Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43590"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43590",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-thomas-rasul",
+      "slug": "gereja-santo-thomas-rasul",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Thomas Rasul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43552"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43552",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-stasi-santa-maria-ratu-surga",
+      "slug": "gereja-stasi-santa-maria-ratu-surga",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santa Maria Ratu Surga",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel of the Queen of Heaven",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/116341"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/116341",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-stasi-santo-polikarpus",
+      "slug": "gereja-stasi-santo-polikarpus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santo Polikarpus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel of St. Policarp",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43553"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43553",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-trinitas",
+      "slug": "gereja-trinitas",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Trinitas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43550"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43550",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:kapel-pastoran-cdd",
+      "slug": "kapel-pastoran-cdd",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Kapel Pastoran CDD",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117563"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117563",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:kapel-trinitas",
+      "slug": "kapel-trinitas",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Kapel Trinitas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Barat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Barat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153478"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153478",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-bunda-hati-kudus",
+      "slug": "gereja-bunda-hati-kudus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Bunda Hati Kudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Pusat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Pusat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43589"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43589",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-hati-kudus",
+      "slug": "gereja-hati-kudus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Hati Kudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Pusat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Pusat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43554"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43554",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-kristus-raja",
+      "slug": "gereja-kristus-raja",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Raja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Pusat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Pusat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43545"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43545",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-maria-bunda-perantara",
+      "slug": "gereja-santa-maria-bunda-perantara",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria Bunda Perantara",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Pusat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Pusat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43587"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43587",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-theresia",
+      "slug": "gereja-santa-theresia",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Theresia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Pusat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Pusat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43572"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43572",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-ignatius-loyola",
+      "slug": "gereja-santo-ignatius-loyola",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Ignatius Loyola",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Pusat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Pusat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43565"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43565",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-paskalis",
+      "slug": "gereja-santo-paskalis",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paskalis",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Pusat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Pusat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43555"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43555",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:katedral-santa-maria-diangkat-ke-surga",
+      "slug": "katedral-santa-maria-diangkat-ke-surga",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Katedral Santa Maria Diangkat ke Surga",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Pusat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Pusat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/1837"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/1837",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:seminari-tinggi-kaj-santo-yohanes-paulus-ii",
+      "slug": "seminari-tinggi-kaj-santo-yohanes-paulus-ii",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminari Tinggi KAJ Santo Yohanes Paulus II",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Pusat",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Pusat, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150517"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150517",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-keluarga-kudus",
+      "slug": "gereja-keluarga-kudus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Keluarga Kudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Selatan",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Selatan, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43585"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43585",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-ratu-rosari",
+      "slug": "gereja-ratu-rosari",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Ratu Rosari",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Selatan",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Selatan, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43584"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43584",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-maria-perawan-ratu",
+      "slug": "gereja-santa-maria-perawan-ratu",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria Perawan Ratu",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Selatan",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Selatan, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/116342"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/116342",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-fransiskus-asisi",
+      "slug": "gereja-santo-fransiskus-asisi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Asisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Selatan",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Selatan, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43564"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43564",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-stefanus",
+      "slug": "gereja-santo-stefanus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Stefanus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Selatan",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Selatan, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43563"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43563",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-yohanes-penginjil",
+      "slug": "gereja-santo-yohanes-penginjil",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Penginjil",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Selatan",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Selatan, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43583"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43583",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:seminary-menengah-wacana-bhakti",
+      "slug": "seminary-menengah-wacana-bhakti",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminary Menengah Wacana Bhakti",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Selatan",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Selatan, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150519"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150519",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-kalvari",
+      "slug": "gereja-kalvari",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kalvari",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jawa Barat",
+        "formatted": "Jakarta Timur, Jawa Barat, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43610"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43610",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-keluarga-kudus-jakarta-timur",
+      "slug": "gereja-keluarga-kudus-jakarta-timur",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Keluarga Kudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43558"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43558",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-anna",
+      "slug": "gereja-santa-anna",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Anna",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43579"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43579",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-agustinus",
+      "slug": "gereja-santo-agustinus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Agustinus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/113619"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/113619",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-aloysius-gonzaga",
+      "slug": "gereja-santo-aloysius-gonzaga",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Aloysius Gonzaga",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43559"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43559",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-antonius-padua",
+      "slug": "gereja-santo-antonius-padua",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Antonius Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43577"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43577",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-bonaventura",
+      "slug": "gereja-santo-bonaventura",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Bonaventura",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43582"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43582",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-gabriel",
+      "slug": "gereja-santo-gabriel",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Gabriel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43581"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43581",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-leo-agung",
+      "slug": "gereja-santo-leo-agung",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Leo Agung",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43608"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43608",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-robertus-bellarminus",
+      "slug": "gereja-santo-robertus-bellarminus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Robertus Bellarminus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43548"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43548",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-yohanes-maria-vianney",
+      "slug": "gereja-santo-yohanes-maria-vianney",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Maria Vianney",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43578"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43578",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-yoseph",
+      "slug": "gereja-santo-yoseph",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yoseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43580"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43580",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-stasi-santa-catharina",
+      "slug": "gereja-stasi-santa-catharina",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santa Catharina",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel of St. Catherine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/116345"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/116345",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-stasi-santa-maria-bintang-samudra",
+      "slug": "gereja-stasi-santa-maria-bintang-samudra",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santa Maria Bintang Samudra",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel of Stella Maris",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/116344"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/116344",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-stasi-santo-valentino",
+      "slug": "gereja-stasi-santo-valentino",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santo Valentino",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel of St. Valentine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43560"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43560",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-stasi-santo-yoakhim",
+      "slug": "gereja-stasi-santo-yoakhim",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santo Yoakhim",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel of St. Joachim",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/116343"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/116343",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:seminari-tinggi-wisma-puruhita-tahun-orientasi-rohani-kaj",
+      "slug": "seminari-tinggi-wisma-puruhita-tahun-orientasi-rohani-kaj",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminari Tinggi Wisma Puruhita - Tahun Orientasi Rohani KAJ",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Timur",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Timur, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150518"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150518",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-regina-caeli",
+      "slug": "gereja-regina-caeli",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Regina Caeli",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Utara",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Utara, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43567"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43567",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-salib-suci",
+      "slug": "gereja-salib-suci",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Salib Suci",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Utara",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Utara, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43573"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43573",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-alfonsus-rodriquez",
+      "slug": "gereja-santo-alfonsus-rodriquez",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Alfonsus Rodriquez",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Utara",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Utara, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43575"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43575",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-andreas-kim-tae-gon",
+      "slug": "gereja-santo-andreas-kim-tae-gon",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Andreas Kim Tae-Gon",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Utara",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Utara, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/116346"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/116346",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-filipus-rasul",
+      "slug": "gereja-santo-filipus-rasul",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Filipus Rasul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Utara",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Utara, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43593"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43593",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-fransiskus-xaverius",
+      "slug": "gereja-santo-fransiskus-xaverius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Xaverius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Utara",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Utara, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43543"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43543",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-lukas",
+      "slug": "gereja-santo-lukas",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Lukas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Utara",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Utara, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43556"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43556",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-yakobus",
+      "slug": "gereja-santo-yakobus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yakobus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Utara",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Utara, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43557"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43557",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-yohanes-bosco",
+      "slug": "gereja-santo-yohanes-bosco",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Yohanes Bosco",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Utara",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Utara, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43574"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43574",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-stasi-santo-yakobus",
+      "slug": "gereja-stasi-santo-yakobus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santo Yakobus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel of St. James",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Utara",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Utara, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/116347"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/116347",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-stella-maris",
+      "slug": "gereja-stella-maris",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stella Maris",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jakarta Utara",
+        "region": "Jakarta Raya",
+        "formatted": "Jakarta Utara, Jakarta Raya, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43576"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43576",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-stasi-santo-vincentius-pallotti",
+      "slug": "gereja-stasi-santo-vincentius-pallotti",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santo Vincentius Pallotti",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel of St. Vincent Pallotti",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kosambi",
+        "region": "Banten",
+        "formatted": "Kosambi, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43551"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43551",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:taman-doa-hati-tersuci-maria",
+      "slug": "taman-doa-hati-tersuci-maria",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Taman Doa Hati Tersuci Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kosambi",
+        "region": "Banten",
+        "formatted": "Kosambi, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153479"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153479",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:taman-doa-our-lady-of-akita",
+      "slug": "taman-doa-our-lady-of-akita",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Taman Doa Our Lady of Akita",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kosambi",
+        "region": "Banten",
+        "formatted": "Kosambi, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153476"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153476",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-gregorius-agung",
+      "slug": "gereja-santo-gregorius-agung",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Gregorius Agung",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuta Jaya",
+        "region": "Banten",
+        "formatted": "Kuta Jaya, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43602"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43602",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-stasi-santa-maria-immaculata",
+      "slug": "gereja-stasi-santa-maria-immaculata",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Stasi Santa Maria Immaculata",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel of St. Mary Immaculate",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pangkalan",
+        "region": "Banten",
+        "formatted": "Pangkalan, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/116348"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/116348",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-odilia",
+      "slug": "gereja-santa-odilia",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Odilia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Panongan",
+        "region": "Banten",
+        "formatted": "Panongan, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43599"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43599",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-hati-santa-perawan-maria-tak-bernoda",
+      "slug": "gereja-hati-santa-perawan-maria-tak-bernoda",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Hati Santa Perawan Maria Tak Bernoda",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tangerang",
+        "region": "Banten",
+        "formatted": "Tangerang, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43566"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43566",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-bernadet",
+      "slug": "gereja-santa-bernadet",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Bernadet",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tangerang",
+        "region": "Banten",
+        "formatted": "Tangerang, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43598"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43598",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-agustinus-tangerang",
+      "slug": "gereja-santo-agustinus-tangerang",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Agustinus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tangerang",
+        "region": "Banten",
+        "formatted": "Tangerang, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43601"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43601",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-rasul-barnabas",
+      "slug": "gereja-rasul-barnabas",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Rasul Barnabas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tangerang Selatan",
+        "region": "Banten",
+        "formatted": "Tangerang Selatan, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43603"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43603",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-maria-regina",
+      "slug": "gereja-santa-maria-regina",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria Regina",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tangerang Selatan",
+        "region": "Banten",
+        "formatted": "Tangerang Selatan, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43597"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43597",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-monika",
+      "slug": "gereja-santa-monika",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Monika",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tangerang Selatan",
+        "region": "Banten",
+        "formatted": "Tangerang Selatan, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43604"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43604",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santa-perawan-maria",
+      "slug": "gereja-santa-perawan-maria",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Perawan Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tangerang Selatan",
+        "region": "Banten",
+        "formatted": "Tangerang Selatan, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/152214"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/152214",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-ambrosius",
+      "slug": "gereja-santo-ambrosius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Ambrosius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tangerang Selatan",
+        "region": "Banten",
+        "formatted": "Tangerang Selatan, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/116350"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/116350",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-laurensius",
+      "slug": "gereja-santo-laurensius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Laurensius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tangerang Selatan",
+        "region": "Banten",
+        "formatted": "Tangerang Selatan, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43595"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43595",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-matius-penginjil",
+      "slug": "gereja-santo-matius-penginjil",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Matius Penginjil",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tangerang Selatan",
+        "region": "Banten",
+        "formatted": "Tangerang Selatan, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43596"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43596",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:archdiocese-of-jakarta:gereja-santo-nikodemus",
+      "slug": "gereja-santo-nikodemus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "archdiocese-of-jakarta",
+      "jurisdiction_name": "Archdiocese of Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "ecclesiastical_province_name": "Jakarta",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Nikodemus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tangerang Selatan",
+        "region": "Banten",
+        "formatted": "Tangerang Selatan, Banten, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43562"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43562",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

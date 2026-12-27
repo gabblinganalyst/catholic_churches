@@ -1,0 +1,4800 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "au",
+  "jurisdiction": {
+    "id": "au:diocese-of-parramatta",
+    "slug": "diocese-of-parramatta",
+    "country_iso2": "au",
+    "name": "Diocese of Parramatta",
+    "short_name": "Parramatta",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Sydney",
+    "ecclesiastical_province_slug": "sydney",
+    "parent_archdiocese_slug": "archdiocese-of-sydney",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/parr1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/parr1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 68,
+    "parishes_url": "./data/v1/au/parishes/diocese-of-parramatta.json"
+  },
+  "vicariates": [],
+  "parish_count": 68,
+  "parishes": [
+    {
+      "id": "au:diocese-of-parramatta:church-of-our-lady-of-lourdes",
+      "slug": "church-of-our-lady-of-lourdes",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Baulkham Hills",
+        "region": "National Capital Region",
+        "formatted": "Baulkham Hills, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40667"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40667",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-michael",
+      "slug": "church-of-st-michael",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Michael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Baulkham Hills",
+        "region": "National Capital Region",
+        "formatted": "Baulkham Hills, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40666"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40666",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Blackheath",
+        "region": "National Capital Region",
+        "formatted": "Blackheath, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40614"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40614",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-michael-blacktown",
+      "slug": "church-of-st-michael-blacktown",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Michael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of Mary, Queen of the Family",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Blacktown",
+        "region": "National Capital Region",
+        "formatted": "Blacktown, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40647"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40647",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-patrick",
+      "slug": "church-of-st-patrick",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of Mary, Queen of the Family",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Blacktown",
+        "region": "National Capital Region",
+        "formatted": "Blacktown, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40646"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40646",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:parish-of-st-alphonsa",
+      "slug": "parish-of-st-alphonsa",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Parish of St. Alphonsa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Blacktown",
+        "region": "National Capital Region",
+        "formatted": "Blacktown, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/113625"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/113625",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-bernadette",
+      "slug": "church-of-st-bernadette",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernadette",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Castle Hill",
+        "region": "National Capital Region",
+        "formatted": "Castle Hill, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40668"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40668",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-corpus-christi",
+      "slug": "church-of-corpus-christi",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Corpus Christi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cranebrook",
+        "region": "National Capital Region",
+        "formatted": "Cranebrook, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40634"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40634",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-john-vianney",
+      "slug": "church-of-st-john-vianney",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John Vianney",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Doonside",
+        "region": "National Capital Region",
+        "formatted": "Doonside, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40648"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40648",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-bernadette-dundas-valley",
+      "slug": "church-of-st-bernadette-dundas-valley",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernadette",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dundas Valley",
+        "region": "National Capital Region",
+        "formatted": "Dundas Valley, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40659"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40659",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-our-lady-of-the-way",
+      "slug": "church-of-our-lady-of-the-way",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Way",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Emu Plains",
+        "region": "National Capital Region",
+        "formatted": "Emu Plains, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40617"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40617",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-finbar",
+      "slug": "church-of-st-finbar",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Finbar",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Glenbrook",
+        "region": "National Capital Region",
+        "formatted": "Glenbrook, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40618"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40618",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-padre-pio",
+      "slug": "church-of-padre-pio",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Padre Pio",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Glenmore Park",
+        "region": "National Capital Region",
+        "formatted": "Glenmore Park, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40635"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40635",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Granville",
+        "region": "National Capital Region",
+        "formatted": "Granville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40661"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40661",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-the-holy-trinity",
+      "slug": "church-of-the-holy-trinity",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Trinity",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Granville",
+        "region": "National Capital Region",
+        "formatted": "Granville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40660"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40660",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-francis-xavier",
+      "slug": "church-of-st-francis-xavier",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Greendale",
+        "region": "National Capital Region",
+        "formatted": "Greendale, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40639"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40639",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-our-lady-queen-of-peace",
+      "slug": "church-of-our-lady-queen-of-peace",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Queen of Peace",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Greystanes",
+        "region": "National Capital Region",
+        "formatted": "Greystanes, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40654"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40654",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-elias-the-prophet",
+      "slug": "church-of-st-elias-the-prophet",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Elias the Prophet",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Guildford",
+        "region": "National Capital Region",
+        "formatted": "Guildford, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41548"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41548",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-patrick-guildford",
+      "slug": "church-of-st-patrick-guildford",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Guildford",
+        "region": "National Capital Region",
+        "formatted": "Guildford, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40655"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40655",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-oliver-plunkett",
+      "slug": "church-of-st-oliver-plunkett",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Oliver Plunkett",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Harris Park",
+        "region": "National Capital Region",
+        "formatted": "Harris Park, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40662"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40662",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:co-cathedral-of-our-lady-of-lebanon",
+      "slug": "co-cathedral-of-our-lady-of-lebanon",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Co-Cathedral of Our Lady of Lebanon",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Co-Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Harris Park",
+        "region": "National Capital Region",
+        "formatted": "Harris Park, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/6180"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/6180",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:holy-spirit-seminary",
+      "slug": "holy-spirit-seminary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Holy Spirit Seminary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Harris Park",
+        "region": "National Capital Region",
+        "formatted": "Harris Park, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41536"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41536",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-canice",
+      "slug": "church-of-st-canice",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Canice",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of St Mary of the Cross Mackillop",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Katoomba",
+        "region": "National Capital Region",
+        "formatted": "Katoomba, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40622"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40622",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-our-lady-of-the-rosary",
+      "slug": "church-of-our-lady-of-the-rosary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of The Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kellyville",
+        "region": "National Capital Region",
+        "formatted": "Kellyville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40625"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40625",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:shrine-of-the-holy-innocents",
+      "slug": "shrine-of-the-holy-innocents",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Shrine of the Holy Innocents",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kellyville",
+        "region": "National Capital Region",
+        "formatted": "Kellyville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40626"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40626",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-madeleine-sophie-barat",
+      "slug": "church-of-st-madeleine-sophie-barat",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Madeleine Sophie Barat",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kenthurst",
+        "region": "National Capital Region",
+        "formatted": "Kenthurst, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40669"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40669",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kingswood",
+        "region": "National Capital Region",
+        "formatted": "Kingswood, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40636"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40636",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-gregory",
+      "slug": "church-of-st-gregory",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Gregory",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kurrajong",
+        "region": "National Capital Region",
+        "formatted": "Kurrajong, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40629"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40629",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-bernadette-lalor-park",
+      "slug": "church-of-st-bernadette-lalor-park",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernadette",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lalor Park",
+        "region": "National Capital Region",
+        "formatted": "Lalor Park, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40649"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40649",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-our-lady-of-the-nativity",
+      "slug": "church-of-our-lady-of-the-nativity",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Nativity",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lawson",
+        "region": "National Capital Region",
+        "formatted": "Lawson, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40619"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40619",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-bonaventure",
+      "slug": "church-of-st-bonaventure",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bonaventure",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of St Mary of the Cross Mackillop",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Leura",
+        "region": "National Capital Region",
+        "formatted": "Leura, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40621"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40621",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:holy-family-centre",
+      "slug": "holy-family-centre",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Holy Family Centre",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Luddenham",
+        "region": "National Capital Region",
+        "formatted": "Luddenham, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40638"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40638",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-our-lady-of-czestochowa-queen-of-poland",
+      "slug": "church-of-our-lady-of-czestochowa-queen-of-poland",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Czestochowa Queen of Poland",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Marayong",
+        "region": "National Capital Region",
+        "formatted": "Marayong, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/42099"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/42099",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-andrew",
+      "slug": "church-of-st-andrew",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Andrew",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Marayong",
+        "region": "National Capital Region",
+        "formatted": "Marayong, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40650"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40650",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-joseph-megalong-valley",
+      "slug": "church-of-st-joseph-megalong-valley",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Megalong Valley",
+        "region": "National Capital Region",
+        "formatted": "Megalong Valley, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40615"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40615",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-margaret-mary",
+      "slug": "church-of-st-margaret-mary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Margaret Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Merrylands",
+        "region": "National Capital Region",
+        "formatted": "Merrylands, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40656"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40656",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-joseph-mount-druitt",
+      "slug": "church-of-st-joseph-mount-druitt",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mount Druitt",
+        "region": "National Capital Region",
+        "formatted": "Mount Druitt, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41541"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41541",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-the-holy-family-mount-druitt",
+      "slug": "church-of-the-holy-family-mount-druitt",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mount Druitt",
+        "region": "National Capital Region",
+        "formatted": "Mount Druitt, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40641"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40641",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-the-sacred-heart-mount-druitt",
+      "slug": "church-of-the-sacred-heart-mount-druitt",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mount Druitt",
+        "region": "National Capital Region",
+        "formatted": "Mount Druitt, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40642"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40642",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-paul",
+      "slug": "church-of-st-paul",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mount Victoria",
+        "region": "National Capital Region",
+        "formatted": "Mount Victoria, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40616"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40616",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-mary",
+      "slug": "church-of-st-mary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mulgoa",
+        "region": "National Capital Region",
+        "formatted": "Mulgoa, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40640"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40640",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:mount-schoenstatt-shrine",
+      "slug": "mount-schoenstatt-shrine",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Mount Schoenstatt Shrine",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mulgoa",
+        "region": "National Capital Region",
+        "formatted": "Mulgoa, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/42100"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/42100",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-monica",
+      "slug": "church-of-st-monica",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Monica",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "North Parramatta",
+        "region": "National Capital Region",
+        "formatted": "North Parramatta, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40663"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40663",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:chapel-of-st-john-of-god",
+      "slug": "chapel-of-st-john-of-god",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of St John of God",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "North Richmond",
+        "region": "National Capital Region",
+        "formatted": "North Richmond, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40630"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40630",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-christ-the-king",
+      "slug": "church-of-christ-the-king",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Christ the King",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "North Rocks",
+        "region": "National Capital Region",
+        "formatted": "North Rocks, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40670"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40670",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:st-patricks-cathedral",
+      "slug": "st-patricks-cathedral",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St Patrick’s Cathedral",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Parramatta",
+        "region": "National Capital Region",
+        "formatted": "Parramatta, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/2306"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/2306",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-nicholas-of-myra",
+      "slug": "church-of-st-nicholas-of-myra",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Nicholas of Myra",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Penrith",
+        "region": "National Capital Region",
+        "formatted": "Penrith, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40643"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40643",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-the-good-shepherd",
+      "slug": "church-of-the-good-shepherd",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Good Shepherd",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Plumpton",
+        "region": "National Capital Region",
+        "formatted": "Plumpton, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40651"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40651",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:coptic-church-of-st-mark",
+      "slug": "coptic-church-of-st-mark",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Coptic Church of St Mark",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Prospect",
+        "region": "National Capital Region",
+        "formatted": "Prospect, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/55428"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/55428",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-mary-immaculate",
+      "slug": "church-of-mary-immaculate",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Mary Immaculate",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quakers Hill-Schofields",
+        "region": "National Capital Region",
+        "formatted": "Quakers Hill-Schofields, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40627"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40627",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-monica-richmond",
+      "slug": "church-of-st-monica-richmond",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Monica",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Richmond",
+        "region": "National Capital Region",
+        "formatted": "Richmond, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40628"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40628",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-john-the-evangelist",
+      "slug": "church-of-st-john-the-evangelist",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John the Evangelist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Riverstone",
+        "region": "National Capital Region",
+        "formatted": "Riverstone, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40631"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40631",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-aidan",
+      "slug": "church-of-st-aidan",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Aidan",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rooty Hill",
+        "region": "National Capital Region",
+        "formatted": "Rooty Hill, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40652"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40652",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-our-lady-of-the-angels",
+      "slug": "church-of-our-lady-of-the-angels",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Angels",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rouse Hill",
+        "region": "National Capital Region",
+        "formatted": "Rouse Hill, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40632"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40632",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-the-holy-name-of-mary",
+      "slug": "church-of-the-holy-name-of-mary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Name of Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rydalmere",
+        "region": "National Capital Region",
+        "formatted": "Rydalmere, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40664"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40664",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-our-lady-of-dormition",
+      "slug": "church-of-our-lady-of-dormition",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Dormition",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Schofields",
+        "region": "National Capital Region",
+        "formatted": "Schofields, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41547"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41547",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-our-lady-of-lourdes-seven-hills",
+      "slug": "church-of-our-lady-of-lourdes-seven-hills",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Seven Hills",
+        "region": "National Capital Region",
+        "formatted": "Seven Hills, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40653"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40653",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-thomas-aquinas",
+      "slug": "church-of-st-thomas-aquinas",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas Aquinas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Springwood",
+        "region": "National Capital Region",
+        "formatted": "Springwood, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40620"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40620",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-the-holy-spirit",
+      "slug": "church-of-the-holy-spirit",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Spirit",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "St Clair",
+        "region": "National Capital Region",
+        "formatted": "St Clair, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40644"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40644",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-our-lady-of-the-rosary-st-marys",
+      "slug": "church-of-our-lady-of-the-rosary-st-marys",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "St Marys",
+        "region": "National Capital Region",
+        "formatted": "St Marys, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40645"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40645",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-john-xxiii",
+      "slug": "church-of-st-john-xxiii",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John XXIII",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Stanhope Gardens",
+        "region": "National Capital Region",
+        "formatted": "Stanhope Gardens, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40624"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40624",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-anthony-of-padua",
+      "slug": "church-of-st-anthony-of-padua",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anthony of Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Toongabbie",
+        "region": "National Capital Region",
+        "formatted": "Toongabbie, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40657"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40657",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-the-sacred-heart-warragamba",
+      "slug": "church-of-the-sacred-heart-warragamba",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Warragamba",
+        "region": "National Capital Region",
+        "formatted": "Warragamba, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40637"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40637",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-francis-xavier-wentworth-falls",
+      "slug": "church-of-st-francis-xavier-wentworth-falls",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of St Mary of the Cross Mackillop",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wentworth Falls",
+        "region": "National Capital Region",
+        "formatted": "Wentworth Falls, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40623"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40623",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-our-lady-of-mount-carmel",
+      "slug": "church-of-our-lady-of-mount-carmel",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Mount Carmel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wentworthville",
+        "region": "National Capital Region",
+        "formatted": "Wentworthville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40658"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40658",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-the-sacred-heart-westmead",
+      "slug": "church-of-the-sacred-heart-westmead",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Westmead",
+        "region": "National Capital Region",
+        "formatted": "Westmead, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40665"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40665",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-matthew",
+      "slug": "church-of-st-matthew",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Matthew",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Windsor",
+        "region": "National Capital Region",
+        "formatted": "Windsor, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40633"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40633",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-parramatta:church-of-st-paul-the-apostle",
+      "slug": "church-of-st-paul-the-apostle",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-parramatta",
+      "jurisdiction_name": "Diocese of Parramatta",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul the Apostle",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Winston Hills",
+        "region": "National Capital Region",
+        "formatted": "Winston Hills, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40671"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40671",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

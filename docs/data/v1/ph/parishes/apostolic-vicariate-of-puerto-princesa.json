@@ -1,0 +1,2302 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:apostolic-vicariate-of-puerto-princesa",
+    "slug": "apostolic-vicariate-of-puerto-princesa",
+    "country_iso2": "ph",
+    "name": "Apostolic Vicariate of Puerto Princesa",
+    "short_name": "Puerto Princesa",
+    "type": "apostolic_vicariate",
+    "type_label": "Apostolic Vicariate",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "parent_archdiocese_slug": null,
+    "prelate": "Socrates C. Mesiona, MSP, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/socrates-c-mesiona-msp-d-d/",
+    "official_website": null,
+    "social_url": "https://www.facebook.com/AVPP.Ugnayan",
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/puer8",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/puer8",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "social_url"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 32,
+    "parishes_url": "./data/v1/ph/parishes/apostolic-vicariate-of-puerto-princesa.json"
+  },
+  "vicariates": [],
+  "parish_count": 32,
+  "parishes": [
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-st-therese-of-the-child-jesus",
+      "slug": "church-of-st-therese-of-the-child-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Therese of the Child Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Aborlan",
+        "region": "National Capital Region",
+        "formatted": "Aborlan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/52414"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/52414",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-santo-nino",
+      "slug": "church-of-santo-nino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santo Niño",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Apurawan",
+        "region": "National Capital Region",
+        "formatted": "Apurawan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64833"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64833",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-st-luke-the-evangelist",
+      "slug": "church-of-st-luke-the-evangelist",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Luke the Evangelist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Aramaywan",
+        "region": "National Capital Region",
+        "formatted": "Aramaywan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/152750"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/152750",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-st-francis-of-assisi",
+      "slug": "church-of-st-francis-of-assisi",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Francis of Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bacungan",
+        "region": "National Capital Region",
+        "formatted": "Bacungan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64832"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64832",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Balabac",
+        "region": "National Capital Region",
+        "formatted": "Balabac, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64844"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64844",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-our-lady-of-fatima",
+      "slug": "church-of-our-lady-of-fatima",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bataraza",
+        "region": "National Capital Region",
+        "formatted": "Bataraza, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64842"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64842",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-st-joseph-the-husband-of-mary",
+      "slug": "church-of-st-joseph-the-husband-of-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph the Husband of Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Brooke’s Point",
+        "region": "National Capital Region",
+        "formatted": "Brooke’s Point, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/52872"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/52872",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:santuario-de-san-jose-marello",
+      "slug": "santuario-de-san-jose-marello",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Santuario de San Jose Marello",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish, Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cabayugan",
+        "region": "National Capital Region",
+        "formatted": "Cabayugan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/68416"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/68416",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-san-nicolas-de-tolentino",
+      "slug": "church-of-san-nicolas-de-tolentino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Nicolas de Tolentino",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cagayancillo",
+        "region": "National Capital Region",
+        "formatted": "Cagayancillo, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/52882"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/52882",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-santa-cecilia",
+      "slug": "church-of-santa-cecilia",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santa Cecilia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Calategas",
+        "region": "National Capital Region",
+        "formatted": "Calategas, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64837"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64837",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-santo-nino-de-sicud",
+      "slug": "church-of-santo-nino-de-sicud",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santo Niño de Sicud",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Candawaga",
+        "region": "National Capital Region",
+        "formatted": "Candawaga, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64840"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64840",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-our-lady-of-mt-carmel",
+      "slug": "church-of-our-lady-of-mt-carmel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Mt. Carmel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Inagawan",
+        "region": "National Capital Region",
+        "formatted": "Inagawan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64827"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64827",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-our-lady-of-lourdes",
+      "slug": "church-of-our-lady-of-lourdes",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ipilan",
+        "region": "National Capital Region",
+        "formatted": "Ipilan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64841"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64841",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Iwahig",
+        "region": "National Capital Region",
+        "formatted": "Iwahig, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/52413"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/52413",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-our-lady-of-guadalupe",
+      "slug": "church-of-our-lady-of-guadalupe",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Guadalupe",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Luzviminda",
+        "region": "National Capital Region",
+        "formatted": "Luzviminda, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64831"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64831",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-st-ezekiel-moreno",
+      "slug": "church-of-st-ezekiel-moreno",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Ezekiel Moreno",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Macarascas",
+        "region": "National Capital Region",
+        "formatted": "Macarascas, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64830"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64830",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-san-isidro-labrador",
+      "slug": "church-of-san-isidro-labrador",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Isidro Labrador",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Maruyugon",
+        "region": "National Capital Region",
+        "formatted": "Maruyugon, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64829"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64829",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-san-nicolas-de-tolentino-napsan",
+      "slug": "church-of-san-nicolas-de-tolentino-napsan",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Nicolas de Tolentino",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Napsan",
+        "region": "National Capital Region",
+        "formatted": "Napsan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64828"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64828",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-st-joseph-the-husband-of-mary-narra",
+      "slug": "church-of-st-joseph-the-husband-of-mary-narra",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph, the Husband of Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Narra",
+        "region": "National Capital Region",
+        "formatted": "Narra, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64835"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64835",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-st-raphael-the-archangel",
+      "slug": "church-of-st-raphael-the-archangel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Raphael the Archangel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Plaridel",
+        "region": "National Capital Region",
+        "formatted": "Plaridel, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64834"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64834",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-santo-nino-princess-urduja",
+      "slug": "church-of-santo-nino-princess-urduja",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santo Niño",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Princess Urduja",
+        "region": "National Capital Region",
+        "formatted": "Princess Urduja, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64836"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64836",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-san-miguel",
+      "slug": "church-of-san-miguel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Miguel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Puerto Princesa City",
+        "region": "National Capital Region",
+        "formatted": "Puerto Princesa City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64823"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64823",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-san-pedro",
+      "slug": "church-of-san-pedro",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Pedro",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Puerto Princesa City",
+        "region": "National Capital Region",
+        "formatted": "Puerto Princesa City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64822"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64822",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-santa-monica",
+      "slug": "church-of-santa-monica",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santa Monica",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Puerto Princesa City",
+        "region": "National Capital Region",
+        "formatted": "Puerto Princesa City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/52415"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/52415",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-st-joseph-puerto-princesa-city",
+      "slug": "church-of-st-joseph-puerto-princesa-city",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Puerto Princesa City",
+        "region": "National Capital Region",
+        "formatted": "Puerto Princesa City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64826"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64826",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:immaculate-conception-cathedral",
+      "slug": "immaculate-conception-cathedral",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Immaculate Conception Cathedral",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Puerto Princesa City",
+        "region": "National Capital Region",
+        "formatted": "Puerto Princesa City, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/1889"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/1889",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-the-immaculate-conception-quezon",
+      "slug": "church-of-the-immaculate-conception-quezon",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon",
+        "region": "National Capital Region",
+        "formatted": "Quezon, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/52874"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/52874",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-san-isidro-labrador-quinlogan",
+      "slug": "church-of-san-isidro-labrador-quinlogan",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Isidro Labrador",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quinlogan",
+        "region": "National Capital Region",
+        "formatted": "Quinlogan, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64838"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64838",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-the-sacred-heart-of-jesus",
+      "slug": "church-of-the-sacred-heart-of-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart of Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rio Tuba",
+        "region": "National Capital Region",
+        "formatted": "Rio Tuba, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64843"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64843",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-our-lady-of-fatima-rizal",
+      "slug": "church-of-our-lady-of-fatima-rizal",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rizal",
+        "region": "National Capital Region",
+        "formatted": "Rizal, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64839"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64839",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-divine-mercy",
+      "slug": "church-of-divine-mercy",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Divine Mercy",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sicsican",
+        "region": "National Capital Region",
+        "formatted": "Sicsican, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/64825"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/64825",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa:church-of-santo-nino-sofronio-espanola",
+      "slug": "church-of-santo-nino-sofronio-espanola",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "apostolic-vicariate-of-puerto-princesa",
+      "jurisdiction_name": "Apostolic Vicariate of Puerto Princesa",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Santo Niño",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sofronio Española",
+        "region": "National Capital Region",
+        "formatted": "Sofronio Española, National Capital Region, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/52873"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/52873",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

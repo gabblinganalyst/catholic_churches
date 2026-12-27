@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:apostolic-vicariate-of-san-jose-in-mindoro",
+    "slug": "apostolic-vicariate-of-san-jose-in-mindoro",
+    "country_iso2": "ph",
+    "name": "Apostolic Vicariate of San Jose in Mindoro",
+    "short_name": "San Jose in Mindoro",
+    "type": "apostolic_vicariate",
+    "type_label": "Apostolic Vicariate",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "parent_archdiocese_slug": null,
+    "prelate": "Pablito M. Tagura, SVD, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/pablito-m-tagura-svd-d-d/",
+    "official_website": null,
+    "social_url": "https://www.facebook.com/p/Roman-Catholic-Apostolic-Vicariate-of-San-Jose-Mindoro-100079379336373/",
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zjosa",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/zjosa",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "social_url"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/ph/parishes/apostolic-vicariate-of-san-jose-in-mindoro.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

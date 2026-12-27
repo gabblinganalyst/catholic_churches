@@ -1,0 +1,388 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "nz",
+  "country_name": "New Zealand",
+  "accessed_at": "2026-12-27",
+  "total_jurisdictions": 11,
+  "enriched_jurisdictions": 6,
+  "total_parishes": 382,
+  "type_counts": {
+    "metropolitan_archdiocese": 1,
+    "suffragan_diocese": 9,
+    "military_ordinariate": 1
+  },
+  "ecclesiastical_provinces": [
+    {
+      "slug": "melbourne",
+      "name": "Melbourne",
+      "jurisdiction_count": 1,
+      "parish_count": 0
+    },
+    {
+      "slug": "wellington",
+      "name": "Wellington",
+      "jurisdiction_count": 6,
+      "parish_count": 382
+    },
+    {
+      "slug": "immediately-subject-to-holy-see",
+      "name": "Immediately Subject to Holy See",
+      "jurisdiction_count": 4,
+      "parish_count": 0
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "nz:archdiocese-of-wellington",
+      "slug": "archdiocese-of-wellington",
+      "country_iso2": "nz",
+      "name": "Archdiocese of Wellington",
+      "short_name": "Wellington",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/well0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/well0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 53,
+      "parishes_url": "./data/v1/nz/parishes/archdiocese-of-wellington.json"
+    },
+    {
+      "id": "nz:diocese-of-auckland",
+      "slug": "diocese-of-auckland",
+      "country_iso2": "nz",
+      "name": "Diocese of Auckland",
+      "short_name": "Auckland",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "parent_archdiocese_slug": "archdiocese-of-wellington",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/auck0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/auck0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 85,
+      "parishes_url": "./data/v1/nz/parishes/diocese-of-auckland.json"
+    },
+    {
+      "id": "nz:diocese-of-christchurch",
+      "slug": "diocese-of-christchurch",
+      "country_iso2": "nz",
+      "name": "Diocese of Christchurch",
+      "short_name": "Christchurch",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "parent_archdiocese_slug": "archdiocese-of-wellington",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/chri0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/chri0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 85,
+      "parishes_url": "./data/v1/nz/parishes/diocese-of-christchurch.json"
+    },
+    {
+      "id": "nz:diocese-of-dunedin",
+      "slug": "diocese-of-dunedin",
+      "country_iso2": "nz",
+      "name": "Diocese of Dunedin",
+      "short_name": "Dunedin",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "parent_archdiocese_slug": "archdiocese-of-wellington",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/dune0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/dune0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 57,
+      "parishes_url": "./data/v1/nz/parishes/diocese-of-dunedin.json"
+    },
+    {
+      "id": "nz:diocese-of-hamilton",
+      "slug": "diocese-of-hamilton",
+      "country_iso2": "nz",
+      "name": "Diocese of Hamilton",
+      "short_name": "Hamilton",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "parent_archdiocese_slug": "archdiocese-of-wellington",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/hami2"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/hami2",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 44,
+      "parishes_url": "./data/v1/nz/parishes/diocese-of-hamilton.json"
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north",
+      "slug": "diocese-of-palmerston-north",
+      "country_iso2": "nz",
+      "name": "Diocese of Palmerston North",
+      "short_name": "Palmerston North",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Wellington",
+      "ecclesiastical_province_slug": "wellington",
+      "parent_archdiocese_slug": "archdiocese-of-wellington",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/palm5"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/palm5",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 58,
+      "parishes_url": "./data/v1/nz/parishes/diocese-of-palmerston-north.json"
+    },
+    {
+      "id": "nz:diocese-of-saint-michaels-of-sydney",
+      "slug": "diocese-of-saint-michaels-of-sydney",
+      "country_iso2": "nz",
+      "name": "Diocese of Saint Michael’s of Sydney",
+      "short_name": "Saint Michael’s of Sydney",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Greek-Melkite",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zmic0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zmic0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/nz/parishes/diocese-of-saint-michaels-of-sydney.json"
+    },
+    {
+      "id": "nz:diocese-of-saint-thomas-the-apostle-of-melbourne",
+      "slug": "diocese-of-saint-thomas-the-apostle-of-melbourne",
+      "country_iso2": "nz",
+      "name": "Diocese of Saint Thomas the Apostle of Melbourne",
+      "short_name": "Saint Thomas the Apostle of Melbourne",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Syro-Malabar",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ztho4"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ztho4",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/nz/parishes/diocese-of-saint-thomas-the-apostle-of-melbourne.json"
+    },
+    {
+      "id": "nz:diocese-of-saint-thomas-the-apostle-of-sydney",
+      "slug": "diocese-of-saint-thomas-the-apostle-of-sydney",
+      "country_iso2": "nz",
+      "name": "Diocese of Saint Thomas the Apostle of Sydney",
+      "short_name": "Saint Thomas the Apostle of Sydney",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Chaldean",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ztho3"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ztho3",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/nz/parishes/diocese-of-saint-thomas-the-apostle-of-sydney.json"
+    },
+    {
+      "id": "nz:diocese-of-saints-peter-and-paul-of-melbourne",
+      "slug": "diocese-of-saints-peter-and-paul-of-melbourne",
+      "country_iso2": "nz",
+      "name": "Diocese of Saints Peter and Paul of Melbourne",
+      "short_name": "Saints Peter and Paul of Melbourne",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Ukrainian",
+      "ecclesiastical_province_name": "Melbourne",
+      "ecclesiastical_province_slug": "melbourne",
+      "parent_archdiocese_slug": "archdiocese-of-melbourne",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zpet1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zpet1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/nz/parishes/diocese-of-saints-peter-and-paul-of-melbourne.json"
+    },
+    {
+      "id": "nz:military-ordinariate-of-new-zealand",
+      "slug": "military-ordinariate-of-new-zealand",
+      "country_iso2": "nz",
+      "name": "Military Ordinariate of New Zealand",
+      "short_name": "Military Ordinariate of New Zealand",
+      "type": "military_ordinariate",
+      "type_label": "Military Ordinariate",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/newz0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/newz0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/nz/parishes/military-ordinariate-of-new-zealand.json"
+    }
+  ]
+}

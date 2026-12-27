@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-lafayette-in-indiana",
+    "slug": "diocese-of-lafayette-in-indiana",
+    "country_iso2": "us",
+    "name": "Diocese of Lafayette in Indiana",
+    "short_name": "Lafayette in Indiana",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Indianapolis",
+    "ecclesiastical_province_slug": "indianapolis",
+    "parent_archdiocese_slug": "archdiocese-of-indianapolis",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/lafa1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/lafa1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-lafayette-in-indiana.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

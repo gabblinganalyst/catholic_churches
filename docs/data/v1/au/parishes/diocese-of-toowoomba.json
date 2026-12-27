@@ -1,0 +1,3750 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "au",
+  "jurisdiction": {
+    "id": "au:diocese-of-toowoomba",
+    "slug": "diocese-of-toowoomba",
+    "country_iso2": "au",
+    "name": "Diocese of Toowoomba",
+    "short_name": "Toowoomba",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Brisbane",
+    "ecclesiastical_province_slug": "brisbane",
+    "parent_archdiocese_slug": "archdiocese-of-brisbane",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/toow0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/toow0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 53,
+    "parishes_url": "./data/v1/au/parishes/diocese-of-toowoomba.json"
+  },
+  "vicariates": [],
+  "parish_count": 53,
+  "parishes": [
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-patrick",
+      "slug": "church-of-st-patrick",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Allora",
+        "region": "National Capital Region",
+        "formatted": "Allora, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41092"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41092",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-patrick-augathella",
+      "slug": "church-of-st-patrick-augathella",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Augathella",
+        "region": "National Capital Region",
+        "formatted": "Augathella, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41124"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41124",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-our-lady-help-of-christians",
+      "slug": "church-of-our-lady-help-of-christians",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Help of Christians",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bell",
+        "region": "National Capital Region",
+        "formatted": "Bell, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41108"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41108",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bowenville",
+        "region": "National Capital Region",
+        "formatted": "Bowenville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41107"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41107",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-sacred-heart-cambooya",
+      "slug": "church-of-the-sacred-heart-cambooya",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cambooya",
+        "region": "National Capital Region",
+        "formatted": "Cambooya, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41083"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41083",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-our-lady-of-lourdes",
+      "slug": "church-of-our-lady-of-lourdes",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cecil Plains",
+        "region": "National Capital Region",
+        "formatted": "Cecil Plains, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41115"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41115",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-mary",
+      "slug": "church-of-st-mary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Charleville",
+        "region": "National Capital Region",
+        "formatted": "Charleville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41122"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41122",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-our-lady-help-of-christians-chinchilla",
+      "slug": "church-of-our-lady-help-of-christians-chinchilla",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Help of Christians",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Chinchilla",
+        "region": "National Capital Region",
+        "formatted": "Chinchilla, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41104"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41104",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-ss-james-and-john",
+      "slug": "church-of-ss-james-and-john",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Ss James and John",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Clifton",
+        "region": "National Capital Region",
+        "formatted": "Clifton, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41094"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41094",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-matthew",
+      "slug": "church-of-st-matthew",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Matthew",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Crows Nest",
+        "region": "National Capital Region",
+        "formatted": "Crows Nest, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41074"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41074",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-sacred-heart-cunnamulla",
+      "slug": "church-of-the-sacred-heart-cunnamulla",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cunnamulla",
+        "region": "National Capital Region",
+        "formatted": "Cunnamulla, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41125"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41125",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dalby",
+        "region": "National Capital Region",
+        "formatted": "Dalby, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41105"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41105",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-sacred-heart-deuchar",
+      "slug": "church-of-the-sacred-heart-deuchar",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Deuchar",
+        "region": "National Capital Region",
+        "formatted": "Deuchar, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41093"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41093",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-theresa",
+      "slug": "church-of-st-theresa",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Theresa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dirranbandi",
+        "region": "National Capital Region",
+        "formatted": "Dirranbandi, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41119"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41119",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-colman",
+      "slug": "church-of-st-colman",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Colman",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Goombungee",
+        "region": "National Capital Region",
+        "formatted": "Goombungee, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41075"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41075",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-mary-goondiwindi",
+      "slug": "church-of-st-mary-goondiwindi",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Goondiwindi",
+        "region": "National Capital Region",
+        "formatted": "Goondiwindi, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41096"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41096",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-joseph-greenmount",
+      "slug": "church-of-st-joseph-greenmount",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Greenmount",
+        "region": "National Capital Region",
+        "formatted": "Greenmount, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41084"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41084",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-leo",
+      "slug": "church-of-st-leo",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Leo",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Haden",
+        "region": "National Capital Region",
+        "formatted": "Haden, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41076"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41076",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-anthony",
+      "slug": "church-of-st-anthony",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anthony",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Harristown",
+        "region": "National Capital Region",
+        "formatted": "Harristown, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41085"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41085",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-joseph-helidon",
+      "slug": "church-of-st-joseph-helidon",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Helidon",
+        "region": "National Capital Region",
+        "formatted": "Helidon, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41077"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41077",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:parish-of-mary-of-the-southern-cross",
+      "slug": "parish-of-mary-of-the-southern-cross",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Parish of Mary of the Southern Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "James Byrne Centre",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Highfields",
+        "region": "National Capital Region",
+        "formatted": "Highfields, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41079"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41079",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-our-lady-of-the-southern-cross",
+      "slug": "church-of-our-lady-of-the-southern-cross",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Southern Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Inglewood",
+        "region": "National Capital Region",
+        "formatted": "Inglewood, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41097"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41097",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-sacred-heart-irvingdale",
+      "slug": "church-of-the-sacred-heart-irvingdale",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Irvingdale",
+        "region": "National Capital Region",
+        "formatted": "Irvingdale, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41106"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41106",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jandowae",
+        "region": "National Capital Region",
+        "formatted": "Jandowae, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41109"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41109",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-holy-cross",
+      "slug": "church-of-the-holy-cross",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Killarney",
+        "region": "National Capital Region",
+        "formatted": "Killarney, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41098"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41098",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-matthew-leyburn",
+      "slug": "church-of-st-matthew-leyburn",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Matthew",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Leyburn",
+        "region": "National Capital Region",
+        "formatted": "Leyburn, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41095"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41095",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-sacred-heart-lyra",
+      "slug": "church-of-the-sacred-heart-lyra",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lyra",
+        "region": "National Capital Region",
+        "formatted": "Lyra, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41102"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41102",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-holy-cross-miles",
+      "slug": "church-of-the-holy-cross-miles",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Miles",
+        "region": "National Capital Region",
+        "formatted": "Miles, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41110"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41110",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-francis-de-sales",
+      "slug": "church-of-st-francis-de-sales",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis de Sales",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Millmerran",
+        "region": "National Capital Region",
+        "formatted": "Millmerran, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41114"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41114",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-columba",
+      "slug": "church-of-st-columba",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Columba",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mitchell",
+        "region": "National Capital Region",
+        "formatted": "Mitchell, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41116"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41116",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-sacred-heart-morven",
+      "slug": "church-of-the-sacred-heart-morven",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Morven",
+        "region": "National Capital Region",
+        "formatted": "Morven, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41123"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41123",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-our-lady-of-lourdes-newtown",
+      "slug": "church-of-our-lady-of-lourdes-newtown",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Newtown",
+        "region": "National Capital Region",
+        "formatted": "Newtown, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41086"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41086",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-monica",
+      "slug": "church-of-st-monica",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Monica",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Oakey",
+        "region": "National Capital Region",
+        "formatted": "Oakey, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41087"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41087",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-our-lady-of-the-annunciation",
+      "slug": "church-of-our-lady-of-the-annunciation",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Annunciation",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Peranga",
+        "region": "National Capital Region",
+        "formatted": "Peranga, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41088"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41088",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-stephen",
+      "slug": "church-of-st-stephen",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Stephen",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pittsworth",
+        "region": "National Capital Region",
+        "formatted": "Pittsworth, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41089"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41089",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-finbarr",
+      "slug": "church-of-st-finbarr",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Finbarr",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quilpie",
+        "region": "National Capital Region",
+        "formatted": "Quilpie, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41126"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41126",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-all-saints",
+      "slug": "church-of-all-saints",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of All Saints",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Roma",
+        "region": "National Capital Region",
+        "formatted": "Roma, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41117"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41117",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-patrick-st-george",
+      "slug": "church-of-st-patrick-st-george",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "St George",
+        "region": "National Capital Region",
+        "formatted": "St George, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41118"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41118",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-joseph-stanthorpe",
+      "slug": "church-of-st-joseph-stanthorpe",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Stanthorpe",
+        "region": "National Capital Region",
+        "formatted": "Stanthorpe, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41099"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41099",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-immaculate-conception-surat",
+      "slug": "church-of-the-immaculate-conception-surat",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Surat",
+        "region": "National Capital Region",
+        "formatted": "Surat, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41121"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41121",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-mary-of-the-angels",
+      "slug": "church-of-st-mary-of-the-angels",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary of the Angels",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tara",
+        "region": "National Capital Region",
+        "formatted": "Tara, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41111"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41111",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-mary-taroom",
+      "slug": "church-of-st-mary-taroom",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taroom",
+        "region": "National Capital Region",
+        "formatted": "Taroom, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41112"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41112",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-sacred-heart-texas",
+      "slug": "church-of-the-sacred-heart-texas",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Texas",
+        "region": "National Capital Region",
+        "formatted": "Texas, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41100"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41100",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-theresa-toowoomba",
+      "slug": "church-of-st-theresa-toowoomba",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Theresa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Toowoomba",
+        "region": "National Capital Region",
+        "formatted": "Toowoomba, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41082"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41082",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-thomas-more",
+      "slug": "church-of-st-thomas-more",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas More",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Toowoomba",
+        "region": "National Capital Region",
+        "formatted": "Toowoomba, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41081"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41081",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:st-patricks-cathedral",
+      "slug": "st-patricks-cathedral",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St Patrick’s Cathedral",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Toowoomba",
+        "region": "National Capital Region",
+        "formatted": "Toowoomba, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/2320"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/2320",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-holy-name",
+      "slug": "church-of-the-holy-name",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Name",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Toowoomba North",
+        "region": "National Capital Region",
+        "formatted": "Toowoomba North, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41090"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41090",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-mary-wallangarra",
+      "slug": "church-of-st-mary-wallangarra",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wallangarra",
+        "region": "National Capital Region",
+        "formatted": "Wallangarra, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41101"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41101",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-mary-wallumbilla",
+      "slug": "church-of-st-mary-wallumbilla",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wallumbilla",
+        "region": "National Capital Region",
+        "formatted": "Wallumbilla, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41120"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41120",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-joseph-wandoan",
+      "slug": "church-of-st-joseph-wandoan",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wandoan",
+        "region": "National Capital Region",
+        "formatted": "Wandoan, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41113"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41113",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-st-mary-warwick",
+      "slug": "church-of-st-mary-warwick",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Warwick",
+        "region": "National Capital Region",
+        "formatted": "Warwick, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41103"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41103",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-sacred-heart-wilsonton",
+      "slug": "church-of-the-sacred-heart-wilsonton",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wilsonton",
+        "region": "National Capital Region",
+        "formatted": "Wilsonton, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41091"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41091",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-toowoomba:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-toowoomba",
+      "jurisdiction_name": "Diocese of Toowoomba",
+      "ecclesiastical_province_slug": "brisbane",
+      "ecclesiastical_province_name": "Brisbane",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Withcott",
+        "region": "National Capital Region",
+        "formatted": "Withcott, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41078"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41078",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

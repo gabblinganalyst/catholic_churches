@@ -1,0 +1,4240 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "my",
+  "jurisdiction": {
+    "id": "my:archdiocese-of-kuala-lumpur",
+    "slug": "archdiocese-of-kuala-lumpur",
+    "country_iso2": "my",
+    "name": "Archdiocese of Kuala Lumpur",
+    "short_name": "Kuala Lumpur",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Kuala Lumpur",
+    "ecclesiastical_province_slug": "kuala-lumpur",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kual0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/kual0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 60,
+    "parishes_url": "./data/v1/my/parishes/archdiocese-of-kuala-lumpur.json"
+  },
+  "vicariates": [],
+  "parish_count": 60,
+  "parishes": [
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-the-ascension-of-the-lord",
+      "slug": "chapel-of-the-ascension-of-the-lord",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of the Ascension of the Lord",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ampang",
+        "region": "Selangor",
+        "formatted": "Ampang, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43673"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43673",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-sts-peter-and-paul",
+      "slug": "church-of-sts-peter-and-paul",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Sts Peter and Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Banting",
+        "region": "Selangor",
+        "formatted": "Banting, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43430"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43430",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-st-michael",
+      "slug": "chapel-of-st-michael",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of St Michael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Batu Arang",
+        "region": "Selangor",
+        "formatted": "Batu Arang, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43696"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43696",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-christ-the-king",
+      "slug": "church-of-christ-the-king",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Christ the King",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Batu Caves",
+        "region": "Selangor",
+        "formatted": "Batu Caves, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43681"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43681",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bentong",
+        "region": "Pahang",
+        "formatted": "Bentong, Pahang, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43705"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43705",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-the-sacred-heart-of-jesus",
+      "slug": "chapel-of-the-sacred-heart-of-jesus",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of the Sacred Heart of Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bertam Valley",
+        "region": "Selangor",
+        "formatted": "Bertam Valley, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153948"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153948",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-paul-the-hermit",
+      "slug": "church-of-st-paul-the-hermit",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul the Hermit",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bestari Jaya",
+        "region": "Selangor",
+        "formatted": "Bestari Jaya, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43698"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43698",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-francis-of-assisi",
+      "slug": "church-of-st-francis-of-assisi",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis of Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cheras",
+        "region": "Selangor",
+        "formatted": "Cheras, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43686"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43686",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:community-of-st-philip-minh",
+      "slug": "community-of-st-philip-minh",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Community of St. Philip Minh",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Chukai",
+        "region": "Pahang",
+        "formatted": "Chukai, Pahang, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153941"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153941",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-christopher",
+      "slug": "church-of-st-christopher",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Christopher",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Gemas",
+        "region": "Negeri Sembilan",
+        "formatted": "Gemas, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153937"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153937",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-st-dominic",
+      "slug": "chapel-of-st-dominic",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of St. Dominic",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Gemencheh",
+        "region": "Negeri Sembilan",
+        "formatted": "Gemencheh, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153939"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153939",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-st-dominic-jerantut",
+      "slug": "chapel-of-st-dominic-jerantut",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of St. Dominic",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jerantut",
+        "region": "Pahang",
+        "formatted": "Jerantut, Pahang, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153943"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153943",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kajang",
+        "region": "Selangor",
+        "formatted": "Kajang, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43683"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43683",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-our-lady-of-lourdes",
+      "slug": "church-of-our-lady-of-lourdes",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Klang",
+        "region": "Selangor",
+        "formatted": "Klang, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43692"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43692",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-the-holy-redeemer",
+      "slug": "church-of-the-holy-redeemer",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Redeemer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Klang",
+        "region": "Selangor",
+        "formatted": "Klang, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43693"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43693",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-paul-the-apostle",
+      "slug": "church-of-st-paul-the-apostle",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul the Apostle",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Kubu Baru",
+        "region": "Selangor",
+        "formatted": "Kuala Kubu Baru, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43697"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43697",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:cathedral-of-st-john",
+      "slug": "cathedral-of-st-john",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cathedral of St. John",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/2490"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/2490",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-kristus-aman",
+      "slug": "chapel-of-kristus-aman",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of Kristus Aman",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43679"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43679",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-kristus-cahaya",
+      "slug": "chapel-of-kristus-cahaya",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of Kristus Cahaya",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43680"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43680",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-our-lady-of-good-health",
+      "slug": "chapel-of-our-lady-of-good-health",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of Our Lady of Good Health",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43670"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43670",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-jesus-caritas",
+      "slug": "church-of-jesus-caritas",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Jesus Caritas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43678"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43678",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-our-lady-of-fatima",
+      "slug": "church-of-our-lady-of-fatima",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43674"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43674",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-anthony",
+      "slug": "church-of-st-anthony",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anthony",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43672"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43672",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43675"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43675",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-the-good-shepherd",
+      "slug": "church-of-the-good-shepherd",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Good Shepherd",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43676"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43676",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-the-holy-rosary",
+      "slug": "church-of-the-holy-rosary",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43671"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43671",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-the-risen-christ",
+      "slug": "church-of-the-risen-christ",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Risen Christ",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43677"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43677",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-the-sacred-heart-of-jesus",
+      "slug": "church-of-the-sacred-heart-of-jesus",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart of Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Lumpur",
+        "region": "Wilayah Persekutuan Kuala Lumpur",
+        "formatted": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43684"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43684",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-joseph-kuala-pilah",
+      "slug": "church-of-st-joseph-kuala-pilah",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Pilah",
+        "region": "Negeri Sembilan",
+        "formatted": "Kuala Pilah, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153938"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153938",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-the-infant-jesus",
+      "slug": "chapel-of-the-infant-jesus",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of the Infant Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Selangor",
+        "region": "Selangor",
+        "formatted": "Kuala Selangor, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43699"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43699",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:mission",
+      "slug": "mission",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Mission",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuala Terengganu",
+        "region": "Pahang",
+        "formatted": "Kuala Terengganu, Pahang, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153501"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153501",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-st-theresa",
+      "slug": "chapel-of-st-theresa",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of St. Theresa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuantan",
+        "region": "Pahang",
+        "formatted": "Kuantan, Pahang, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153940"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153940",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-thomas-the-apostle",
+      "slug": "church-of-st-thomas-the-apostle",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas the Apostle",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuantan",
+        "region": "Pahang",
+        "formatted": "Kuantan, Pahang, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43704"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43704",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:gereja-bonda-maria",
+      "slug": "gereja-bonda-maria",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Bonda Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Labu",
+        "region": "Negeri Sembilan",
+        "formatted": "Labu, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153934"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153934",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-aloysius-mantin",
+      "slug": "church-of-st-aloysius-mantin",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Aloysius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mantin",
+        "region": "Negeri Sembilan",
+        "formatted": "Mantin, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43703"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43703",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-aloysius",
+      "slug": "church-of-st-aloysius",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Aloysius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mantin",
+        "region": "Negeri Sembilan",
+        "formatted": "Mantin, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153935"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153935",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-our-lady-of-perpetual-help",
+      "slug": "church-of-our-lady-of-perpetual-help",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Perpetual Help",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mentakab",
+        "region": "Pahang",
+        "formatted": "Mentakab, Pahang, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43433"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43433",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-theresa",
+      "slug": "church-of-st-theresa",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Theresa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nilai",
+        "region": "Negeri Sembilan",
+        "formatted": "Nilai, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43702"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43702",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-christ-the-king",
+      "slug": "chapel-of-christ-the-king",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of Christ the King",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pahang",
+        "region": "Selangor",
+        "formatted": "Pahang, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153947"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153947",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-francis-xavier",
+      "slug": "church-of-st-francis-xavier",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Petaling Jaya",
+        "region": "Selangor",
+        "formatted": "Petaling Jaya, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43688"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43688",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-ignatius",
+      "slug": "church-of-st-ignatius",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Ignatius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Petaling Jaya",
+        "region": "Selangor",
+        "formatted": "Petaling Jaya, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43689"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43689",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-the-assumption",
+      "slug": "church-of-the-assumption",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Assumption",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Petaling Jaya",
+        "region": "Selangor",
+        "formatted": "Petaling Jaya, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43687"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43687",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-the-immaculate-conception-of-the-blessed-virgin-mary",
+      "slug": "church-of-the-immaculate-conception-of-the-blessed-virgin-mary",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception of the Blessed Virgin Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Port Dickson",
+        "region": "Negeri Sembilan",
+        "formatted": "Port Dickson, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43701"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43701",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-anne",
+      "slug": "church-of-st-anne",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anne",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Port Klang",
+        "region": "Selangor",
+        "formatted": "Port Klang, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43694"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43694",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-our-lady-of-guadalupe",
+      "slug": "church-of-our-lady-of-guadalupe",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Guadalupe",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Puchong",
+        "region": "Selangor",
+        "formatted": "Puchong, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43690"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43690",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-the-annunciation",
+      "slug": "church-of-the-annunciation",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Annunciation",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Raub",
+        "region": "Pahang",
+        "formatted": "Raub, Pahang, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43706"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43706",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-jude",
+      "slug": "church-of-st-jude",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Jude",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rawang",
+        "region": "Selangor",
+        "formatted": "Rawang, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43695"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43695",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-our-lady-of-good-health-selangor",
+      "slug": "chapel-of-our-lady-of-good-health-selangor",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of Our Lady of Good Health",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Selangor",
+        "region": "Selangor",
+        "formatted": "Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153946"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153946",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-st-anthony",
+      "slug": "chapel-of-st-anthony",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of St. Anthony",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Selangor",
+        "region": "Selangor",
+        "formatted": "Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153945"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153945",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-the-visitation",
+      "slug": "church-of-the-visitation",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Visitation",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Seremban",
+        "region": "Negeri Sembilan",
+        "formatted": "Seremban, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43700"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43700",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-st-joseph",
+      "slug": "chapel-of-st-joseph",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Serendah",
+        "region": "Selangor",
+        "formatted": "Serendah, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153944"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153944",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-st-anne",
+      "slug": "chapel-of-st-anne",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of St Anne",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Seri Kembangan",
+        "region": "Selangor",
+        "formatted": "Seri Kembangan, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43685"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43685",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-divine-mercy",
+      "slug": "church-of-divine-mercy",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Divine Mercy",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Shah Alam",
+        "region": "Selangor",
+        "formatted": "Shah Alam, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43431"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43431",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-thomas-more",
+      "slug": "church-of-st-thomas-more",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas More",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Subang Jaya",
+        "region": "Selangor",
+        "formatted": "Subang Jaya, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43691"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43691",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-our-lady-of-lourdes",
+      "slug": "chapel-of-our-lady-of-lourdes",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sungai Buloh",
+        "region": "Selangor",
+        "formatted": "Sungai Buloh, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43682"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43682",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-infant-jesus",
+      "slug": "chapel-of-infant-jesus",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of Infant Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sungai Pelek",
+        "region": "Negeri Sembilan",
+        "formatted": "Sungai Pelek, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153936"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153936",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-john-vianney",
+      "slug": "church-of-st-john-vianney",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John Vianney",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tampin",
+        "region": "Negeri Sembilan",
+        "formatted": "Tampin, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43432"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43432",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-our-lady-of-mount-carmel",
+      "slug": "church-of-our-lady-of-mount-carmel",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Mount Carmel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tanah Rata",
+        "region": "Selangor",
+        "formatted": "Tanah Rata, Selangor, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153500"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153500",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:church-of-st-augustine-of-hippo",
+      "slug": "church-of-st-augustine-of-hippo",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Augustine of Hippo",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Titi",
+        "region": "Negeri Sembilan",
+        "formatted": "Titi, Negeri Sembilan, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153933"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153933",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuala-lumpur:chapel-of-st-john",
+      "slug": "chapel-of-st-john",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuala-lumpur",
+      "jurisdiction_name": "Archdiocese of Kuala Lumpur",
+      "ecclesiastical_province_slug": "kuala-lumpur",
+      "ecclesiastical_province_name": "Kuala Lumpur",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of St. John",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Triang",
+        "region": "Pahang",
+        "formatted": "Triang, Pahang, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153942"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153942",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

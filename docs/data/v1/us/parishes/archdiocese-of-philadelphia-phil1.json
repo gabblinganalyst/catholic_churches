@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:archdiocese-of-philadelphia-phil1",
+    "slug": "archdiocese-of-philadelphia-phil1",
+    "country_iso2": "us",
+    "name": "Archdiocese of Philadelphia",
+    "short_name": "Philadelphia",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Ukrainian",
+    "ecclesiastical_province_name": "Philadelphia",
+    "ecclesiastical_province_slug": "philadelphia",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/phil1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/phil1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/archdiocese-of-philadelphia-phil1.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

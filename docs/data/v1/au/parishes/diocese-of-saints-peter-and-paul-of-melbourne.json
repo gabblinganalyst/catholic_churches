@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "au",
+  "jurisdiction": {
+    "id": "au:diocese-of-saints-peter-and-paul-of-melbourne",
+    "slug": "diocese-of-saints-peter-and-paul-of-melbourne",
+    "country_iso2": "au",
+    "name": "Diocese of Saints Peter and Paul of Melbourne",
+    "short_name": "Saints Peter and Paul of Melbourne",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Ukrainian",
+    "ecclesiastical_province_name": "Melbourne",
+    "ecclesiastical_province_slug": "melbourne",
+    "parent_archdiocese_slug": "archdiocese-of-melbourne",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zpet1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/zpet1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/au/parishes/diocese-of-saints-peter-and-paul-of-melbourne.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

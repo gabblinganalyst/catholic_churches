@@ -1,0 +1,1176 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "au",
+  "country_name": "Australia",
+  "accessed_at": "2026-12-27",
+  "total_jurisdictions": 35,
+  "enriched_jurisdictions": 26,
+  "total_parishes": 2099,
+  "type_counts": {
+    "metropolitan_archdiocese": 5,
+    "archdiocese": 2,
+    "suffragan_diocese": 26,
+    "military_ordinariate": 1,
+    "personal_ordinariate": 1
+  },
+  "ecclesiastical_provinces": [
+    {
+      "slug": "adelaide",
+      "name": "Adelaide",
+      "jurisdiction_count": 3,
+      "parish_count": 212
+    },
+    {
+      "slug": "brisbane",
+      "name": "Brisbane",
+      "jurisdiction_count": 5,
+      "parish_count": 437
+    },
+    {
+      "slug": "melbourne",
+      "name": "Melbourne",
+      "jurisdiction_count": 5,
+      "parish_count": 614
+    },
+    {
+      "slug": "perth",
+      "name": "Perth",
+      "jurisdiction_count": 4,
+      "parish_count": 98
+    },
+    {
+      "slug": "sydney",
+      "name": "Sydney",
+      "jurisdiction_count": 10,
+      "parish_count": 542
+    },
+    {
+      "slug": "immediately-subject-to-holy-see",
+      "name": "Immediately Subject to Holy See",
+      "jurisdiction_count": 8,
+      "parish_count": 196
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "au:archdiocese-of-adelaide",
+      "slug": "archdiocese-of-adelaide",
+      "country_iso2": "au",
+      "name": "Archdiocese of Adelaide",
+      "short_name": "Adelaide",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Adelaide",
+      "ecclesiastical_province_slug": "adelaide",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/adel0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/adel0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 144,
+      "parishes_url": "./data/v1/au/parishes/archdiocese-of-adelaide.json"
+    },
+    {
+      "id": "au:archdiocese-of-brisbane",
+      "slug": "archdiocese-of-brisbane",
+      "country_iso2": "au",
+      "name": "Archdiocese of Brisbane",
+      "short_name": "Brisbane",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Brisbane",
+      "ecclesiastical_province_slug": "brisbane",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bris0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bris0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 221,
+      "parishes_url": "./data/v1/au/parishes/archdiocese-of-brisbane.json"
+    },
+    {
+      "id": "au:archdiocese-of-canberra-and-goulburn",
+      "slug": "archdiocese-of-canberra-and-goulburn",
+      "country_iso2": "au",
+      "name": "Archdiocese of Canberra and Goulburn",
+      "short_name": "Canberra and Goulburn",
+      "type": "archdiocese",
+      "type_label": "Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/canb0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/canb0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 113,
+      "parishes_url": "./data/v1/au/parishes/archdiocese-of-canberra-and-goulburn.json"
+    },
+    {
+      "id": "au:archdiocese-of-hobart",
+      "slug": "archdiocese-of-hobart",
+      "country_iso2": "au",
+      "name": "Archdiocese of Hobart",
+      "short_name": "Hobart",
+      "type": "archdiocese",
+      "type_label": "Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/hoba0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/hoba0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 83,
+      "parishes_url": "./data/v1/au/parishes/archdiocese-of-hobart.json"
+    },
+    {
+      "id": "au:archdiocese-of-melbourne",
+      "slug": "archdiocese-of-melbourne",
+      "country_iso2": "au",
+      "name": "Archdiocese of Melbourne",
+      "short_name": "Melbourne",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Melbourne",
+      "ecclesiastical_province_slug": "melbourne",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/melb0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/melb0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 330,
+      "parishes_url": "./data/v1/au/parishes/archdiocese-of-melbourne.json"
+    },
+    {
+      "id": "au:archdiocese-of-perth",
+      "slug": "archdiocese-of-perth",
+      "country_iso2": "au",
+      "name": "Archdiocese of Perth",
+      "short_name": "Perth",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Perth",
+      "ecclesiastical_province_slug": "perth",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pert0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/pert0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/au/parishes/archdiocese-of-perth.json"
+    },
+    {
+      "id": "au:archdiocese-of-sydney",
+      "slug": "archdiocese-of-sydney",
+      "country_iso2": "au",
+      "name": "Archdiocese of Sydney",
+      "short_name": "Sydney",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Sydney",
+      "ecclesiastical_province_slug": "sydney",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sydn0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sydn0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/au/parishes/archdiocese-of-sydney.json"
+    },
+    {
+      "id": "au:diocese-of-armidale",
+      "slug": "diocese-of-armidale",
+      "country_iso2": "au",
+      "name": "Diocese of Armidale",
+      "short_name": "Armidale",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Sydney",
+      "ecclesiastical_province_slug": "sydney",
+      "parent_archdiocese_slug": "archdiocese-of-sydney",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/armi0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/armi0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 56,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-armidale.json"
+    },
+    {
+      "id": "au:diocese-of-ballarat",
+      "slug": "diocese-of-ballarat",
+      "country_iso2": "au",
+      "name": "Diocese of Ballarat",
+      "short_name": "Ballarat",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Melbourne",
+      "ecclesiastical_province_slug": "melbourne",
+      "parent_archdiocese_slug": "archdiocese-of-melbourne",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ball0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ball0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 128,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-ballarat.json"
+    },
+    {
+      "id": "au:diocese-of-bathurst",
+      "slug": "diocese-of-bathurst",
+      "country_iso2": "au",
+      "name": "Diocese of Bathurst",
+      "short_name": "Bathurst",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Sydney",
+      "ecclesiastical_province_slug": "sydney",
+      "parent_archdiocese_slug": "archdiocese-of-sydney",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bath1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bath1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 60,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-bathurst.json"
+    },
+    {
+      "id": "au:diocese-of-broken-bay",
+      "slug": "diocese-of-broken-bay",
+      "country_iso2": "au",
+      "name": "Diocese of Broken Bay",
+      "short_name": "Broken Bay",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Sydney",
+      "ecclesiastical_province_slug": "sydney",
+      "parent_archdiocese_slug": "archdiocese-of-sydney",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/brok0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/brok0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 49,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-broken-bay.json"
+    },
+    {
+      "id": "au:diocese-of-broome",
+      "slug": "diocese-of-broome",
+      "country_iso2": "au",
+      "name": "Diocese of Broome",
+      "short_name": "Broome",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Perth",
+      "ecclesiastical_province_slug": "perth",
+      "parent_archdiocese_slug": "archdiocese-of-perth",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/broo1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/broo1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 11,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-broome.json"
+    },
+    {
+      "id": "au:diocese-of-bunbury",
+      "slug": "diocese-of-bunbury",
+      "country_iso2": "au",
+      "name": "Diocese of Bunbury",
+      "short_name": "Bunbury",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Perth",
+      "ecclesiastical_province_slug": "perth",
+      "parent_archdiocese_slug": "archdiocese-of-perth",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bunb0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bunb0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 50,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-bunbury.json"
+    },
+    {
+      "id": "au:diocese-of-cairns",
+      "slug": "diocese-of-cairns",
+      "country_iso2": "au",
+      "name": "Diocese of Cairns",
+      "short_name": "Cairns",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Brisbane",
+      "ecclesiastical_province_slug": "brisbane",
+      "parent_archdiocese_slug": "archdiocese-of-brisbane",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/cair3"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/cair3",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 50,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-cairns.json"
+    },
+    {
+      "id": "au:diocese-of-darwin",
+      "slug": "diocese-of-darwin",
+      "country_iso2": "au",
+      "name": "Diocese of Darwin",
+      "short_name": "Darwin",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Adelaide",
+      "ecclesiastical_province_slug": "adelaide",
+      "parent_archdiocese_slug": "archdiocese-of-adelaide",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/darw0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/darw0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 13,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-darwin.json"
+    },
+    {
+      "id": "au:diocese-of-geraldton",
+      "slug": "diocese-of-geraldton",
+      "country_iso2": "au",
+      "name": "Diocese of Geraldton",
+      "short_name": "Geraldton",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Perth",
+      "ecclesiastical_province_slug": "perth",
+      "parent_archdiocese_slug": "archdiocese-of-perth",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/gera0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/gera0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 37,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-geraldton.json"
+    },
+    {
+      "id": "au:diocese-of-lismore",
+      "slug": "diocese-of-lismore",
+      "country_iso2": "au",
+      "name": "Diocese of Lismore",
+      "short_name": "Lismore",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Sydney",
+      "ecclesiastical_province_slug": "sydney",
+      "parent_archdiocese_slug": "archdiocese-of-sydney",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/lism0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/lism0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 71,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-lismore.json"
+    },
+    {
+      "id": "au:diocese-of-maitland-newcastle",
+      "slug": "diocese-of-maitland-newcastle",
+      "country_iso2": "au",
+      "name": "Diocese of Maitland-Newcastle",
+      "short_name": "Maitland-Newcastle",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Sydney",
+      "ecclesiastical_province_slug": "sydney",
+      "parent_archdiocese_slug": "archdiocese-of-sydney",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/mait0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/mait0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 81,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-maitland-newcastle.json"
+    },
+    {
+      "id": "au:diocese-of-parramatta",
+      "slug": "diocese-of-parramatta",
+      "country_iso2": "au",
+      "name": "Diocese of Parramatta",
+      "short_name": "Parramatta",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Sydney",
+      "ecclesiastical_province_slug": "sydney",
+      "parent_archdiocese_slug": "archdiocese-of-sydney",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/parr1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/parr1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 68,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-parramatta.json"
+    },
+    {
+      "id": "au:diocese-of-port-pirie",
+      "slug": "diocese-of-port-pirie",
+      "country_iso2": "au",
+      "name": "Diocese of Port Pirie",
+      "short_name": "Port Pirie",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Adelaide",
+      "ecclesiastical_province_slug": "adelaide",
+      "parent_archdiocese_slug": "archdiocese-of-adelaide",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ppir0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ppir0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 55,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-port-pirie.json"
+    },
+    {
+      "id": "au:diocese-of-rockhampton",
+      "slug": "diocese-of-rockhampton",
+      "country_iso2": "au",
+      "name": "Diocese of Rockhampton",
+      "short_name": "Rockhampton",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Brisbane",
+      "ecclesiastical_province_slug": "brisbane",
+      "parent_archdiocese_slug": "archdiocese-of-brisbane",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/rock1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/rock1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 78,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-rockhampton.json"
+    },
+    {
+      "id": "au:diocese-of-saint-maron-of-sydney",
+      "slug": "diocese-of-saint-maron-of-sydney",
+      "country_iso2": "au",
+      "name": "Diocese of Saint Maron of Sydney",
+      "short_name": "Saint Maron of Sydney",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Maronite",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zmar1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zmar1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-saint-maron-of-sydney.json"
+    },
+    {
+      "id": "au:diocese-of-saint-michaels-of-sydney",
+      "slug": "diocese-of-saint-michaels-of-sydney",
+      "country_iso2": "au",
+      "name": "Diocese of Saint Michael’s of Sydney",
+      "short_name": "Saint Michael’s of Sydney",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Greek-Melkite",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zmic0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zmic0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-saint-michaels-of-sydney.json"
+    },
+    {
+      "id": "au:diocese-of-saint-thomas-the-apostle-of-melbourne",
+      "slug": "diocese-of-saint-thomas-the-apostle-of-melbourne",
+      "country_iso2": "au",
+      "name": "Diocese of Saint Thomas the Apostle of Melbourne",
+      "short_name": "Saint Thomas the Apostle of Melbourne",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Syro-Malabar",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ztho4"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ztho4",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-saint-thomas-the-apostle-of-melbourne.json"
+    },
+    {
+      "id": "au:diocese-of-saint-thomas-the-apostle-of-sydney",
+      "slug": "diocese-of-saint-thomas-the-apostle-of-sydney",
+      "country_iso2": "au",
+      "name": "Diocese of Saint Thomas the Apostle of Sydney",
+      "short_name": "Saint Thomas the Apostle of Sydney",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Chaldean",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ztho3"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ztho3",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-saint-thomas-the-apostle-of-sydney.json"
+    },
+    {
+      "id": "au:diocese-of-saints-peter-and-paul-of-melbourne",
+      "slug": "diocese-of-saints-peter-and-paul-of-melbourne",
+      "country_iso2": "au",
+      "name": "Diocese of Saints Peter and Paul of Melbourne",
+      "short_name": "Saints Peter and Paul of Melbourne",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Ukrainian",
+      "ecclesiastical_province_name": "Melbourne",
+      "ecclesiastical_province_slug": "melbourne",
+      "parent_archdiocese_slug": "archdiocese-of-melbourne",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zpet1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zpet1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-saints-peter-and-paul-of-melbourne.json"
+    },
+    {
+      "id": "au:diocese-of-sale",
+      "slug": "diocese-of-sale",
+      "country_iso2": "au",
+      "name": "Diocese of Sale",
+      "short_name": "Sale",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Melbourne",
+      "ecclesiastical_province_slug": "melbourne",
+      "parent_archdiocese_slug": "archdiocese-of-melbourne",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sale1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sale1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 66,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-sale.json"
+    },
+    {
+      "id": "au:diocese-of-sandhurst",
+      "slug": "diocese-of-sandhurst",
+      "country_iso2": "au",
+      "name": "Diocese of Sandhurst",
+      "short_name": "Sandhurst",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Melbourne",
+      "ecclesiastical_province_slug": "melbourne",
+      "parent_archdiocese_slug": "archdiocese-of-melbourne",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sand0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sand0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 90,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-sandhurst.json"
+    },
+    {
+      "id": "au:diocese-of-toowoomba",
+      "slug": "diocese-of-toowoomba",
+      "country_iso2": "au",
+      "name": "Diocese of Toowoomba",
+      "short_name": "Toowoomba",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Brisbane",
+      "ecclesiastical_province_slug": "brisbane",
+      "parent_archdiocese_slug": "archdiocese-of-brisbane",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/toow0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/toow0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 53,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-toowoomba.json"
+    },
+    {
+      "id": "au:diocese-of-townsville",
+      "slug": "diocese-of-townsville",
+      "country_iso2": "au",
+      "name": "Diocese of Townsville",
+      "short_name": "Townsville",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Brisbane",
+      "ecclesiastical_province_slug": "brisbane",
+      "parent_archdiocese_slug": "archdiocese-of-brisbane",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/town0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/town0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 35,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-townsville.json"
+    },
+    {
+      "id": "au:diocese-of-wagga-wagga",
+      "slug": "diocese-of-wagga-wagga",
+      "country_iso2": "au",
+      "name": "Diocese of Wagga Wagga",
+      "short_name": "Wagga Wagga",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Sydney",
+      "ecclesiastical_province_slug": "sydney",
+      "parent_archdiocese_slug": "archdiocese-of-sydney",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/wagg0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/wagg0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 57,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-wagga-wagga.json"
+    },
+    {
+      "id": "au:diocese-of-wilcannia-forbes",
+      "slug": "diocese-of-wilcannia-forbes",
+      "country_iso2": "au",
+      "name": "Diocese of Wilcannia-Forbes",
+      "short_name": "Wilcannia-Forbes",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Sydney",
+      "ecclesiastical_province_slug": "sydney",
+      "parent_archdiocese_slug": "archdiocese-of-sydney",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/wilc0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/wilc0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 41,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-wilcannia-forbes.json"
+    },
+    {
+      "id": "au:diocese-of-wollongong",
+      "slug": "diocese-of-wollongong",
+      "country_iso2": "au",
+      "name": "Diocese of Wollongong",
+      "short_name": "Wollongong",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Sydney",
+      "ecclesiastical_province_slug": "sydney",
+      "parent_archdiocese_slug": "archdiocese-of-sydney",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/woll0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/woll0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 59,
+      "parishes_url": "./data/v1/au/parishes/diocese-of-wollongong.json"
+    },
+    {
+      "id": "au:military-ordinariate-of-australia",
+      "slug": "military-ordinariate-of-australia",
+      "country_iso2": "au",
+      "name": "Military Ordinariate of Australia",
+      "short_name": "Military Ordinariate of Australia",
+      "type": "military_ordinariate",
+      "type_label": "Military Ordinariate",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/aust2"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/aust2",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/au/parishes/military-ordinariate-of-australia.json"
+    },
+    {
+      "id": "au:personal-ordinariate-of-our-lady-of-the-southern-cross",
+      "slug": "personal-ordinariate-of-our-lady-of-the-southern-cross",
+      "country_iso2": "au",
+      "name": "Personal Ordinariate of Our Lady of the Southern Cross",
+      "short_name": "Our Lady of the Southern Cross",
+      "type": "personal_ordinariate",
+      "type_label": "Personal Ordinariate",
+      "rite": "Anglican",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sout0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sout0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/au/parishes/personal-ordinariate-of-our-lady-of-the-southern-cross.json"
+    }
+  ]
+}

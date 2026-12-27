@@ -1,0 +1,1090 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:diocese-of-malolos",
+    "slug": "diocese-of-malolos",
+    "country_iso2": "ph",
+    "name": "Diocese of Malolos",
+    "short_name": "Malolos",
+    "type": "suffragan_diocese",
+    "type_label": "Suffragan Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "manila",
+    "ecclesiastical_province_name": "Manila",
+    "parent_archdiocese_slug": "archdiocese-of-manila",
+    "prelate": "Dennis C. Villarojo, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/dennis-c-villarojo-d-d/",
+    "official_website": "https://dioceseofmalolos.ph/",
+    "social_url": null,
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/malo0",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/malo0",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "official_website"
+        ]
+      }
+    ],
+    "aliases": [
+      "Bulacan",
+      "Malolos",
+      "Valenzuela"
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 1,
+    "parish_count": 11,
+    "parishes_url": "./data/v1/ph/parishes/diocese-of-malolos.json"
+  },
+  "vicariates": [
+    {
+      "slug": "san-diego-de-alcala",
+      "name": "San Diego de Alcala",
+      "parish_count": 11
+    }
+  ],
+  "parish_count": 11,
+  "parishes": [
+    {
+      "id": "ph:diocese-of-malolos:church-of-our-lady-of-the-rosary",
+      "slug": "church-of-our-lady-of-the-rosary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-malolos",
+      "jurisdiction_name": "Diocese of Malolos",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-diego-de-alcala",
+      "vicariate_name": "San Diego de Alcala",
+      "name": "Church of Our Lady of the Rosary",
+      "alt_name": null,
+      "short_name": "Our Lady of the Rosary",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1978",
+      "address": {
+        "city_or_municipality": "Valenzuela",
+        "region": "Metro Manila",
+        "formatted": "Maysan, Valenzuela City"
+      },
+      "geo": {
+        "lat": 14.698688,
+        "lng": 120.980312,
+        "plus_code": "7Q62MXXJ+F4"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am",
+          "Sunday: 05:30am, 07:00am, 08:30am, 10:00am, 04:00pm, 05:30pm, 07:00pm",
+          "Weekdays: 06:00am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Prospero Tenorio",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "butilolhrp_1978@yahoo.com",
+        "phone": "(02) 8292-5878, 292-5782, 292-5785",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://olhrp.wordpress.com/",
+        "newsletter_url": null,
+        "events_url": "https://olhrp.wordpress.com/announcement/",
+        "rss_url": "https://olhrp.wordpress.com/feed/",
+        "socials": {
+          "facebook": "https://www.facebook.com/OLHRPMaysan"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62373"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://olhrp.wordpress.com/",
+        "office_phone": "https://olhrp.wordpress.com/",
+        "office_email": "https://olhrp.wordpress.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62373"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/malo0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62373",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/malolos/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105321",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://olhrp.wordpress.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-malolos:church-of-san-juan-dela-cruz",
+      "slug": "church-of-san-juan-dela-cruz",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-malolos",
+      "jurisdiction_name": "Diocese of Malolos",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-diego-de-alcala",
+      "vicariate_name": "San Diego de Alcala",
+      "name": "Church of San Juan dela Cruz",
+      "alt_name": null,
+      "short_name": "San Juan dela Cruz",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1996",
+      "address": {
+        "city_or_municipality": "Valenzuela",
+        "region": "Metro Manila",
+        "formatted": "Ugong, Valenzuela City"
+      },
+      "geo": {
+        "lat": 14.696438,
+        "lng": 121.007812,
+        "plus_code": "7Q63M2W5+H4"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am",
+          "Sunday: 07:00am, 09:00am, 06:00pm",
+          "Weekdays: 06:00am"
+        ],
+        "mass_languages": [
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jose Dennis Espejo",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sjdcpcscc@gmail.com",
+        "phone": "(02) 8444-4228, 8444-4229",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SJDCPUGONGVALENZUELA"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62375"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/malolos/",
+        "office_phone": "https://catholink.ph/malolos/",
+        "office_email": "https://catholink.ph/malolos/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62375"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/malo0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62375",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/malolos/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129784",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-malolos:church-of-santo-cristo",
+      "slug": "church-of-santo-cristo",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-malolos",
+      "jurisdiction_name": "Diocese of Malolos",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-diego-de-alcala",
+      "vicariate_name": "San Diego de Alcala",
+      "name": "Church of Santo Cristo",
+      "alt_name": null,
+      "short_name": "Santo Cristo",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1982",
+      "address": {
+        "city_or_municipality": "Valenzuela",
+        "region": "Metro Manila",
+        "formatted": "Marulas, Valenzuela City"
+      },
+      "geo": {
+        "lat": 14.675313,
+        "lng": 120.985063,
+        "plus_code": "7Q62MXGP+42"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Nap Baltazar",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": "(02) 8443-8435 / (02) 291-6177",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/StoCristoParishMarulas"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62372"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/malolos/",
+        "office_phone": "https://catholink.ph/malolos/",
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/62372"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/malo0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62372",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/malolos/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-malolos:church-of-st-didacus-of-alcala",
+      "slug": "church-of-st-didacus-of-alcala",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-malolos",
+      "jurisdiction_name": "Diocese of Malolos",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-diego-de-alcala",
+      "vicariate_name": "San Diego de Alcala",
+      "name": "Church of St. Didacus of Alcala",
+      "alt_name": null,
+      "short_name": "St. Didacus of Alcala",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1681",
+      "address": {
+        "city_or_municipality": "Valenzuela",
+        "region": "Metro Manila",
+        "formatted": "Polo, Valenzuela City"
+      },
+      "geo": {
+        "lat": 14.703812,
+        "lng": 120.948813,
+        "plus_code": "7Q62PW3X+GG"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Reynaldo Fernando, Jr.",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sandiego_dealcala@yahoo.com",
+        "phone": "(02) 292-0965",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/sandiegodealcalaparish"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62374"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/malolos/",
+        "office_phone": "https://catholink.ph/malolos/",
+        "office_email": "https://catholink.ph/malolos/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62374"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/malo0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62374",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/malolos/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-malolos:church-of-st-isidore-the-farmer",
+      "slug": "church-of-st-isidore-the-farmer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-malolos",
+      "jurisdiction_name": "Diocese of Malolos",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-diego-de-alcala",
+      "vicariate_name": "San Diego de Alcala",
+      "name": "Church of St. Isidore the Farmer",
+      "alt_name": null,
+      "short_name": "St. Isidore the Farmer",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1975",
+      "address": {
+        "city_or_municipality": "Valenzuela",
+        "region": "Metro Manila",
+        "formatted": "Malinta, Valenzuela City"
+      },
+      "geo": {
+        "lat": 14.688937,
+        "lng": 120.964312,
+        "plus_code": "7Q62MXQ7+HP"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Msgr. Adalberto Vergara, P.C.",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": "(02) 292-6360",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62371"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/malolos/",
+        "office_phone": "https://catholink.ph/malolos/",
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/62371"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/malo0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62371",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/malolos/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-malolos:church-of-st-joseph-the-worker",
+      "slug": "church-of-st-joseph-the-worker",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-malolos",
+      "jurisdiction_name": "Diocese of Malolos",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-diego-de-alcala",
+      "vicariate_name": "San Diego de Alcala",
+      "name": "Church of St. Joseph the Worker",
+      "alt_name": null,
+      "short_name": "St. Joseph the Worker",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": "quasi-parish 2000",
+      "address": {
+        "city_or_municipality": "Valenzuela",
+        "region": "Metro Manila",
+        "formatted": "Punturin, Valenzuela City"
+      },
+      "geo": {
+        "lat": 14.740188,
+        "lng": 120.986563,
+        "plus_code": "7Q62PXRP+3J"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Monday: 07:00am",
+          "Tuesday: 05:30pm, 06:30pm",
+          "Wednesday: 06:30pm",
+          "Thursday: 05:30pm, 06:30pm",
+          "Friday: 06:30pm",
+          "Saturday: 07:00am",
+          "Sunday: 06:00am, 08:00am, 05:00pm, 06:30pm"
+        ],
+        "mass_languages": [
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Roger Cruz",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "manggagawanisanjose2022@gmail.com",
+        "phone": "(02) 983-9210",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/pg/cmmcpunturin.com.ph/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62378"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/malolos/",
+        "office_phone": "https://catholink.ph/malolos/",
+        "office_email": "https://catholink.ph/malolos/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62378"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/malo0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62378",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/malolos/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129783",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-malolos:church-of-the-hearts-of-jesus-and-mary",
+      "slug": "church-of-the-hearts-of-jesus-and-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-malolos",
+      "jurisdiction_name": "Diocese of Malolos",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-diego-de-alcala",
+      "vicariate_name": "San Diego de Alcala",
+      "name": "Church of the Hearts of Jesus and Mary",
+      "alt_name": null,
+      "short_name": "Hearts of Jesus and Mary",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "2001",
+      "address": {
+        "city_or_municipality": "Valenzuela",
+        "region": "Metro Manila",
+        "formatted": "Malanday, Valenzuela City"
+      },
+      "geo": {
+        "lat": 14.716437,
+        "lng": 120.956437,
+        "plus_code": "7Q62PX84+HH"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am",
+          "Sunday: 04:30am, 06:00am, 07:00am, 06:00pm",
+          "Weekdays: 06:30am"
+        ],
+        "mass_languages": [
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Teodoro Bulawit",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "hjmpmalanday@gmail.com",
+        "phone": "(02) 8294-5026, 8294-1831",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/HeartsofJesusandMaryMalanday"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62376"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/malolos/",
+        "office_phone": "https://catholink.ph/malolos/",
+        "office_email": "https://catholink.ph/malolos/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62376"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/malo0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62376",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/malolos/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105328",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-malolos:church-of-the-holy-cross",
+      "slug": "church-of-the-holy-cross",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-malolos",
+      "jurisdiction_name": "Diocese of Malolos",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-diego-de-alcala",
+      "vicariate_name": "San Diego de Alcala",
+      "name": "Church of the Holy Cross",
+      "alt_name": null,
+      "short_name": "Holy Cross",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1990",
+      "address": {
+        "city_or_municipality": "Valenzuela",
+        "region": "Metro Manila",
+        "formatted": "Gen. T. de Leon, Valenzuela City"
+      },
+      "geo": {
+        "lat": 14.685688,
+        "lng": 120.992563,
+        "plus_code": "7Q62MXPV+72"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 06:00pm",
+          "Saturday: 06:30am, 05:00pm",
+          "Sunday: 06:00am, 08:00am, 10:00am, 05:00pm, 06:30pm",
+          "Weekdays: 06:30am"
+        ],
+        "mass_languages": [
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Apolinario Roxas Jr.",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "phc_gtdl@yahoo.com",
+        "phone": "(02) 84459093, (02) 292-1084",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/ParishoftheHolyCrossValenzuelaCityOfficial/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62472"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/malolos/",
+        "office_phone": "https://catholink.ph/malolos/",
+        "office_email": "https://catholink.ph/malolos/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62472"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/malo0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62472",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/malolos/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105324",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-malolos:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-malolos",
+      "jurisdiction_name": "Diocese of Malolos",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-diego-de-alcala",
+      "vicariate_name": "San Diego de Alcala",
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": "Holy Family",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Valenzuela",
+        "region": "Metro Manila",
+        "formatted": "Karuhatan 1441 Valenzuela City"
+      },
+      "geo": {
+        "lat": 14.690063,
+        "lng": 120.973312,
+        "plus_code": "7Q62MXRF+28"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Tuesday: 06:30am",
+          "Wednesday: 06:30am",
+          "Thursday: 06:30am",
+          "Friday: 06:30am",
+          "Saturday: 06:30am",
+          "Sunday: 06:30am, 08:00am, 11:00am, 05:30pm"
+        ],
+        "mass_languages": [
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Federico Ramos III",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "parokyabanalnamaganak@gmail.com",
+        "phone": "(02) 8256-0061, 292-1895, 277-6488",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/BanalNaMagAnakOfficialPage"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62377"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/malolos/",
+        "office_phone": "https://catholink.ph/malolos/",
+        "office_email": "https://catholink.ph/malolos/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62377"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/malo0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62377",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/malolos/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105327",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-malolos:church-of-the-risen-lord",
+      "slug": "church-of-the-risen-lord",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-malolos",
+      "jurisdiction_name": "Diocese of Malolos",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-diego-de-alcala",
+      "vicariate_name": "San Diego de Alcala",
+      "name": "Church of the Risen Lord",
+      "alt_name": null,
+      "short_name": "Risen Lord",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1994",
+      "address": {
+        "city_or_municipality": "Valenzuela",
+        "region": "Metro Manila",
+        "formatted": "Veinte Reales, Marulas 1405 Valenzuela City"
+      },
+      "geo": {
+        "lat": 14.709562,
+        "lng": 120.961562,
+        "plus_code": "7Q62PX56+RJ"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Edmar Estrella",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": "(02) 8292-5729",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62370"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/malolos/",
+        "office_phone": "https://catholink.ph/malolos/",
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/62370"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/malo0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62370",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/malolos/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-malolos:national-shrine-of-our-lady-of-fatima",
+      "slug": "national-shrine-of-our-lady-of-fatima",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-malolos",
+      "jurisdiction_name": "Diocese of Malolos",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-diego-de-alcala",
+      "vicariate_name": "San Diego de Alcala",
+      "name": "National Shrine of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": "Our Lady of Fatima",
+      "designation": "National Shrine",
+      "rite": "Roman (Latin)",
+      "history": "parish 1961; nat. shrine 1976.06.12",
+      "address": {
+        "city_or_municipality": "Valenzuela",
+        "region": "Metro Manila",
+        "formatted": "Marulas, Valenzuela City"
+      },
+      "geo": {
+        "lat": 14.682438,
+        "lng": 120.980687,
+        "plus_code": "7Q62MXJJ+X7"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 10:00am, 11:00am, 05:00pm, 06:00pm",
+          "Sunday: 05:00am, 06:30am, 08:00am, 09:30am, 05:00pm, 06:30pm",
+          "Weekdays: 06:30am, 05:00pm, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Elmer Ignacio",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "nsolfatimaph@gmail.com",
+        "phone": "(02) 8291 5609, 8293-1211",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/nsolfph"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3653"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/malolos/",
+        "office_phone": "https://catholink.ph/malolos/",
+        "office_email": "https://catholink.ph/malolos/",
+        "vicariate": "https://gcatholic.org/churches/asia/3653"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/malo0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3653",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/malolos/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105319",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

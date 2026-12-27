@@ -1,6 +1,6 @@
 # Catholic Churches in Navotas, Metro Manila
 
-- **Last checked:** 2026-12-10
+- **Last checked:** 2026-12-27
 - **Churches listed:** 5
 - **Diocese(s):** Diocese of Kalookan
 

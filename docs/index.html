@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catholic Parish Directory</title>
+<meta name="description" content="Ad-free Catholic parish and diocese directory and Mass schedules across the Philippines, Singapore, and Asia-Pacific.">
+<link rel="preload" href="./data/v1/countries.json" as="fetch" crossorigin>
+<link rel="preload" href="./data/v1/ph/search_index.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="./assets/app.css">
+</head>
+<body>
+<div class="app">
+
+  <header id="locator-header">
+    <a class="brand plink" href="./" id="brand-home">
+      <span class="brand-emoji" aria-hidden="true">⛪</span>
+      <span class="brand-name">Catholic Parish Directory</span>
+    </a>
+    <div class="country-wrap">
+      <button id="country-btn" class="country-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="country-menu">
+        <span id="country-label">Philippines</span>
+        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+          <path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div id="country-menu" class="country-menu" role="menu" aria-label="Select country" hidden></div>
+    </div>
+  </header>
+
+  <section id="hero-mobile" class="hero-mobile" aria-label="Directory summary">
+    <h1 class="sf">Find a Mass near you.</h1>
+    <p id="hero-mobile-sub">Loading directory…</p>
+  </section>
+
+  <section id="search-bar-wrap" aria-label="Search and view switcher">
+    <div id="hero-desktop" class="hero-desktop">
+      <h1 class="sf">Find a Mass near you.</h1>
+      <p id="hero-desktop-sub">Loading directory…</p>
+    </div>
+    <div class="search-controls">
+      <div class="search-field">
+        <label class="sr-only" for="q-input">Search churches, cities, dioceses, or Mass language</label>
+        <svg class="search-icon" width="17" height="17" viewBox="0 0 18 18" aria-hidden="true">
+          <circle cx="7.5" cy="7.5" r="5.5" fill="none" stroke="#625B52" stroke-width="1.8"/>
+          <path d="M12 12l4 4" stroke="#625B52" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <input id="q-input" type="search" placeholder="Church, city, or diocese" autocomplete="off" spellcheck="false">
+        <button id="q-clear" class="q-clear" type="button" aria-label="Clear search" hidden>Clear</button>
+        <kbd id="kbd-hint" class="kbd-hint" aria-hidden="true">/</kbd>
+      </div>
+      <div class="seg" role="tablist" aria-label="Directory view">
+        <button role="tab" id="tab-churches" aria-selected="true" aria-controls="panel-churches" tabindex="0" type="button">
+          Churches <span class="cnt" id="cnt-churches"></span>
+        </button>
+        <button role="tab" id="tab-dioceses" aria-selected="false" aria-controls="panel-dioceses" tabindex="-1" type="button">
+          Dioceses <span class="cnt" id="cnt-dioceses"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <main id="results-list" class="results-grid">
+    <div class="list-pane" id="list-pane">
+
+      <div id="panel-churches" role="tabpanel" aria-labelledby="tab-churches">
+        <div id="filter-bar" class="count-bar" hidden>
+          <span class="cap" id="filter-label"></span>
+          <button id="reset-btn" class="reset-btn" type="button">Reset</button>
+        </div>
+        <div id="rows-container" class="rows" aria-live="polite"></div>
+        <div id="load-sentinel" class="load-sentinel" aria-hidden="true"></div>
+        <div id="empty-view" class="empty-view" hidden></div>
+      </div>
+
+      <div id="panel-dioceses" role="tabpanel" aria-labelledby="tab-dioceses" hidden></div>
+
+      <div id="panel-table" class="table-view" hidden></div>
+
+    </div>
+
+    <aside id="detail-pane" class="detail-pane" aria-label="Church details"></aside>
+  </main>
+
+  <footer id="provenance-footer">
+    <p class="ft-row">Sources: <a class="plink-meta" id="ft-src-primary" href="https://cbcp.ph/jurisdictions/" target="_blank" rel="noopener noreferrer">CBCP</a> <span class="ft-sep" aria-hidden="true">·</span> <a class="plink-meta" id="ft-src-gc" href="https://gcatholic.org/dioceses/country/PH.htm" target="_blank" rel="noopener noreferrer">GCatholic</a> <span class="ft-sep" aria-hidden="true">·</span> <a class="plink-meta" id="ft-dioceses" href="?view=dioceses">Diocesan directories</a> <span class="ft-sep" aria-hidden="true">·</span> <a class="plink-meta" id="ft-parish-websites" href="?view=parish-websites">Parish websites</a></p>
+    <p class="ft-row">Note: Agents may read this web app and refer to <a class="plink-meta" id="ft-llms" href="./llms.txt">llms.txt</a> <span class="ft-sep" aria-hidden="true">·</span> <a class="plink-meta" id="ft-jur" href="./data/v1/ph/jurisdictions.json">jurisdictions.json</a> <span class="ft-sep" aria-hidden="true">·</span> <a class="plink-meta" id="ft-md" href="./docs/ph/index.md">index.md</a></p>
+  </footer>
+
+</div>
+
+<dialog id="detail-dialog" class="sheet nsb" aria-modal="true" aria-labelledby="sheet-title">
+  <div class="sheet-bar">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <button id="sheet-close" class="sheet-close" type="button" aria-label="Close church details">
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
+        <path d="M2 2l10 10M12 2L2 12" stroke="#1D1B18" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <div id="detail-dialog-body"></div>
+</dialog>
+
+<script type="module" src="./assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4310 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "jp",
+  "jurisdiction": {
+    "id": "jp:diocese-of-nagoya",
+    "slug": "diocese-of-nagoya",
+    "country_iso2": "jp",
+    "name": "Diocese of Nagoya 名古屋",
+    "short_name": "Nagoya 名古屋",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+    "ecclesiastical_province_slug": "osaka-takamatsu",
+    "parent_archdiocese_slug": "archdiocese-of-osaka-takamatsu",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/nago0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/nago0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 61,
+    "parishes_url": "./data/v1/jp/parishes/diocese-of-nagoya.json"
+  },
+  "vicariates": [],
+  "parish_count": 61,
+  "parishes": [
+    {
+      "id": "jp:diocese-of-nagoya:parish-28082",
+      "slug": "parish-28082",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "一宮教会（キリストの聖体）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Corpus Christ",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "一宮 (Ichinomiya)",
+        "region": "愛知県",
+        "formatted": "一宮 (Ichinomiya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28082"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28082",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28110",
+      "slug": "parish-28110",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "七尾教会（聖マリア・ゴレッティ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Maria Goretti",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "七尾 (Nanao)",
+        "region": "石川県",
+        "formatted": "七尾 (Nanao), 石川県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28110"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28110",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-85778",
+      "slug": "parish-85778",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "内灘教会（幼いイエスの聖テレジア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Therese of the Child Jesus",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "内灘 (Uchinada)",
+        "region": "石川県",
+        "formatted": "内灘 (Uchinada), 石川県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/85778"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/85778",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28087",
+      "slug": "parish-28087",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "刈谷教会（暁の星の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady Star of the Dawn",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "刈谷 (Kariya)",
+        "region": "愛知県",
+        "formatted": "刈谷 (Kariya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28087"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28087",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28097",
+      "slug": "parish-28097",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "半田教会（聖ヨセフ･フライナデメッツ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph Freinademetz",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "半田 (Handa)",
+        "region": "愛知県",
+        "formatted": "半田 (Handa), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28097"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28097",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28101",
+      "slug": "parish-28101",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "各務原教会（パドアの聖アントニオ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Anthony of Padua",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "各務原 (Kakamigahara)",
+        "region": "岐阜県",
+        "formatted": "各務原 (Kakamigahara), 岐阜県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28101"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28101",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:cathedral-of-sts-peter-and-paul-nunoike-church",
+      "slug": "cathedral-of-sts-peter-and-paul-nunoike-church",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cathedral of Sts. Peter and Paul (Nunoike Church)",
+      "alt_name": "Nunoike Church",
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/2485"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/2485",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28069",
+      "slug": "parish-28069",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "みこころセンター",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28069"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28069",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28081",
+      "slug": "parish-28081",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "ロゴスセンター",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28081"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28081",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28071",
+      "slug": "parish-28071",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "主税町教会（被昇天の聖母記念聖堂）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28071"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28071",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28067",
+      "slug": "parish-28067",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "五反城教会（使徒聖ヨハネ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. John the Apostle",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28067"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28067",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28080",
+      "slug": "parish-28080",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "八熊教会（聖フランシスコ･ザビエル）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Francis Xavier",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28080"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28080",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28073",
+      "slug": "parish-28073",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "南山教会（聖十字架）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Holy Cross",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28073"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28073",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28078",
+      "slug": "parish-28078",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "名東教会（お告げの聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of the Annunciation",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28078"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28078",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28068",
+      "slug": "parish-28068",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "城北橋教会（イエスのみ心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Sacred Heart of Jesus",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28068"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28068",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28079",
+      "slug": "parish-28079",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "守山教会（聖ルカ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Luke",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28079"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28079",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28065",
+      "slug": "parish-28065",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "恵方町教会（聖ヘドヴィジス）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Hedwig",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28065"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28065",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28066",
+      "slug": "parish-28066",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "押切教会（聖マリア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Mary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28066"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28066",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28075",
+      "slug": "parish-28075",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "日比野教会（聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28075"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28075",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28074",
+      "slug": "parish-28074",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "東山教会（無原罪の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Mary Immaculate",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28074"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28074",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28077",
+      "slug": "parish-28077",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "港教会（聖モニカ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Monica (Minato Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28077"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28077",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28064",
+      "slug": "parish-28064",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "熱田教会（パドアの聖アントニオ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Anthony of Padua",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28064"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28064",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-148621",
+      "slug": "parish-148621",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "神言神学院",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/148621"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/148621",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28076",
+      "slug": "parish-28076",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "緑ケ丘教会",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Midorigaoka Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28076"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28076",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28070",
+      "slug": "parish-28070",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "膳棚教会（聖パウロ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Paul",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28070"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28070",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28072",
+      "slug": "parish-28072",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "鳴海教会（パドアの聖アントニオ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Anthony of Padua",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "名古屋 (Nagoya)",
+        "region": "愛知県",
+        "formatted": "名古屋 (Nagoya), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28072"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28072",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28102",
+      "slug": "parish-28102",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "多治見教会（聖霊）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Holy Spirit",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "多治見 (Tajimi)",
+        "region": "岐阜県",
+        "formatted": "多治見 (Tajimi), 岐阜県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28102"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28102",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28099",
+      "slug": "parish-28099",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "大垣教会（被昇天の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Assumption of Mary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "大垣 (Ōgaki)",
+        "region": "岐阜県",
+        "formatted": "大垣 (Ōgaki), 岐阜県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28099"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28099",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-85775",
+      "slug": "parish-85775",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "大野教会（聖母の汚れなきみ心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Immaculate Heart of Mary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "大野 (Ōno)",
+        "region": "福井県",
+        "formatted": "大野 (Ōno), 福井県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/85775"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/85775",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28088",
+      "slug": "parish-28088",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "安城教会（パドアの聖アントニオ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Anthony of Padua",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "安城 (Anjō)",
+        "region": "愛知県",
+        "formatted": "安城 (Anjō), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28088"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28088",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28115",
+      "slug": "parish-28115",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "富山教会（聖母の汚れなきみ心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Immaculate Heart of Mary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "富山 (Toyama)",
+        "region": "富山県",
+        "formatted": "富山 (Toyama), 富山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28115"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28115",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28109",
+      "slug": "parish-28109",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "小松教会（幼いイエスの聖テレジア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Therese of the Child Jesus",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "小松 (Komatsu)",
+        "region": "石川県",
+        "formatted": "小松 (Komatsu), 石川県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28109"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28109",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-85777",
+      "slug": "parish-85777",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "小浜教会（復活のキリスト）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Resurrection of Christ",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "小浜 (Obama)",
+        "region": "福井県",
+        "formatted": "小浜 (Obama), 福井県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/85777"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/85777",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28091",
+      "slug": "parish-28091",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "小牧教会（聖家族）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Holy Family",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "小牧 (Komaki)",
+        "region": "愛知県",
+        "formatted": "小牧 (Komaki), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28091"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28091",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28113",
+      "slug": "parish-28113",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "小矢部教会（アシジの聖フランシスコ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Francis of Assisi",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "小矢部 (Oyabe)",
+        "region": "富山県",
+        "formatted": "小矢部 (Oyabe), 富山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28113"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28113",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28100",
+      "slug": "parish-28100",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "岐阜教会（聖霊）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Holy Spirit",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "岐阜 (Gifu)",
+        "region": "岐阜県",
+        "formatted": "岐阜 (Gifu), 岐阜県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28100"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28100",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28085",
+      "slug": "parish-28085",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "岡崎教会（被昇天の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Assumption of Mary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "岡崎 (Okazaki)",
+        "region": "愛知県",
+        "formatted": "岡崎 (Okazaki), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28085"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28085",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28105",
+      "slug": "parish-28105",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "敦賀教会（海の星の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Stella Maris",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "敦賀 (Tsuruga)",
+        "region": "福井県",
+        "formatted": "敦賀 (Tsuruga), 福井県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28105"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28105",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:26-nisshin",
+      "slug": "26-nisshin",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "平針教会（日本26聖人殉教者）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the 26 Holy Martyrs of Japan",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "日進 (Nisshin)",
+        "region": "愛知県",
+        "formatted": "日進 (Nisshin), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28098"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28098",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28086",
+      "slug": "parish-28086",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "春日井教会（パドアの聖アントニオ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Anthony of Padua",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "春日井 (Kasugai)",
+        "region": "愛知県",
+        "formatted": "春日井 (Kasugai), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28086"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28086",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28089",
+      "slug": "parish-28089",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "高蔵寺教会（聖マキシミリアノ･マリア･コルベ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Maximilian Kolbe",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "春日井 (Kasugai)",
+        "region": "愛知県",
+        "formatted": "春日井 (Kasugai), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28089"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28089",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28094",
+      "slug": "parish-28094",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "東海教会（無原罪の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Mary Immaculate",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "東海 (Tōkai)",
+        "region": "愛知県",
+        "formatted": "東海 (Tōkai), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28094"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28094",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28090",
+      "slug": "parish-28090",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "江南教会（キリスト信者の扶助者聖マリア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady Help of Christians",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "江南 (Kōnan)",
+        "region": "愛知県",
+        "formatted": "江南 (Kōnan), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28090"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28090",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28084",
+      "slug": "parish-28084",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "津島教会",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Tsushima Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "津島 (Tsushima)",
+        "region": "愛知県",
+        "formatted": "津島 (Tsushima), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28084"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28084",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28093",
+      "slug": "parish-28093",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "瀬戸教会（聖マキシミリアノ･マリア･コルベ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Maximilian Kolbe",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "瀬戸 (Seto)",
+        "region": "愛知県",
+        "formatted": "瀬戸 (Seto), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28093"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28093",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:former-cathedral-of-st-francis-xavier-daimyoji-church",
+      "slug": "former-cathedral-of-st-francis-xavier-daimyoji-church",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Former Cathedral of St. Francis Xavier (Daimyoji Church)",
+      "alt_name": "Daimyoji Church",
+      "short_name": null,
+      "designation": "Former Cathedral of St. Francis Xavier (Daimyoji Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "犬山 (Inuyama)",
+        "region": "愛知県",
+        "formatted": "犬山 (Inuyama), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/5736"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/5736",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28103",
+      "slug": "parish-28103",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "瑞浪教会（至聖なるイエズスの聖心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Sacred Heat of Jesus",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "瑞浪 (Mizunami)",
+        "region": "岐阜県",
+        "formatted": "瑞浪 (Mizunami), 岐阜県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28103"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28103",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-85779",
+      "slug": "parish-85779",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "松任教会",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "白山 (Hakusan)",
+        "region": "石川県",
+        "formatted": "白山 (Hakusan), 石川県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/85779"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/85779",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28096",
+      "slug": "parish-28096",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "長浦教会（海の星の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Stella Maris",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "知多 (Chita)",
+        "region": "愛知県",
+        "formatted": "知多 (Chita), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28096"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28096",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28106",
+      "slug": "parish-28106",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "福井教会（イエスのみ心の聖マリア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Immaculate Heart of Mary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "福井 (Fukui)",
+        "region": "福井県",
+        "formatted": "福井 (Fukui), 福井県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28106"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28106",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28083",
+      "slug": "parish-28083",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "稲沢教会（世の光キリスト）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Christ Light of the World",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "稲沢 (Inazawa)",
+        "region": "愛知県",
+        "formatted": "稲沢 (Inazawa), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28083"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28083",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:26",
+      "slug": "26",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "美濃加茂教会（日本26聖人殉教者）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the 26 Holy Martyrs of Japan",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "美濃加茂 (Minokamo)",
+        "region": "岐阜県",
+        "formatted": "美濃加茂 (Minokamo), 岐阜県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28104"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28104",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-85781",
+      "slug": "parish-85781",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "羽咋教会（海の星）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Stella Maris",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "羽咋 (Hakui)",
+        "region": "石川県",
+        "formatted": "羽咋 (Hakui), 石川県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/85781"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/85781",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28095",
+      "slug": "parish-28095",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "豊橋教会（聖ペトロ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Peter",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "豊橋 (Toyohashi)",
+        "region": "愛知県",
+        "formatted": "豊橋 (Toyohashi), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28095"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28095",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28092",
+      "slug": "parish-28092",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "聖心教会（イエスのみ心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Sacred Heart of Jesus",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "豊田 (Toyota)",
+        "region": "愛知県",
+        "formatted": "豊田 (Toyota), 愛知県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28092"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28092",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28111",
+      "slug": "parish-28111",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "輪島教会（カルメル山の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of Mount Carmel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "輪島 (Wajima)",
+        "region": "石川県",
+        "formatted": "輪島 (Wajima), 石川県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28111"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28111",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28108",
+      "slug": "parish-28108",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "三馬教会（カルメル山の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of Mount Carmel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "金沢 (Kanazawa)",
+        "region": "石川県",
+        "formatted": "金沢 (Kanazawa), 石川県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28108"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28108",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28107",
+      "slug": "parish-28107",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "金沢教会（イエスのみ心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Sacred Heart of Jesus",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "金沢 (Kanazawa)",
+        "region": "石川県",
+        "formatted": "金沢 (Kanazawa), 石川県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28107"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28107",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28114",
+      "slug": "parish-28114",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "高岡教会（パドバの聖アントニオ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Anthony of Padua",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "高岡 (Takaoka)",
+        "region": "富山県",
+        "formatted": "高岡 (Takaoka), 富山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28114"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28114",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-28112",
+      "slug": "parish-28112",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "魚津教会（聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "魚津 (Uozu)",
+        "region": "富山県",
+        "formatted": "魚津 (Uozu), 富山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28112"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28112",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-nagoya:parish-85776",
+      "slug": "parish-85776",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-nagoya",
+      "jurisdiction_name": "Diocese of Nagoya 名古屋",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "鯖江教会（サンタマリア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Mary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "鯖江 (Sabae)",
+        "region": "福井県",
+        "formatted": "鯖江 (Sabae), 福井県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/85776"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/85776",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1332 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "id",
+  "country_name": "Indonesia",
+  "accessed_at": "2026-12-27",
+  "total_jurisdictions": 39,
+  "enriched_jurisdictions": 38,
+  "total_parishes": 1682,
+  "type_counts": {
+    "metropolitan_archdiocese": 10,
+    "suffragan_diocese": 28,
+    "military_ordinariate": 1
+  },
+  "ecclesiastical_provinces": [
+    {
+      "slug": "ende",
+      "name": "Ende",
+      "jurisdiction_count": 6,
+      "parish_count": 313
+    },
+    {
+      "slug": "jakarta",
+      "name": "Jakarta",
+      "jurisdiction_count": 3,
+      "parish_count": 156
+    },
+    {
+      "slug": "kupang",
+      "name": "Kupang",
+      "jurisdiction_count": 3,
+      "parish_count": 134
+    },
+    {
+      "slug": "makassar",
+      "name": "Makassar",
+      "jurisdiction_count": 3,
+      "parish_count": 198
+    },
+    {
+      "slug": "medan",
+      "name": "Medan",
+      "jurisdiction_count": 3,
+      "parish_count": 137
+    },
+    {
+      "slug": "merauke",
+      "name": "Merauke",
+      "jurisdiction_count": 5,
+      "parish_count": 160
+    },
+    {
+      "slug": "palembang",
+      "name": "Palembang",
+      "jurisdiction_count": 3,
+      "parish_count": 97
+    },
+    {
+      "slug": "pontianak",
+      "name": "Pontianak",
+      "jurisdiction_count": 4,
+      "parish_count": 141
+    },
+    {
+      "slug": "samarinda",
+      "name": "Samarinda",
+      "jurisdiction_count": 4,
+      "parish_count": 87
+    },
+    {
+      "slug": "semarang",
+      "name": "Semarang",
+      "jurisdiction_count": 4,
+      "parish_count": 259
+    },
+    {
+      "slug": "immediately-subject-to-holy-see",
+      "name": "Immediately Subject to Holy See",
+      "jurisdiction_count": 1,
+      "parish_count": 0
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "id:archdiocese-of-ende",
+      "slug": "archdiocese-of-ende",
+      "country_iso2": "id",
+      "name": "Archdiocese of Ende",
+      "short_name": "Ende",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Ende",
+      "ecclesiastical_province_slug": "ende",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ende0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ende0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 82,
+      "parishes_url": "./data/v1/id/parishes/archdiocese-of-ende.json"
+    },
+    {
+      "id": "id:archdiocese-of-jakarta",
+      "slug": "archdiocese-of-jakarta",
+      "country_iso2": "id",
+      "name": "Archdiocese of Jakarta",
+      "short_name": "Jakarta",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/jaka0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/jaka0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 86,
+      "parishes_url": "./data/v1/id/parishes/archdiocese-of-jakarta.json"
+    },
+    {
+      "id": "id:archdiocese-of-kupang",
+      "slug": "archdiocese-of-kupang",
+      "country_iso2": "id",
+      "name": "Archdiocese of Kupang",
+      "short_name": "Kupang",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kupang",
+      "ecclesiastical_province_slug": "kupang",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kupa0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kupa0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 37,
+      "parishes_url": "./data/v1/id/parishes/archdiocese-of-kupang.json"
+    },
+    {
+      "id": "id:archdiocese-of-makassar",
+      "slug": "archdiocese-of-makassar",
+      "country_iso2": "id",
+      "name": "Archdiocese of Makassar",
+      "short_name": "Makassar",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/maka0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/maka0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 62,
+      "parishes_url": "./data/v1/id/parishes/archdiocese-of-makassar.json"
+    },
+    {
+      "id": "id:archdiocese-of-medan",
+      "slug": "archdiocese-of-medan",
+      "country_iso2": "id",
+      "name": "Archdiocese of Medan",
+      "short_name": "Medan",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Medan",
+      "ecclesiastical_province_slug": "medan",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/meda0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/meda0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 73,
+      "parishes_url": "./data/v1/id/parishes/archdiocese-of-medan.json"
+    },
+    {
+      "id": "id:archdiocese-of-merauke",
+      "slug": "archdiocese-of-merauke",
+      "country_iso2": "id",
+      "name": "Archdiocese of Merauke",
+      "short_name": "Merauke",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Merauke",
+      "ecclesiastical_province_slug": "merauke",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/mera0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/mera0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 37,
+      "parishes_url": "./data/v1/id/parishes/archdiocese-of-merauke.json"
+    },
+    {
+      "id": "id:archdiocese-of-palembang",
+      "slug": "archdiocese-of-palembang",
+      "country_iso2": "id",
+      "name": "Archdiocese of Palembang",
+      "short_name": "Palembang",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Palembang",
+      "ecclesiastical_province_slug": "palembang",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pale3"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/pale3",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 35,
+      "parishes_url": "./data/v1/id/parishes/archdiocese-of-palembang.json"
+    },
+    {
+      "id": "id:archdiocese-of-pontianak",
+      "slug": "archdiocese-of-pontianak",
+      "country_iso2": "id",
+      "name": "Archdiocese of Pontianak",
+      "short_name": "Pontianak",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pont0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/pont0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 46,
+      "parishes_url": "./data/v1/id/parishes/archdiocese-of-pontianak.json"
+    },
+    {
+      "id": "id:archdiocese-of-samarinda",
+      "slug": "archdiocese-of-samarinda",
+      "country_iso2": "id",
+      "name": "Archdiocese of Samarinda",
+      "short_name": "Samarinda",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Samarinda",
+      "ecclesiastical_province_slug": "samarinda",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sama0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sama0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 28,
+      "parishes_url": "./data/v1/id/parishes/archdiocese-of-samarinda.json"
+    },
+    {
+      "id": "id:archdiocese-of-semarang",
+      "slug": "archdiocese-of-semarang",
+      "country_iso2": "id",
+      "name": "Archdiocese of Semarang",
+      "short_name": "Semarang",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Semarang",
+      "ecclesiastical_province_slug": "semarang",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sema0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sema0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 123,
+      "parishes_url": "./data/v1/id/parishes/archdiocese-of-semarang.json"
+    },
+    {
+      "id": "id:diocese-of-agats",
+      "slug": "diocese-of-agats",
+      "country_iso2": "id",
+      "name": "Diocese of Agats",
+      "short_name": "Agats",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Merauke",
+      "ecclesiastical_province_slug": "merauke",
+      "parent_archdiocese_slug": "archdiocese-of-merauke",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/agat0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/agat0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 19,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-agats.json"
+    },
+    {
+      "id": "id:diocese-of-amboina",
+      "slug": "diocese-of-amboina",
+      "country_iso2": "id",
+      "name": "Diocese of Amboina",
+      "short_name": "Amboina",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "parent_archdiocese_slug": "archdiocese-of-makassar",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ambo0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ambo0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 50,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-amboina.json"
+    },
+    {
+      "id": "id:diocese-of-atambua",
+      "slug": "diocese-of-atambua",
+      "country_iso2": "id",
+      "name": "Diocese of Atambua",
+      "short_name": "Atambua",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kupang",
+      "ecclesiastical_province_slug": "kupang",
+      "parent_archdiocese_slug": "archdiocese-of-kupang",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/atam0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/atam0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 68,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-atambua.json"
+    },
+    {
+      "id": "id:diocese-of-bandung",
+      "slug": "diocese-of-bandung",
+      "country_iso2": "id",
+      "name": "Diocese of Bandung",
+      "short_name": "Bandung",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "parent_archdiocese_slug": "archdiocese-of-jakarta",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/band0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/band0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 33,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-bandung.json"
+    },
+    {
+      "id": "id:diocese-of-banjarmasin",
+      "slug": "diocese-of-banjarmasin",
+      "country_iso2": "id",
+      "name": "Diocese of Banjarmasin",
+      "short_name": "Banjarmasin",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Samarinda",
+      "ecclesiastical_province_slug": "samarinda",
+      "parent_archdiocese_slug": "archdiocese-of-samarinda",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/banj1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/banj1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 17,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-banjarmasin.json"
+    },
+    {
+      "id": "id:diocese-of-bogor",
+      "slug": "diocese-of-bogor",
+      "country_iso2": "id",
+      "name": "Diocese of Bogor",
+      "short_name": "Bogor",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Jakarta",
+      "ecclesiastical_province_slug": "jakarta",
+      "parent_archdiocese_slug": "archdiocese-of-jakarta",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bogo1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bogo1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 37,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-bogor.json"
+    },
+    {
+      "id": "id:diocese-of-denpasar",
+      "slug": "diocese-of-denpasar",
+      "country_iso2": "id",
+      "name": "Diocese of Denpasar",
+      "short_name": "Denpasar",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Ende",
+      "ecclesiastical_province_slug": "ende",
+      "parent_archdiocese_slug": "archdiocese-of-ende",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/denp0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/denp0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 29,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-denpasar.json"
+    },
+    {
+      "id": "id:diocese-of-jayapura",
+      "slug": "diocese-of-jayapura",
+      "country_iso2": "id",
+      "name": "Diocese of Jayapura",
+      "short_name": "Jayapura",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Merauke",
+      "ecclesiastical_province_slug": "merauke",
+      "parent_archdiocese_slug": "archdiocese-of-merauke",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/jaya0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/jaya0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 32,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-jayapura.json"
+    },
+    {
+      "id": "id:diocese-of-ketapang",
+      "slug": "diocese-of-ketapang",
+      "country_iso2": "id",
+      "name": "Diocese of Ketapang",
+      "short_name": "Ketapang",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "parent_archdiocese_slug": "archdiocese-of-pontianak",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/keta1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/keta1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 27,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-ketapang.json"
+    },
+    {
+      "id": "id:diocese-of-labuan-bajo",
+      "slug": "diocese-of-labuan-bajo",
+      "country_iso2": "id",
+      "name": "Diocese of Labuan Bajo",
+      "short_name": "Labuan Bajo",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Ende",
+      "ecclesiastical_province_slug": "ende",
+      "parent_archdiocese_slug": "archdiocese-of-ende",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/labu0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/labu0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 30,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-labuan-bajo.json"
+    },
+    {
+      "id": "id:diocese-of-larantuka",
+      "slug": "diocese-of-larantuka",
+      "country_iso2": "id",
+      "name": "Diocese of Larantuka",
+      "short_name": "Larantuka",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Ende",
+      "ecclesiastical_province_slug": "ende",
+      "parent_archdiocese_slug": "archdiocese-of-ende",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/lara0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/lara0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 61,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-larantuka.json"
+    },
+    {
+      "id": "id:diocese-of-malang",
+      "slug": "diocese-of-malang",
+      "country_iso2": "id",
+      "name": "Diocese of Malang",
+      "short_name": "Malang",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Semarang",
+      "ecclesiastical_province_slug": "semarang",
+      "parent_archdiocese_slug": "archdiocese-of-semarang",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/mala4"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/mala4",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 51,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-malang.json"
+    },
+    {
+      "id": "id:diocese-of-manado",
+      "slug": "diocese-of-manado",
+      "country_iso2": "id",
+      "name": "Diocese of Manado",
+      "short_name": "Manado",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Makassar",
+      "ecclesiastical_province_slug": "makassar",
+      "parent_archdiocese_slug": "archdiocese-of-makassar",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/mana2"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/mana2",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 86,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-manado.json"
+    },
+    {
+      "id": "id:diocese-of-manokwari-sorong",
+      "slug": "diocese-of-manokwari-sorong",
+      "country_iso2": "id",
+      "name": "Diocese of Manokwari-Sorong",
+      "short_name": "Manokwari-Sorong",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Merauke",
+      "ecclesiastical_province_slug": "merauke",
+      "parent_archdiocese_slug": "archdiocese-of-merauke",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/mano0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/mano0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 27,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-manokwari-sorong.json"
+    },
+    {
+      "id": "id:diocese-of-maumere",
+      "slug": "diocese-of-maumere",
+      "country_iso2": "id",
+      "name": "Diocese of Maumere",
+      "short_name": "Maumere",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Ende",
+      "ecclesiastical_province_slug": "ende",
+      "parent_archdiocese_slug": "archdiocese-of-ende",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/maum0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/maum0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 48,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-maumere.json"
+    },
+    {
+      "id": "id:diocese-of-padang",
+      "slug": "diocese-of-padang",
+      "country_iso2": "id",
+      "name": "Diocese of Padang",
+      "short_name": "Padang",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Medan",
+      "ecclesiastical_province_slug": "medan",
+      "parent_archdiocese_slug": "archdiocese-of-medan",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pada0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/pada0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 32,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-padang.json"
+    },
+    {
+      "id": "id:diocese-of-palangkaraya",
+      "slug": "diocese-of-palangkaraya",
+      "country_iso2": "id",
+      "name": "Diocese of Palangkaraya",
+      "short_name": "Palangkaraya",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Samarinda",
+      "ecclesiastical_province_slug": "samarinda",
+      "parent_archdiocese_slug": "archdiocese-of-samarinda",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pala2"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/pala2",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 26,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-palangkaraya.json"
+    },
+    {
+      "id": "id:diocese-of-pangkalpinang",
+      "slug": "diocese-of-pangkalpinang",
+      "country_iso2": "id",
+      "name": "Diocese of Pangkalpinang",
+      "short_name": "Pangkalpinang",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Palembang",
+      "ecclesiastical_province_slug": "palembang",
+      "parent_archdiocese_slug": "archdiocese-of-palembang",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pang0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/pang0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 30,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-pangkalpinang.json"
+    },
+    {
+      "id": "id:diocese-of-purwokerto",
+      "slug": "diocese-of-purwokerto",
+      "country_iso2": "id",
+      "name": "Diocese of Purwokerto",
+      "short_name": "Purwokerto",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Semarang",
+      "ecclesiastical_province_slug": "semarang",
+      "parent_archdiocese_slug": "archdiocese-of-semarang",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/purw0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/purw0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 28,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-purwokerto.json"
+    },
+    {
+      "id": "id:diocese-of-ruteng",
+      "slug": "diocese-of-ruteng",
+      "country_iso2": "id",
+      "name": "Diocese of Ruteng",
+      "short_name": "Ruteng",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Ende",
+      "ecclesiastical_province_slug": "ende",
+      "parent_archdiocese_slug": "archdiocese-of-ende",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/rute0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/rute0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 63,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-ruteng.json"
+    },
+    {
+      "id": "id:diocese-of-sanggau",
+      "slug": "diocese-of-sanggau",
+      "country_iso2": "id",
+      "name": "Diocese of Sanggau",
+      "short_name": "Sanggau",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "parent_archdiocese_slug": "archdiocese-of-pontianak",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sang0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sang0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 28,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-sanggau.json"
+    },
+    {
+      "id": "id:diocese-of-sibolga",
+      "slug": "diocese-of-sibolga",
+      "country_iso2": "id",
+      "name": "Diocese of Sibolga",
+      "short_name": "Sibolga",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Medan",
+      "ecclesiastical_province_slug": "medan",
+      "parent_archdiocese_slug": "archdiocese-of-medan",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sibo0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sibo0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 32,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-sibolga.json"
+    },
+    {
+      "id": "id:diocese-of-sintang",
+      "slug": "diocese-of-sintang",
+      "country_iso2": "id",
+      "name": "Diocese of Sintang",
+      "short_name": "Sintang",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Pontianak",
+      "ecclesiastical_province_slug": "pontianak",
+      "parent_archdiocese_slug": "archdiocese-of-pontianak",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sint0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sint0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 40,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-sintang.json"
+    },
+    {
+      "id": "id:diocese-of-surabaya",
+      "slug": "diocese-of-surabaya",
+      "country_iso2": "id",
+      "name": "Diocese of Surabaya",
+      "short_name": "Surabaya",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Semarang",
+      "ecclesiastical_province_slug": "semarang",
+      "parent_archdiocese_slug": "archdiocese-of-semarang",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sura0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sura0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 57,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-surabaya.json"
+    },
+    {
+      "id": "id:diocese-of-tanjung-selor",
+      "slug": "diocese-of-tanjung-selor",
+      "country_iso2": "id",
+      "name": "Diocese of Tanjung Selor",
+      "short_name": "Tanjung Selor",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Samarinda",
+      "ecclesiastical_province_slug": "samarinda",
+      "parent_archdiocese_slug": "archdiocese-of-samarinda",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/tanj2"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/tanj2",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 16,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-tanjung-selor.json"
+    },
+    {
+      "id": "id:diocese-of-tanjungkarang",
+      "slug": "diocese-of-tanjungkarang",
+      "country_iso2": "id",
+      "name": "Diocese of Tanjungkarang",
+      "short_name": "Tanjungkarang",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Palembang",
+      "ecclesiastical_province_slug": "palembang",
+      "parent_archdiocese_slug": "archdiocese-of-palembang",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/tanj1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/tanj1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 32,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-tanjungkarang.json"
+    },
+    {
+      "id": "id:diocese-of-timika",
+      "slug": "diocese-of-timika",
+      "country_iso2": "id",
+      "name": "Diocese of Timika",
+      "short_name": "Timika",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Merauke",
+      "ecclesiastical_province_slug": "merauke",
+      "parent_archdiocese_slug": "archdiocese-of-merauke",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/timi1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/timi1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 45,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-timika.json"
+    },
+    {
+      "id": "id:diocese-of-weetebula",
+      "slug": "diocese-of-weetebula",
+      "country_iso2": "id",
+      "name": "Diocese of Weetebula",
+      "short_name": "Weetebula",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Kupang",
+      "ecclesiastical_province_slug": "kupang",
+      "parent_archdiocese_slug": "archdiocese-of-kupang",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/weet0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/weet0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 29,
+      "parishes_url": "./data/v1/id/parishes/diocese-of-weetebula.json"
+    },
+    {
+      "id": "id:military-ordinariate-of-indonesia",
+      "slug": "military-ordinariate-of-indonesia",
+      "country_iso2": "id",
+      "name": "Military Ordinariate of Indonesia",
+      "short_name": "Military Ordinariate of Indonesia",
+      "type": "military_ordinariate",
+      "type_label": "Military Ordinariate",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/indo1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/indo1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/id/parishes/military-ordinariate-of-indonesia.json"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "countries": [
+    {
+      "iso2": "ph",
+      "name": "Philippines",
+      "status": "active",
+      "episcopal_conference": {
+        "name": "Catholic Bishops' Conference of the Philippines (CBCP)",
+        "url": "https://cbcp.ph/"
+      },
+      "jurisdictions_source_url": "https://cbcp.ph/jurisdictions/",
+      "gcatholic_url": "https://gcatholic.org/dioceses/country/PH.htm",
+      "timezone": "Asia/Manila",
+      "jurisdiction_count": 87,
+      "parish_count": 3341,
+      "jurisdictions_url": "./data/v1/ph/jurisdictions.json",
+      "search_index_url": "./data/v1/ph/search_index.json",
+      "markdown_index_url": "./docs/ph/index.md"
+    },
+    {
+      "iso2": "us",
+      "name": "United States",
+      "status": "active",
+      "episcopal_conference": {
+        "name": "United States Conference of Catholic Bishops (USCCB)",
+        "url": "https://www.usccb.org/"
+      },
+      "jurisdictions_source_url": null,
+      "gcatholic_url": "https://gcatholic.org/dioceses/country/US.htm",
+      "timezone": "America/New_York",
+      "jurisdiction_count": 195,
+      "parish_count": 0,
+      "jurisdictions_url": "./data/v1/us/jurisdictions.json",
+      "search_index_url": "./data/v1/us/search_index.json",
+      "markdown_index_url": "./docs/us/index.md"
+    },
+    {
+      "iso2": "sg",
+      "name": "Singapore",
+      "status": "active",
+      "episcopal_conference": {
+        "name": "Catholic Bishops' Conference of Malaysia, Singapore and Brunei",
+        "url": null
+      },
+      "jurisdictions_source_url": "https://www.catholic.sg/dir/parishes/parish/",
+      "gcatholic_url": "https://gcatholic.org/dioceses/country/SG.htm",
+      "timezone": "Asia/Singapore",
+      "jurisdiction_count": 1,
+      "parish_count": 33,
+      "jurisdictions_url": "./data/v1/sg/jurisdictions.json",
+      "search_index_url": "./data/v1/sg/search_index.json",
+      "markdown_index_url": "./docs/sg/index.md"
+    },
+    {
+      "iso2": "id",
+      "name": "Indonesia",
+      "status": "active",
+      "episcopal_conference": {
+        "name": "Indonesian Bishops' Conference (KWI)",
+        "url": null
+      },
+      "jurisdictions_source_url": null,
+      "gcatholic_url": "https://gcatholic.org/dioceses/country/ID.htm",
+      "timezone": "Asia/Jakarta",
+      "jurisdiction_count": 39,
+      "parish_count": 1682,
+      "jurisdictions_url": "./data/v1/id/jurisdictions.json",
+      "search_index_url": "./data/v1/id/search_index.json",
+      "markdown_index_url": "./docs/id/index.md"
+    },
+    {
+      "iso2": "my",
+      "name": "Malaysia",
+      "status": "active",
+      "episcopal_conference": {
+        "name": "Catholic Bishops' Conference of Malaysia, Singapore and Brunei",
+        "url": null
+      },
+      "jurisdictions_source_url": null,
+      "gcatholic_url": "https://gcatholic.org/dioceses/country/MY.htm",
+      "timezone": "Asia/Kuala_Lumpur",
+      "jurisdiction_count": 9,
+      "parish_count": 220,
+      "jurisdictions_url": "./data/v1/my/jurisdictions.json",
+      "search_index_url": "./data/v1/my/search_index.json",
+      "markdown_index_url": "./docs/my/index.md"
+    },
+    {
+      "iso2": "vn",
+      "name": "Vietnam",
+      "status": "active",
+      "episcopal_conference": {
+        "name": "Catholic Bishops' Conference of Vietnam (CBCV)",
+        "url": null
+      },
+      "jurisdictions_source_url": null,
+      "gcatholic_url": "https://gcatholic.org/dioceses/country/VN.htm",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "jurisdiction_count": 27,
+      "parish_count": 0,
+      "jurisdictions_url": "./data/v1/vn/jurisdictions.json",
+      "search_index_url": "./data/v1/vn/search_index.json",
+      "markdown_index_url": "./docs/vn/index.md"
+    },
+    {
+      "iso2": "th",
+      "name": "Thailand",
+      "status": "active",
+      "episcopal_conference": {
+        "name": "Catholic Bishops' Conference of Thailand (CBCT)",
+        "url": null
+      },
+      "jurisdictions_source_url": null,
+      "gcatholic_url": "https://gcatholic.org/dioceses/country/TH.htm",
+      "timezone": "Asia/Bangkok",
+      "jurisdiction_count": 11,
+      "parish_count": 0,
+      "jurisdictions_url": "./data/v1/th/jurisdictions.json",
+      "search_index_url": "./data/v1/th/search_index.json",
+      "markdown_index_url": "./docs/th/index.md"
+    },
+    {
+      "iso2": "jp",
+      "name": "Japan",
+      "status": "active",
+      "episcopal_conference": {
+        "name": "Catholic Bishops' Conference of Japan (CBCJ)",
+        "url": null
+      },
+      "jurisdictions_source_url": null,
+      "gcatholic_url": "https://gcatholic.org/dioceses/country/JP.htm",
+      "timezone": "Asia/Tokyo",
+      "jurisdiction_count": 16,
+      "parish_count": 965,
+      "jurisdictions_url": "./data/v1/jp/jurisdictions.json",
+      "search_index_url": "./data/v1/jp/search_index.json",
+      "markdown_index_url": "./docs/jp/index.md"
+    },
+    {
+      "iso2": "kr",
+      "name": "South Korea",
+      "status": "active",
+      "episcopal_conference": {
+        "name": "Catholic Bishops' Conference of Korea (CBCK)",
+        "url": null
+      },
+      "jurisdictions_source_url": null,
+      "gcatholic_url": "https://gcatholic.org/dioceses/country/KR.htm",
+      "timezone": "Asia/Seoul",
+      "jurisdiction_count": 16,
+      "parish_count": 0,
+      "jurisdictions_url": "./data/v1/kr/jurisdictions.json",
+      "search_index_url": "./data/v1/kr/search_index.json",
+      "markdown_index_url": "./docs/kr/index.md"
+    },
+    {
+      "iso2": "au",
+      "name": "Australia",
+      "status": "active",
+      "episcopal_conference": {
+        "name": "Australian Catholic Bishops Conference (ACBC)",
+        "url": null
+      },
+      "jurisdictions_source_url": null,
+      "gcatholic_url": "https://gcatholic.org/dioceses/country/AU.htm",
+      "timezone": "Australia/Sydney",
+      "jurisdiction_count": 35,
+      "parish_count": 2099,
+      "jurisdictions_url": "./data/v1/au/jurisdictions.json",
+      "search_index_url": "./data/v1/au/search_index.json",
+      "markdown_index_url": "./docs/au/index.md"
+    },
+    {
+      "iso2": "nz",
+      "name": "New Zealand",
+      "status": "active",
+      "episcopal_conference": {
+        "name": "New Zealand Catholic Bishops Conference (NZCBC)",
+        "url": null
+      },
+      "jurisdictions_source_url": null,
+      "gcatholic_url": "https://gcatholic.org/dioceses/country/NZ.htm",
+      "timezone": "Pacific/Auckland",
+      "jurisdiction_count": 11,
+      "parish_count": 382,
+      "jurisdictions_url": "./data/v1/nz/jurisdictions.json",
+      "search_index_url": "./data/v1/nz/search_index.json",
+      "markdown_index_url": "./docs/nz/index.md"
+    }
+  ]
+}

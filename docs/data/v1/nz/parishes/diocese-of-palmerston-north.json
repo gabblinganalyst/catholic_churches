@@ -1,0 +1,4100 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "nz",
+  "jurisdiction": {
+    "id": "nz:diocese-of-palmerston-north",
+    "slug": "diocese-of-palmerston-north",
+    "country_iso2": "nz",
+    "name": "Diocese of Palmerston North",
+    "short_name": "Palmerston North",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Wellington",
+    "ecclesiastical_province_slug": "wellington",
+    "parent_archdiocese_slug": "archdiocese-of-wellington",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/palm5"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/palm5",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 58,
+    "parishes_url": "./data/v1/nz/parishes/diocese-of-palmerston-north.json"
+  },
+  "vicariates": [],
+  "parish_count": 58,
+  "parishes": [
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-columba",
+      "slug": "church-of-st-columba",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Columba",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ashhurst",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Ashhurst, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41623"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41623",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-mary",
+      "slug": "church-of-st-mary",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bulls",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Bulls, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41641"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41641",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dannevirke",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Dannevirke, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41613"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41613",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Eketahuna",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Eketahuna, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41617"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41617",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-joseph-eltham",
+      "slug": "church-of-st-joseph-eltham",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Eltham",
+        "region": "Taranaki",
+        "formatted": "Eltham, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41637"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41637",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-brigid",
+      "slug": "church-of-st-brigid",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Brigid",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Feilding",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Feilding, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41614"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41614",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:hato-paora-college",
+      "slug": "hato-paora-college",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Hato Paora College",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Feilding",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Feilding, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41658"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41658",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-hato-petera-hato-paora",
+      "slug": "m-e-c-of-hato-petera-hato-paora",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of Hato Petera-Hato Paora",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Feilding",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Feilding, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41657"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41657",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-mary-foxton",
+      "slug": "church-of-st-mary-foxton",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Foxton",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Foxton, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41615"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41615",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-hato-hohepa-kakariki",
+      "slug": "m-e-c-of-hato-hohepa-kakariki",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of Hato Hohepa-Kakariki",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Halcombe",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Halcombe, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41659"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41659",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-peter-chanel",
+      "slug": "church-of-st-peter-chanel",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter Chanel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hastings",
+        "region": "Hawkes’s Bay",
+        "formatted": "Hastings, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41651"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41651",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-the-sacred-heart-hastings",
+      "slug": "church-of-the-sacred-heart-hastings",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hastings",
+        "region": "Hawkes’s Bay",
+        "formatted": "Hastings, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41650"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41650",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-our-lady-of-lourdes",
+      "slug": "church-of-our-lady-of-lourdes",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Havelock North",
+        "region": "Hawkes’s Bay",
+        "formatted": "Havelock North, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41652"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41652",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-joseph-hawera",
+      "slug": "church-of-st-joseph-hawera",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hawera",
+        "region": "Taranaki",
+        "formatted": "Hawera, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41625"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41625",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:abbey-of-our-lady-of-the-southern-star",
+      "slug": "abbey-of-our-lady-of-the-southern-star",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Abbey of Our Lady of the Southern Star",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Monastery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hawke’s Bay",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Hawke’s Bay, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/67988"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/67988",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-hato-hohepa",
+      "slug": "m-e-c-of-hato-hohepa",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of Hato Hohepa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hunterville",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Hunterville, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41664"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41664",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-the-sacred-heart-inglewood",
+      "slug": "church-of-the-sacred-heart-inglewood",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Inglewood",
+        "region": "Taranaki",
+        "formatted": "Inglewood, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41634"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41634",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-patrick",
+      "slug": "church-of-st-patrick",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kaponga",
+        "region": "Taranaki",
+        "formatted": "Kaponga, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41627"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41627",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-the-sacred-heart-manaia",
+      "slug": "church-of-the-sacred-heart-manaia",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Manaia",
+        "region": "Taranaki",
+        "formatted": "Manaia, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41626"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41626",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-francis-xavier",
+      "slug": "church-of-st-francis-xavier",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Marton",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Marton, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41640"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41640",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-our-lady-of-the-wayside",
+      "slug": "church-of-our-lady-of-the-wayside",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Wayside",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mokau",
+        "region": "Waikato",
+        "formatted": "Mokau, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41639"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41639",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-mary-napier",
+      "slug": "church-of-st-mary-napier",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Napier",
+        "region": "Hawkes’s Bay",
+        "formatted": "Napier, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41655"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41655",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-patrick-napier",
+      "slug": "church-of-st-patrick-napier",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Napier",
+        "region": "Hawkes’s Bay",
+        "formatted": "Napier, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41653"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41653",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-thomas-more",
+      "slug": "church-of-st-thomas-more",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas More",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Napier",
+        "region": "Hawkes’s Bay",
+        "formatted": "Napier, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41654"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41654",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-hato-hohepa-napier",
+      "slug": "m-e-c-of-hato-hohepa-napier",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of Hato Hohepa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Napier",
+        "region": "Hawkes’s Bay",
+        "formatted": "Napier, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41661"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41661",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-our-lady-help-of-christians",
+      "slug": "church-of-our-lady-help-of-christians",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Help of Christians",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "New Plymouth",
+        "region": "Taranaki",
+        "formatted": "New Plymouth, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41633"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41633",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-joseph-new-plymouth",
+      "slug": "church-of-st-joseph-new-plymouth",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "New Plymouth",
+        "region": "Taranaki",
+        "formatted": "New Plymouth, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41635"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41635",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-philomena",
+      "slug": "church-of-st-philomena",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Philomena",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "New Plymouth",
+        "region": "Taranaki",
+        "formatted": "New Plymouth, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41632"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41632",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-hoani-papita",
+      "slug": "m-e-c-of-hoani-papita",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of Hoani Papita",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Normanby",
+        "region": "Taranaki",
+        "formatted": "Normanby, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41662"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41662",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-joseph-ohakune",
+      "slug": "church-of-st-joseph-ohakune",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ohakune",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Ohakune, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41642"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41642",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-maungarongo-marae",
+      "slug": "m-e-c-of-maungarongo-marae",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of Maungarongo Marae",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ohakune",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Ohakune, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41663"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41663",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-our-lady-star-of-the-sea",
+      "slug": "church-of-our-lady-star-of-the-sea",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Opunake",
+        "region": "Taranaki",
+        "formatted": "Opunake, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41628"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41628",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-brigid-pahiatua",
+      "slug": "church-of-st-brigid-pahiatua",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Brigid",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pahiatua",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Pahiatua, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41616"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41616",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-the-immaculate-conception",
+      "slug": "m-e-c-of-the-immaculate-conception",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Paki Paki",
+        "region": "Hawkes’s Bay",
+        "formatted": "Paki Paki, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41660"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41660",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:cathedral-of-the-holy-spirit",
+      "slug": "cathedral-of-the-holy-spirit",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cathedral of the Holy Spirit",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Palmerston North",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Palmerston North, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/2264"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/2264",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-our-lady-of-lourdes-palmerston-north",
+      "slug": "church-of-our-lady-of-lourdes-palmerston-north",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Palmerston North",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Palmerston North, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41620"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41620",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-mary-palmerston-north",
+      "slug": "church-of-st-mary-palmerston-north",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Palmerston North",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Palmerston North, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41622"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41622",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-patrick-patea",
+      "slug": "church-of-st-patrick-patea",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Patea",
+        "region": "Taranaki",
+        "formatted": "Patea, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41630"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41630",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-martin-of-tours",
+      "slug": "church-of-st-martin-of-tours",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Martin of Tours",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pungarehu",
+        "region": "Taranaki",
+        "formatted": "Pungarehu, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41629"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41629",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-the-sacred-heart-rongotea",
+      "slug": "church-of-the-sacred-heart-rongotea",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rongotea",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Rongotea, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41621"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41621",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-joseph-shannon",
+      "slug": "church-of-st-joseph-shannon",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Shannon",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Shannon, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41624"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41624",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Stratford",
+        "region": "Taranaki",
+        "formatted": "Stratford, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41636"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41636",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-mary-taihape",
+      "slug": "church-of-st-mary-taihape",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taihape",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Taihape, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41643"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41643",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-patrick-waiouru",
+      "slug": "church-of-st-patrick-waiouru",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waiouru",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Waiouru, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41644"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41644",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-patrick-waipawa",
+      "slug": "church-of-st-patrick-waipawa",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of the Holy Trinity",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waipawa",
+        "region": "Hawkes’s Bay",
+        "formatted": "Waipawa, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41649"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41649",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-joseph-waipukurau",
+      "slug": "church-of-st-joseph-waipukurau",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish of the Holy Trinity",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waipukurau",
+        "region": "Hawkes’s Bay",
+        "formatted": "Waipukurau, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41648"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41648",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-peter",
+      "slug": "church-of-st-peter",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wairoa",
+        "region": "Hawkes’s Bay",
+        "formatted": "Wairoa, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41656"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41656",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-st-theresa",
+      "slug": "m-e-c-of-st-theresa",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of St Theresa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wairoa",
+        "region": "Hawkes’s Bay",
+        "formatted": "Wairoa, Hawkes’s Bay, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41665"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41665",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-joseph-waitara",
+      "slug": "church-of-st-joseph-waitara",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waitara",
+        "region": "Taranaki",
+        "formatted": "Waitara, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41638"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41638",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-nga-pekanga-maori",
+      "slug": "m-e-c-of-nga-pekanga-maori",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of Nga Pekanga Maori",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waitara",
+        "region": "Taranaki",
+        "formatted": "Waitara, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41666"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41666",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-anne",
+      "slug": "church-of-st-anne",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anne",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wanganui",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Wanganui, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41646"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41646",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-mary-wanganui",
+      "slug": "church-of-st-mary-wanganui",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wanganui",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Wanganui, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41645"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41645",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wanganui",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Wanganui, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41647"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41647",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-francis-de-sales",
+      "slug": "church-of-st-francis-de-sales",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis de Sales",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waverley",
+        "region": "Taranaki",
+        "formatted": "Waverley, Taranaki, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41631"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41631",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-kaiwhaika",
+      "slug": "m-e-c-of-kaiwhaika",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of Kaiwhaika",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Whanganui",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Whanganui, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41668"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41668",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-ranana",
+      "slug": "m-e-c-of-ranana",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of Ranana",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Whanganui",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Whanganui, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41667"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41667",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:m-e-c-of-st-mary",
+      "slug": "m-e-c-of-st-mary",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "M.E.C. of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Whanganui",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Whanganui, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41669"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41669",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-palmerston-north:church-of-st-columbkille",
+      "slug": "church-of-st-columbkille",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-palmerston-north",
+      "jurisdiction_name": "Diocese of Palmerston North",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Columbkille",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Woodville",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Woodville, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41618"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41618",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

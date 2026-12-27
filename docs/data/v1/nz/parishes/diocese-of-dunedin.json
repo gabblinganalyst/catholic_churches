@@ -1,0 +1,4030 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "nz",
+  "jurisdiction": {
+    "id": "nz:diocese-of-dunedin",
+    "slug": "diocese-of-dunedin",
+    "country_iso2": "nz",
+    "name": "Diocese of Dunedin",
+    "short_name": "Dunedin",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Wellington",
+    "ecclesiastical_province_slug": "wellington",
+    "parent_archdiocese_slug": "archdiocese-of-wellington",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/dune0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/dune0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 57,
+    "parishes_url": "./data/v1/nz/parishes/diocese-of-dunedin.json"
+  },
+  "vicariates": [],
+  "parish_count": 57,
+  "parishes": [
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-john-the-baptist",
+      "slug": "church-of-st-john-the-baptist",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John the Baptist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Alexandra",
+        "region": "Otago",
+        "formatted": "Alexandra, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41853"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41853",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-patrick",
+      "slug": "church-of-st-patrick",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Arrowtown",
+        "region": "Otago",
+        "formatted": "Arrowtown, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41857"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41857",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-mary-mackillop",
+      "slug": "church-of-st-mary-mackillop",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary MacKillop",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Balclutha",
+        "region": "Otago",
+        "formatted": "Balclutha, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41881"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41881",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-columba",
+      "slug": "church-of-st-columba",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Columba",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Balfour",
+        "region": "Southland",
+        "formatted": "Balfour, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/103098"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/103098",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-mary-star-of-the-sea",
+      "slug": "church-of-st-mary-star-of-the-sea",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary, Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bluff",
+        "region": "Southland",
+        "formatted": "Bluff, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41871"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41871",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-irish-martyrs",
+      "slug": "church-of-the-irish-martyrs",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Irish Martyrs",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cromwell",
+        "region": "Otago",
+        "formatted": "Cromwell, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41860"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41860",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-thomas-aquinas",
+      "slug": "church-of-st-thomas-aquinas",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas Aquinas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dipton",
+        "region": "Southland",
+        "formatted": "Dipton, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41885"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41885",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-alphonsus",
+      "slug": "church-of-st-alphonsus",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Alphonsus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41852"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41852",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-bernadette",
+      "slug": "church-of-st-bernadette",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernadette",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41843"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41843",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-brigid",
+      "slug": "church-of-st-brigid",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Brigid",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41851"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41851",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-francis-xavier",
+      "slug": "church-of-st-francis-xavier",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Francis Xavier",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41846"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41846",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41839"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41839",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-mary",
+      "slug": "church-of-st-mary",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41845"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41845",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-patrick-dunedin",
+      "slug": "church-of-st-patrick-dunedin",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41842"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41842",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-peter-chanel",
+      "slug": "church-of-st-peter-chanel",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter Chanel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41844"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41844",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-holy-name",
+      "slug": "church-of-the-holy-name",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Name",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41841"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41841",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41848"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41848",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:samoan-community",
+      "slug": "samoan-community",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Samoan Community",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41840"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41840",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:st-josephs-cathedral",
+      "slug": "st-josephs-cathedral",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St Joseph’s Cathedral",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dunedin",
+        "region": "Otago",
+        "formatted": "Dunedin, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/2284"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/2284",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-thomas-the-apostle",
+      "slug": "church-of-st-thomas-the-apostle",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas the Apostle",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Garston",
+        "region": "Southland",
+        "formatted": "Garston, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41858"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41858",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:mission",
+      "slug": "mission",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Mission",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Glenorchy",
+        "region": "Otago",
+        "formatted": "Glenorchy, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41859"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41859",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-blessed-sacrament",
+      "slug": "church-of-the-blessed-sacrament",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Blessed Sacrament",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Gore",
+        "region": "Southland",
+        "formatted": "Gore, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41864"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41864",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-our-lady-star-of-the-sea",
+      "slug": "church-of-our-lady-star-of-the-sea",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hampden",
+        "region": "Otago",
+        "formatted": "Hampden, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41878"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41878",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-mary-invercargill",
+      "slug": "church-of-st-mary-invercargill",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Invercargill",
+        "region": "Southland",
+        "formatted": "Invercargill, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41870"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41870",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-patrick-invercargill",
+      "slug": "church-of-st-patrick-invercargill",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Invercargill",
+        "region": "Southland",
+        "formatted": "Invercargill, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41872"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41872",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-theresa-of-lisieux",
+      "slug": "church-of-st-theresa-of-lisieux",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Theresa of Lisieux",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Invercargill",
+        "region": "Southland",
+        "formatted": "Invercargill, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41875"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41875",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-sacred-heart-invercargill",
+      "slug": "church-of-the-sacred-heart-invercargill",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Invercargill",
+        "region": "Southland",
+        "formatted": "Invercargill, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41876"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41876",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:maori-community",
+      "slug": "maori-community",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Maori Community",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Invercargill",
+        "region": "Southland",
+        "formatted": "Invercargill, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41874"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41874",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-sacred-heart-kurow",
+      "slug": "church-of-the-sacred-heart-kurow",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kurow",
+        "region": "Otago",
+        "formatted": "Kurow, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41879"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41879",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-patrick-lawrence",
+      "slug": "church-of-st-patrick-lawrence",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lawrence",
+        "region": "Otago",
+        "formatted": "Lawrence, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41882"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41882",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-michael",
+      "slug": "church-of-st-michael",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Michael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lumsden",
+        "region": "Southland",
+        "formatted": "Lumsden, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41887"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41887",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-christ-the-king",
+      "slug": "church-of-christ-the-king",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Christ the King",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mataura",
+        "region": "Southland",
+        "formatted": "Mataura, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41865"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41865",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-sacred-heart-middlemarch",
+      "slug": "church-of-the-sacred-heart-middlemarch",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Middlemarch",
+        "region": "Otago",
+        "formatted": "Middlemarch, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41862"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41862",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Milton",
+        "region": "Otago",
+        "formatted": "Milton, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41883"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41883",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-immaculate-conception-mosgiel",
+      "slug": "church-of-the-immaculate-conception-mosgiel",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mosgiel",
+        "region": "Otago",
+        "formatted": "Mosgiel, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41847"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41847",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-bernard",
+      "slug": "church-of-st-bernard",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernard",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mossburn",
+        "region": "Southland",
+        "formatted": "Mossburn, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41888"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41888",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-ss-peter-and-paul",
+      "slug": "church-of-ss-peter-and-paul",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Ss Peter and Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Nightcaps",
+        "region": "Southland",
+        "formatted": "Nightcaps, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41890"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41890",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-patrick-oamaru",
+      "slug": "church-of-st-patrick-oamaru",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Oamaru",
+        "region": "Otago",
+        "formatted": "Oamaru, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41877"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41877",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:st-kevins-college-chapel",
+      "slug": "st-kevins-college-chapel",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St Kevin’s College Chapel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Oamaru",
+        "region": "Otago",
+        "formatted": "Oamaru, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41880"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41880",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-peter",
+      "slug": "church-of-st-peter",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Omakau",
+        "region": "Otago",
+        "formatted": "Omakau, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41854"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41854",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-joseph-otautau",
+      "slug": "church-of-st-joseph-otautau",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Otautau",
+        "region": "Southland",
+        "formatted": "Otautau, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41889"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41889",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-blessed-sacrament-palmerston",
+      "slug": "church-of-the-blessed-sacrament-palmerston",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Blessed Sacrament",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Palmerston",
+        "region": "Otago",
+        "formatted": "Palmerston, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41849"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41849",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-mary-star-of-the-sea-port-chalmers",
+      "slug": "church-of-st-mary-star-of-the-sea-port-chalmers",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary, Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Port Chalmers",
+        "region": "Otago",
+        "formatted": "Port Chalmers, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41850"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41850",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-joseph-queenstown",
+      "slug": "church-of-st-joseph-queenstown",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Queenstown",
+        "region": "Otago",
+        "formatted": "Queenstown, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41856"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41856",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-sacred-heart-ranfurly",
+      "slug": "church-of-the-sacred-heart-ranfurly",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ranfurly",
+        "region": "Otago",
+        "formatted": "Ranfurly, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41861"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41861",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-joan-of-arc",
+      "slug": "church-of-st-joan-of-arc",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joan of Arc",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rimu",
+        "region": "Southland",
+        "formatted": "Rimu, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41873"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41873",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-mary-riversdale",
+      "slug": "church-of-st-mary-riversdale",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Riversdale",
+        "region": "Southland",
+        "formatted": "Riversdale, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41866"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41866",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-columba-riverton",
+      "slug": "church-of-st-columba-riverton",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Columba",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Riverton",
+        "region": "Southland",
+        "formatted": "Riverton, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41891"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41891",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-our-lady-of-peace",
+      "slug": "church-of-our-lady-of-peace",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Peace",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Roxburgh",
+        "region": "Otago",
+        "formatted": "Roxburgh, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41855"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41855",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-john-the-baptist-tapanui",
+      "slug": "church-of-st-john-the-baptist-tapanui",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John the Baptist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tapanui",
+        "region": "Otago",
+        "formatted": "Tapanui, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41867"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41867",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-bernard-te-anau",
+      "slug": "church-of-st-bernard-te-anau",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernard",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Te Anau",
+        "region": "Southland",
+        "formatted": "Te Anau, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41886"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41886",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-therese-of-lisieux",
+      "slug": "church-of-st-therese-of-lisieux",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Therese of Lisieux",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tuatapere",
+        "region": "Southland",
+        "formatted": "Tuatapere, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41892"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41892",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-carthage",
+      "slug": "church-of-st-carthage",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Carthage",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waikaka",
+        "region": "Southland",
+        "formatted": "Waikaka, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41868"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41868",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-anne",
+      "slug": "church-of-st-anne",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anne",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waikouaiti",
+        "region": "Otago",
+        "formatted": "Waikouaiti, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/103097"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/103097",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wanaka",
+        "region": "Otago",
+        "formatted": "Wanaka, Otago, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41863"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41863",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-thomas-aquinas-winton",
+      "slug": "church-of-st-thomas-aquinas-winton",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas Aquinas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Winton",
+        "region": "Southland",
+        "formatted": "Winton, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41884"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41884",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-dunedin:church-of-st-kevin",
+      "slug": "church-of-st-kevin",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-dunedin",
+      "jurisdiction_name": "Diocese of Dunedin",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Kevin",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wyndham",
+        "region": "Southland",
+        "formatted": "Wyndham, Southland, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41869"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41869",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

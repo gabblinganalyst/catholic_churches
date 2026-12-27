@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:archdiocese-of-portland-in-oregon",
+    "slug": "archdiocese-of-portland-in-oregon",
+    "country_iso2": "us",
+    "name": "Archdiocese of Portland in Oregon",
+    "short_name": "Portland in Oregon",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Portland in Oregon",
+    "ecclesiastical_province_slug": "portland-in-oregon",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/port1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/port1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/archdiocese-of-portland-in-oregon.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

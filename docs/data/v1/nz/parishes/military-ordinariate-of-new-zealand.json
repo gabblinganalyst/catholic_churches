@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "nz",
+  "jurisdiction": {
+    "id": "nz:military-ordinariate-of-new-zealand",
+    "slug": "military-ordinariate-of-new-zealand",
+    "country_iso2": "nz",
+    "name": "Military Ordinariate of New Zealand",
+    "short_name": "Military Ordinariate of New Zealand",
+    "type": "military_ordinariate",
+    "type_label": "Military Ordinariate",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/newz0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/newz0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/nz/parishes/military-ordinariate-of-new-zealand.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

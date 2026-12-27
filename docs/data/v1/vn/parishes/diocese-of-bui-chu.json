@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "vn",
+  "jurisdiction": {
+    "id": "vn:diocese-of-bui-chu",
+    "slug": "diocese-of-bui-chu",
+    "country_iso2": "vn",
+    "name": "Diocese of Bùi Chu",
+    "short_name": "Bùi Chu",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Hà Nôi",
+    "ecclesiastical_province_slug": "ha-noi",
+    "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/buic0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/buic0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/vn/parishes/diocese-of-bui-chu.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

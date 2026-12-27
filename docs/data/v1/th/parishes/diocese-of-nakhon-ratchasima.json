@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "th",
+  "jurisdiction": {
+    "id": "th:diocese-of-nakhon-ratchasima",
+    "slug": "diocese-of-nakhon-ratchasima",
+    "country_iso2": "th",
+    "name": "Diocese of Nakhon Ratchasima",
+    "short_name": "Nakhon Ratchasima",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Tharé-Nonseng",
+    "ecclesiastical_province_slug": "thare-nonseng",
+    "parent_archdiocese_slug": "archdiocese-of-thare-nonseng",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/nakh0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/nakh0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/th/parishes/diocese-of-nakhon-ratchasima.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

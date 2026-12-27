@@ -1,0 +1,1580 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "my",
+  "jurisdiction": {
+    "id": "my:archdiocese-of-kuching",
+    "slug": "archdiocese-of-kuching",
+    "country_iso2": "my",
+    "name": "Archdiocese of Kuching",
+    "short_name": "Kuching",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Kuching",
+    "ecclesiastical_province_slug": "kuching",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kuch0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/kuch0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 22,
+    "parishes_url": "./data/v1/my/parishes/archdiocese-of-kuching.json"
+  },
+  "vicariates": [],
+  "parish_count": 22,
+  "parishes": [
+    {
+      "id": "my:archdiocese-of-kuching:catholic-memorial-pilgrimage-centre",
+      "slug": "catholic-memorial-pilgrimage-centre",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Catholic Memorial Pilgrimage Centre",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bau",
+        "region": "National Capital Region",
+        "formatted": "Bau, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43438"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43438",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-st-agnes-tsaou",
+      "slug": "church-of-st-agnes-tsaou",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Agnes Tsaou",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bau",
+        "region": "National Capital Region",
+        "formatted": "Bau, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/117322"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/117322",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-st-stephen",
+      "slug": "church-of-st-stephen",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Stephen",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bau",
+        "region": "National Capital Region",
+        "formatted": "Bau, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43439"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43439",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-st-augustine",
+      "slug": "church-of-st-augustine",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Augustine",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Betong",
+        "region": "National Capital Region",
+        "formatted": "Betong, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43743"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43743",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:gethsemane-pilgrimage-centre",
+      "slug": "gethsemane-pilgrimage-centre",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gethsemane Pilgrimage Centre",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bunan",
+        "region": "National Capital Region",
+        "formatted": "Bunan, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150145"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150145",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-st-jude",
+      "slug": "church-of-st-jude",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Jude",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bunan Gega",
+        "region": "National Capital Region",
+        "formatted": "Bunan Gega, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43736"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43736",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-st-mark",
+      "slug": "church-of-st-mark",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mark",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jalan Batu Kawa",
+        "region": "National Capital Region",
+        "formatted": "Jalan Batu Kawa, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43731"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43731",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-st-ann",
+      "slug": "church-of-st-ann",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Ann",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kota Padawan",
+        "region": "National Capital Region",
+        "formatted": "Kota Padawan, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43734"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43734",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kota Sentosa",
+        "region": "National Capital Region",
+        "formatted": "Kota Sentosa, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43738"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43738",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:carmelite-chapel",
+      "slug": "carmelite-chapel",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Carmelite Chapel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Monastery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuching",
+        "region": "National Capital Region",
+        "formatted": "Kuching, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43732"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43732",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:chapel-of-mother-mary",
+      "slug": "chapel-of-mother-mary",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Chapel of Mother Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuching",
+        "region": "National Capital Region",
+        "formatted": "Kuching, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43742"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43742",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-st-peter",
+      "slug": "church-of-st-peter",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Peter",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuching",
+        "region": "National Capital Region",
+        "formatted": "Kuching, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153349"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153349",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-the-blessed-sacrament",
+      "slug": "church-of-the-blessed-sacrament",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Blessed Sacrament",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuching",
+        "region": "National Capital Region",
+        "formatted": "Kuching, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43739"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43739",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-the-holy-trinity",
+      "slug": "church-of-the-holy-trinity",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Trinity",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuching",
+        "region": "National Capital Region",
+        "formatted": "Kuching, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43741"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43741",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:major-seminary-of-st-peter",
+      "slug": "major-seminary-of-st-peter",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Major Seminary of St Peter",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuching",
+        "region": "National Capital Region",
+        "formatted": "Kuching, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43746"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43746",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:st-josephs-cathedral",
+      "slug": "st-josephs-cathedral",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St Joseph’s Cathedral",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kuching",
+        "region": "National Capital Region",
+        "formatted": "Kuching, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/2498"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/2498",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-the-holy-spirit",
+      "slug": "church-of-the-holy-spirit",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Spirit",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lundu",
+        "region": "National Capital Region",
+        "formatted": "Lundu, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43740"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43740",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-st-peter-padungan",
+      "slug": "church-of-st-peter-padungan",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Padungan",
+        "region": "National Capital Region",
+        "formatted": "Padungan, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43733"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43733",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-st-theresa",
+      "slug": "church-of-st-theresa",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Theresa",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Serian",
+        "region": "National Capital Region",
+        "formatted": "Serian, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43735"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43735",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-our-lady-queen-of-peace",
+      "slug": "church-of-our-lady-queen-of-peace",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady, Queen of Peace",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sri Aman",
+        "region": "National Capital Region",
+        "formatted": "Sri Aman, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43437"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43437",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:mount-hosanna-pilgrimage-centre",
+      "slug": "mount-hosanna-pilgrimage-centre",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Mount Hosanna Pilgrimage Centre",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sri Aman",
+        "region": "National Capital Region",
+        "formatted": "Sri Aman, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43744"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43744",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "my:archdiocese-of-kuching:church-of-the-holy-cross",
+      "slug": "church-of-the-holy-cross",
+      "country_iso2": "my",
+      "jurisdiction_slug": "archdiocese-of-kuching",
+      "jurisdiction_name": "Archdiocese of Kuching",
+      "ecclesiastical_province_slug": "kuching",
+      "ecclesiastical_province_name": "Kuching",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tebedu",
+        "region": "National Capital Region",
+        "formatted": "Tebedu, National Capital Region, Malaysia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43737"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43737",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

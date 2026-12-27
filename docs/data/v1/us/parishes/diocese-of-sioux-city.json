@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-sioux-city",
+    "slug": "diocese-of-sioux-city",
+    "country_iso2": "us",
+    "name": "Diocese of Sioux City",
+    "short_name": "Sioux City",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Dubuque",
+    "ecclesiastical_province_slug": "dubuque",
+    "parent_archdiocese_slug": "archdiocese-of-dubuque",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/siou0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/siou0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-sioux-city.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

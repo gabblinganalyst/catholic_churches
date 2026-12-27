@@ -1,0 +1,1462 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:territorial-prelature-of-infanta",
+    "slug": "territorial-prelature-of-infanta",
+    "country_iso2": "ph",
+    "name": "Territorial Prelature of Infanta",
+    "short_name": "Infanta",
+    "type": "territorial_prelature",
+    "type_label": "Territorial Prelature",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "lipa",
+    "ecclesiastical_province_name": "Lipa",
+    "parent_archdiocese_slug": "archdiocese-of-lipa",
+    "prelate": "Dave D. Capucao, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/dave-d-capucao-d-d/",
+    "official_website": null,
+    "social_url": "https://www.facebook.com/PrelatureInfanta/",
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/infa0",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/infa0",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "social_url"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 20,
+    "parishes_url": "./data/v1/ph/parishes/territorial-prelature-of-infanta.json"
+  },
+  "vicariates": [],
+  "parish_count": 20,
+  "parishes": [
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-san-luis-obispo",
+      "slug": "church-of-san-luis-obispo",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Luis Obispo",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Baler",
+        "region": "Aurora",
+        "formatted": "Baler, Aurora, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59722"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59722",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-nuestra-senora-de-la-salvacion-bianoan",
+      "slug": "church-of-nuestra-senora-de-la-salvacion-bianoan",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Nuestra Señora de la Salvacion",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Bianoan",
+        "region": "Aurora",
+        "formatted": "Bianoan, Aurora, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59731"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59731",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-st-rafael",
+      "slug": "church-of-st-rafael",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Rafael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Burdeos",
+        "region": "Quezon",
+        "formatted": "Burdeos, Quezon, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59718"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59718",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-nuestra-senora-de-la-ermita",
+      "slug": "church-of-nuestra-senora-de-la-ermita",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Nuestra Señora de la Ermita",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Casiguran",
+        "region": "Aurora",
+        "formatted": "Casiguran, Aurora, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59732"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59732",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-st-anthony-de-padua",
+      "slug": "church-of-st-anthony-de-padua",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Anthony de Padua",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Casiguran",
+        "region": "Aurora",
+        "formatted": "Casiguran, Aurora, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59728"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59728",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-st-joseph-the-worker",
+      "slug": "church-of-st-joseph-the-worker",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph the Worker",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dilasag",
+        "region": "Aurora",
+        "formatted": "Dilasag, Aurora, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59730"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59730",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-st-isidore-the-farmer",
+      "slug": "church-of-st-isidore-the-farmer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Isidore the Farmer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dinalungan",
+        "region": "Aurora",
+        "formatted": "Dinalungan, Aurora, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59729"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59729",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-st-patrick",
+      "slug": "church-of-st-patrick",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dingalan",
+        "region": "Aurora",
+        "formatted": "Dingalan, Aurora, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59727"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59727",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-st-therese-of-the-infant-jesus",
+      "slug": "church-of-st-therese-of-the-infant-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Therese of the Infant Jesus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dipaculao",
+        "region": "Aurora",
+        "formatted": "Dipaculao, Aurora, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59726"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59726",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-sts-anne-and-joachim",
+      "slug": "church-of-sts-anne-and-joachim",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Sts. Anne and Joachim",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "General Nakar",
+        "region": "Quezon",
+        "formatted": "General Nakar, Quezon, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59714"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59714",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:cathedral-of-the-divine-infant-jesus-of-prague-and-st-mark-the-evangelist",
+      "slug": "cathedral-of-the-divine-infant-jesus-of-prague-and-st-mark-the-evangelist",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cathedral of the Divine Infant Jesus of Prague and St. Mark the Evangelist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Infanta",
+        "region": "Quezon",
+        "formatted": "Infanta, Quezon, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/2620"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/2620",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-nuestra-senora-de-la-salvacion",
+      "slug": "church-of-nuestra-senora-de-la-salvacion",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Nuestra Señora de la Salvacion",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jomalig",
+        "region": "Quezon",
+        "formatted": "Jomalig, Quezon, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59721"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59721",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Llavac",
+        "region": "Quezon",
+        "formatted": "Llavac, Quezon, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59716"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59716",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-st-vincent-ferrer",
+      "slug": "church-of-st-vincent-ferrer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Vincent Ferrer",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Maria Aurora",
+        "region": "Aurora",
+        "formatted": "Maria Aurora, Aurora, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59724"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59724",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-st-john-the-baptist",
+      "slug": "church-of-st-john-the-baptist",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. John the Baptist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Panukulan",
+        "region": "Quezon",
+        "formatted": "Panukulan, Quezon, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59719"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59719",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-st-isidore",
+      "slug": "church-of-st-isidore",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Isidore",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Patnanungan",
+        "region": "Quezon",
+        "formatted": "Patnanungan, Quezon, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59720"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59720",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:shrine-of-st-joseph",
+      "slug": "shrine-of-st-joseph",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Shrine of St. Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish, Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Polillo",
+        "region": "Quezon",
+        "formatted": "Polillo, Quezon, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59717"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59717",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-ina-ng-sambayanan-ng-mga-dukha",
+      "slug": "church-of-ina-ng-sambayanan-ng-mga-dukha",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Ina Ng Sambayanan Ng Mga Dukha",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quirino",
+        "region": "Aurora",
+        "formatted": "Quirino, Aurora, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59725"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59725",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-st-rafael-the-archangel",
+      "slug": "church-of-st-rafael-the-archangel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St. Rafael the Archangel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Real",
+        "region": "Quezon",
+        "formatted": "Real, Quezon, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59715"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59715",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta:church-of-san-luis-rey",
+      "slug": "church-of-san-luis-rey",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "territorial-prelature-of-infanta",
+      "jurisdiction_name": "Territorial Prelature of Infanta",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of San Luis Rey",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "San Luis",
+        "region": "Aurora",
+        "formatted": "San Luis, Aurora, Philippines"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/59723"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/59723",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

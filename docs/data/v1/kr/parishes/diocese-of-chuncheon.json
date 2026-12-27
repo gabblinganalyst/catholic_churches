@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "kr",
+  "jurisdiction": {
+    "id": "kr:diocese-of-chuncheon",
+    "slug": "diocese-of-chuncheon",
+    "country_iso2": "kr",
+    "name": "Diocese of Chuncheon 춘천",
+    "short_name": "Chuncheon 춘천",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Seoul 서울",
+    "ecclesiastical_province_slug": "seoul",
+    "parent_archdiocese_slug": "archdiocese-of-seoul",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/chun1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/chun1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/kr/parishes/diocese-of-chuncheon.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

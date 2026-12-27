@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-wichita",
+    "slug": "diocese-of-wichita",
+    "country_iso2": "us",
+    "name": "Diocese of Wichita",
+    "short_name": "Wichita",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Kansas City",
+    "ecclesiastical_province_slug": "kansas-city",
+    "parent_archdiocese_slug": "archdiocese-of-kansas-city",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/wich0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/wich0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-wichita.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

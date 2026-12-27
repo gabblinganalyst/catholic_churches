@@ -1,0 +1,3470 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "jp",
+  "jurisdiction": {
+    "id": "jp:diocese-of-hiroshima",
+    "slug": "diocese-of-hiroshima",
+    "country_iso2": "jp",
+    "name": "Diocese of Hiroshima 広島",
+    "short_name": "Hiroshima 広島",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+    "ecclesiastical_province_slug": "osaka-takamatsu",
+    "parent_archdiocese_slug": "archdiocese-of-osaka-takamatsu",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/hiro0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/hiro0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 49,
+    "parishes_url": "./data/v1/jp/parishes/diocese-of-hiroshima.json"
+  },
+  "vicariates": [],
+  "parish_count": 49,
+  "parishes": [
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28174",
+      "slug": "parish-28174",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "三原教会（聖トマス小崎）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Thomas Kosaki",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "三原 (Mihara)",
+        "region": "広島県",
+        "formatted": "三原 (Mihara), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28174"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28174",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28175",
+      "slug": "parish-28175",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "三次教会（被昇天の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of the Assumption",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "三次 (Miyoshi)",
+        "region": "広島県",
+        "formatted": "三次 (Miyoshi), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28175"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28175",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28148",
+      "slug": "parish-28148",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "下松教会（聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "下松 (Kudamatsu)",
+        "region": "山口県",
+        "formatted": "下松 (Kudamatsu), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28148"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28148",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28154",
+      "slug": "parish-28154",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "彦島教会（聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "下関 (Shimonoseki)",
+        "region": "山口県",
+        "formatted": "下関 (Shimonoseki), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28154"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28154",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28156",
+      "slug": "parish-28156",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "細江教会（聖ペトロ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Peter",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "下関 (Shimonoseki)",
+        "region": "山口県",
+        "formatted": "下関 (Shimonoseki), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28156"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28156",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28149",
+      "slug": "parish-28149",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "長府教会（ファティマの聖マリア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of Fatima",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "下関 (Shimonoseki)",
+        "region": "山口県",
+        "formatted": "下関 (Shimonoseki), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28149"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28149",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28178",
+      "slug": "parish-28178",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "倉吉教会（幼いイエスの聖テレジア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Therese of the Child Jesus",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "倉吉 (Kurayoshi)",
+        "region": "鳥取県",
+        "formatted": "倉吉 (Kurayoshi), 鳥取県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28178"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28178",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28187",
+      "slug": "parish-28187",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "倉敷教会（聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "倉敷 (Kurashiki)",
+        "region": "岡山県",
+        "formatted": "倉敷 (Kurashiki), 岡山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28187"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28187",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28191",
+      "slug": "parish-28191",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "水島教会",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "倉敷 (Kurashiki)",
+        "region": "岡山県",
+        "formatted": "倉敷 (Kurashiki), 岡山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28191"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28191",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28188",
+      "slug": "parish-28188",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "玉島教会（聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "倉敷 (Kurashiki)",
+        "region": "岡山県",
+        "formatted": "倉敷 (Kurashiki), 岡山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28188"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28188",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28152",
+      "slug": "parish-28152",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "光教会（キリストの光）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Light of Christ",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "光 (Hikari)",
+        "region": "山口県",
+        "formatted": "光 (Hikari), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28152"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28152",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28159",
+      "slug": "parish-28159",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "出雲教会（使徒聖ヨハネ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. John the Apostle",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "出雲 (Izumo)",
+        "region": "島根県",
+        "formatted": "出雲 (Izumo), 島根県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28159"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28159",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28168",
+      "slug": "parish-28168",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "呉教会（無原罪の聖マリア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of the Immaculate Conception",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "呉 (Kure)",
+        "region": "広島県",
+        "formatted": "呉 (Kure), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28168"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28168",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28150",
+      "slug": "parish-28150",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "徳山教会（イエスとマリアの御心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Sacred Hearts of Jesus and Mary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "周南 (Shūnan)",
+        "region": "山口県",
+        "formatted": "周南 (Shūnan), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28150"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28150",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28181",
+      "slug": "parish-28181",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "境港教会",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "境港 (Sakaiminato)",
+        "region": "鳥取県",
+        "formatted": "境港 (Sakaiminato), 鳥取県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28181"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28181",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28145",
+      "slug": "parish-28145",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "宇部教会（聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "宇部 (Ube)",
+        "region": "山口県",
+        "formatted": "宇部 (Ube), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28145"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28145",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28176",
+      "slug": "parish-28176",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "向原教会（無原罪の聖マリア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of the Immaculate Conception",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "安芸高田 (Akitakata)",
+        "region": "広島県",
+        "formatted": "安芸高田 (Akitakata), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28176"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28176",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28146",
+      "slug": "parish-28146",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "小野田・北若山教会（被昇天の聖マリア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Mary of the Assumption",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "小野田 (Onoda)",
+        "region": "山口県",
+        "formatted": "小野田 (Onoda), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28146"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28146",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28147",
+      "slug": "parish-28147",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "小野田・高千帆教会（聖パウロ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Paul",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "小野田 (Onoda)",
+        "region": "山口県",
+        "formatted": "小野田 (Onoda), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28147"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28147",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28164",
+      "slug": "parish-28164",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "尾道教会（説教者キリスト）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Christ the Preacher",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "尾道 (Onomichi)",
+        "region": "広島県",
+        "formatted": "尾道 (Onomichi), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28164"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28164",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28157",
+      "slug": "parish-28157",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "山口教会（聖フランシスコ・ザビエル記念聖堂）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "山口 (Yamaguchi)",
+        "region": "山口県",
+        "formatted": "山口 (Yamaguchi), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28157"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28157",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-47454",
+      "slug": "parish-47454",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "教会の母マリアカルメル会修道院",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Monastery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "山口 (Yamaguchi)",
+        "region": "山口県",
+        "formatted": "山口 (Yamaguchi), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/47454"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/47454",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28185",
+      "slug": "parish-28185",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "岡山南教会（聖フランシスコ・ザビエル）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Francis Xavier",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "岡山 (Okayama)",
+        "region": "岡山県",
+        "formatted": "岡山 (Okayama), 岡山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28185"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28185",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28182",
+      "slug": "parish-28182",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "岡山教会（聖ディエゴ喜斎記念聖堂）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "岡山 (Okayama)",
+        "region": "岡山県",
+        "formatted": "岡山 (Okayama), 岡山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28182"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28182",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28184",
+      "slug": "parish-28184",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "西大寺集会所",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "岡山 (Okayama)",
+        "region": "岡山県",
+        "formatted": "岡山 (Okayama), 岡山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28184"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28184",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28144",
+      "slug": "parish-28144",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "岩国教会（王たるキリスト）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Christ the King",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "岩国 (Iwakuni)",
+        "region": "山口県",
+        "formatted": "岩国 (Iwakuni), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28144"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28144",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:cathedral-of-the-assumption-of-mary-noboricho-church",
+      "slug": "cathedral-of-the-assumption-of-mary-noboricho-church",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cathedral of the Assumption of Mary (Noboricho Church)",
+      "alt_name": "Noboricho Church",
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "広島 (Hiroshima)",
+        "region": "広島県",
+        "formatted": "広島 (Hiroshima), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/2491"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/2491",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28172",
+      "slug": "parish-28172",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "三篠教会（イエスのみ心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Sacred Heart of Jesus",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "広島 (Hiroshima)",
+        "region": "広島県",
+        "formatted": "広島 (Hiroshima), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28172"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28172",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28167",
+      "slug": "parish-28167",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "可部教会",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "広島 (Hiroshima)",
+        "region": "広島県",
+        "formatted": "広島 (Hiroshima), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28167"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28167",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28166",
+      "slug": "parish-28166",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "祇園教会（聖霊）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Holy Spirit",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "広島 (Hiroshima)",
+        "region": "広島県",
+        "formatted": "広島 (Hiroshima), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28166"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28166",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28173",
+      "slug": "parish-28173",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "翠町教会（王たるキリスト）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Christ the King",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "広島 (Hiroshima)",
+        "region": "広島県",
+        "formatted": "広島 (Hiroshima), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28173"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28173",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28165",
+      "slug": "parish-28165",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "観音教会（労働者聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph the Worker",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "広島 (Hiroshima)",
+        "region": "広島県",
+        "formatted": "広島 (Hiroshima), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28165"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28165",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28170",
+      "slug": "parish-28170",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "廿日市教会（王たるキリスト）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Christ the King",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "廿日市 (Hatsukaichi)",
+        "region": "広島県",
+        "formatted": "廿日市 (Hatsukaichi), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28170"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28170",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28177",
+      "slug": "parish-28177",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "東広島教会",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "東広島 (Higashihiroshima)",
+        "region": "広島県",
+        "formatted": "東広島 (Higashihiroshima), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28177"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28177",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28163",
+      "slug": "parish-28163",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "松江教会（洗礼者聖ヨハネ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. John the Baptist",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "松江 (Matsue)",
+        "region": "島根県",
+        "formatted": "松江 (Matsue), 島根県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28163"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28163",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28153",
+      "slug": "parish-28153",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "柳井教会（アヴィラの聖テレジア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Teresa of Avila",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "柳井 (Yanai)",
+        "region": "山口県",
+        "formatted": "柳井 (Yanai), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28153"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28153",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28190",
+      "slug": "parish-28190",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "津山教会（使徒聖ヨハネ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. John the Apostle",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "津山 (Tsuyama)",
+        "region": "岡山県",
+        "formatted": "津山 (Tsuyama), 岡山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28190"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28190",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28161",
+      "slug": "parish-28161",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "浜田教会（王たるキリスト）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Christ the King",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "浜田 (Hamada)",
+        "region": "島根県",
+        "formatted": "浜田 (Hamada), 島根県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28161"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28161",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28189",
+      "slug": "parish-28189",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "玉野教会（聖パウロ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Paul",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "玉野 (Tamano)",
+        "region": "岡山県",
+        "formatted": "玉野 (Tamano), 岡山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28189"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28189",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28162",
+      "slug": "parish-28162",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "益田教会（聖フランシスコ・ザビエル）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Francis Xavier",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "益田 (Masuda)",
+        "region": "島根県",
+        "formatted": "益田 (Masuda), 島根県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28162"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28162",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28171",
+      "slug": "parish-28171",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "福山教会（大天使聖ミカエル）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Michael the Archangel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "福山 (Fukuyama)",
+        "region": "広島県",
+        "formatted": "福山 (Fukuyama), 広島県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28171"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28171",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28186",
+      "slug": "parish-28186",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "笠岡教会（聖母の汚れなきみ心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Immaculate Heart of Mary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "笠岡 (Kasaoka)",
+        "region": "岡山県",
+        "formatted": "笠岡 (Kasaoka), 岡山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28186"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28186",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28180",
+      "slug": "parish-28180",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "米子教会",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Yonago Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "米子 (Yonago)",
+        "region": "鳥取県",
+        "formatted": "米子 (Yonago), 鳥取県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28180"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28180",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:26",
+      "slug": "26",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "萩教会（日本26聖人殉教者）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Twenty-Six Martyrs of Japan",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "萩 (Hagi)",
+        "region": "山口県",
+        "formatted": "萩 (Hagi), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28151"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28151",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28183",
+      "slug": "parish-28183",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "ロザリオ教会（ロザリオの聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "邑久郡 (Oku District)",
+        "region": "岡山県",
+        "formatted": "邑久郡 (Oku District), 岡山県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28183"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28183",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28155",
+      "slug": "parish-28155",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "防府教会（大天使聖ミカエル）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Michael the Archangel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "防府 (Hōfu)",
+        "region": "山口県",
+        "formatted": "防府 (Hōfu), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28155"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28155",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28158",
+      "slug": "parish-28158",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "地福教会（聖アガタ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Agatha",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "阿武郡 (Abu District)",
+        "region": "山口県",
+        "formatted": "阿武郡 (Abu District), 山口県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28158"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28158",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28179",
+      "slug": "parish-28179",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "鳥取教会（聖ステファノ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Stephen",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "鳥取 (Tottori)",
+        "region": "鳥取県",
+        "formatted": "鳥取 (Tottori), 鳥取県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28179"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28179",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-hiroshima:parish-28160",
+      "slug": "parish-28160",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-hiroshima",
+      "jurisdiction_name": "Diocese of Hiroshima 広島",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "津和野教会（幼きイエズスの聖テレジア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Therese of the Child Jesus",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "鹿足郡 (Kanoashi District)",
+        "region": "島根県",
+        "formatted": "鹿足郡 (Kanoashi District), 島根県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28160"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28160",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

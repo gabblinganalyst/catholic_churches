@@ -1,0 +1,3470 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "au",
+  "jurisdiction": {
+    "id": "au:diocese-of-broken-bay",
+    "slug": "diocese-of-broken-bay",
+    "country_iso2": "au",
+    "name": "Diocese of Broken Bay",
+    "short_name": "Broken Bay",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Sydney",
+    "ecclesiastical_province_slug": "sydney",
+    "parent_archdiocese_slug": "archdiocese-of-sydney",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/brok0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/brok0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 49,
+    "parishes_url": "./data/v1/au/parishes/diocese-of-broken-bay.json"
+  },
+  "vicariates": [],
+  "parish_count": 49,
+  "parishes": [
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-benedict",
+      "slug": "church-of-st-benedict",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Benedict",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Arcadia",
+        "region": "National Capital Region",
+        "formatted": "Arcadia, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40212"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40212",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:monastery-of-st-benedict",
+      "slug": "monastery-of-st-benedict",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Monastery of St. Benedict",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Monastery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Arcadia",
+        "region": "National Capital Region",
+        "formatted": "Arcadia, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/42054"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/42054",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-patrick",
+      "slug": "church-of-st-patrick",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Asquith",
+        "region": "National Capital Region",
+        "formatted": "Asquith, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40210"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40210",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-maria-regina",
+      "slug": "church-of-maria-regina",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Maria Regina",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Avalon",
+        "region": "National Capital Region",
+        "formatted": "Avalon, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40202"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40202",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-cecilia",
+      "slug": "church-of-st-cecilia",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Cecilia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Balgowlah",
+        "region": "National Capital Region",
+        "formatted": "Balgowlah, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40183"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40183",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-bernard",
+      "slug": "church-of-st-bernard",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Bernard",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Berowra Heights",
+        "region": "National Capital Region",
+        "formatted": "Berowra Heights, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40209"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40209",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-gerard-majella",
+      "slug": "church-of-st-gerard-majella",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Gerard Majella",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Carlingford",
+        "region": "National Capital Region",
+        "formatted": "Carlingford, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40198"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40198",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-our-lady-of-dolours",
+      "slug": "church-of-our-lady-of-dolours",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Dolours",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Chatswood",
+        "region": "National Capital Region",
+        "formatted": "Chatswood, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40187"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40187",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-rose-of-lima",
+      "slug": "church-of-st-rose-of-lima",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Rose of Lima",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Collaroy Plateau",
+        "region": "National Capital Region",
+        "formatted": "Collaroy Plateau, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40193"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40193",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-martin-de-porres",
+      "slug": "church-of-st-martin-de-porres",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Martin de Porres",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Davidson",
+        "region": "National Capital Region",
+        "formatted": "Davidson, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40192"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40192",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-kevin",
+      "slug": "church-of-st-kevin",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Kevin",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dee Why",
+        "region": "National Capital Region",
+        "formatted": "Dee Why, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40189"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40189",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:redfield-college",
+      "slug": "redfield-college",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Redfield College",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Dural",
+        "region": "National Capital Region",
+        "formatted": "Dural, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40200"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40200",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-patrick-east-gosford",
+      "slug": "church-of-st-patrick-east-gosford",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish, Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "East Gosford",
+        "region": "National Capital Region",
+        "formatted": "East Gosford, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40220"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40220",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-our-lady-help-of-christians",
+      "slug": "church-of-our-lady-help-of-christians",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Help of Christians",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Epping",
+        "region": "National Capital Region",
+        "formatted": "Epping, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40197"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40197",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-our-lady-of-good-counsel",
+      "slug": "church-of-our-lady-of-good-counsel",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Good Counsel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Forestville",
+        "region": "National Capital Region",
+        "formatted": "Forestville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40190"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40190",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-john-the-baptist",
+      "slug": "church-of-st-john-the-baptist",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John the Baptist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Freshwater",
+        "region": "National Capital Region",
+        "formatted": "Freshwater, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40180"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40180",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-the-immaculate-heart-of-mary",
+      "slug": "church-of-the-immaculate-heart-of-mary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Heart of Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Killara",
+        "region": "National Capital Region",
+        "formatted": "Killara, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40196"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40196",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-the-holy-spirit",
+      "slug": "church-of-the-holy-spirit",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Spirit",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kincumber",
+        "region": "National Capital Region",
+        "formatted": "Kincumber, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40213"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40213",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-brendan",
+      "slug": "church-of-st-brendan",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Brendan",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lake Munmorah",
+        "region": "National Capital Region",
+        "formatted": "Lake Munmorah, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40218"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40218",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Lindfield",
+        "region": "National Capital Region",
+        "formatted": "Lindfield, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40195"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40195",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-mary",
+      "slug": "church-of-st-mary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Manly",
+        "region": "National Capital Region",
+        "formatted": "Manly, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40181"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40181",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-kieran",
+      "slug": "church-of-st-kieran",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Kieran",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Manly Vale",
+        "region": "National Capital Region",
+        "formatted": "Manly Vale, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40182"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40182",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mona Vale",
+        "region": "National Capital Region",
+        "formatted": "Mona Vale, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40201"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40201",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:peat-island-chapel",
+      "slug": "peat-island-chapel",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Peat Island Chapel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mooney Mooney",
+        "region": "National Capital Region",
+        "formatted": "Mooney Mooney, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40211"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40211",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-leonard",
+      "slug": "church-of-st-leonard",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Leonard",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Naremburn",
+        "region": "National Capital Region",
+        "formatted": "Naremburn, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40184"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40184",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Narrabeen",
+        "region": "National Capital Region",
+        "formatted": "Narrabeen, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40194"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40194",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-john-apostle-and-evangelist",
+      "slug": "church-of-st-john-apostle-and-evangelist",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John Apostle and Evangelist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Narraweena",
+        "region": "National Capital Region",
+        "formatted": "Narraweena, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40188"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40188",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-mary-noraville",
+      "slug": "church-of-st-mary-noraville",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Noraville",
+        "region": "National Capital Region",
+        "formatted": "Noraville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40217"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40217",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:parish-of-st-ambrose",
+      "slug": "parish-of-st-ambrose",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Parish of St Ambrose",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Noraville",
+        "region": "National Capital Region",
+        "formatted": "Noraville, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/69723"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/69723",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-the-queen-of-peace",
+      "slug": "church-of-the-queen-of-peace",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Queen of Peace",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Normanhurst",
+        "region": "National Capital Region",
+        "formatted": "Normanhurst, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40208"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40208",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-philip-neri",
+      "slug": "church-of-st-philip-neri",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Philip Neri",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Northbridge",
+        "region": "National Capital Region",
+        "formatted": "Northbridge, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40185"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40185",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-agatha",
+      "slug": "church-of-st-agatha",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Agatha",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pennant Hills",
+        "region": "National Capital Region",
+        "formatted": "Pennant Hills, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40199"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40199",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-the-sacred-heart-pymble",
+      "slug": "church-of-the-sacred-heart-pymble",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pymble",
+        "region": "National Capital Region",
+        "formatted": "Pymble, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40204"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40204",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:divine-retreat-centre",
+      "slug": "divine-retreat-centre",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Divine Retreat Centre",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Somersby",
+        "region": "National Capital Region",
+        "formatted": "Somersby, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40222"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40222",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-the-holy-cross",
+      "slug": "church-of-the-holy-cross",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Cross",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "South Kincumber",
+        "region": "National Capital Region",
+        "formatted": "South Kincumber, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40214"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40214",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-the-holy-trinity",
+      "slug": "church-of-the-holy-trinity",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Trinity",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Spencer",
+        "region": "National Capital Region",
+        "formatted": "Spencer, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40221"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40221",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:corpus-christi-parish",
+      "slug": "corpus-christi-parish",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Corpus Christi Parish",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Former Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "St Ives",
+        "region": "National Capital Region",
+        "formatted": "St Ives, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/2278"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/2278",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-anthony-in-the-field",
+      "slug": "church-of-st-anthony-in-the-field",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anthony in the Field",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Terrey Hills",
+        "region": "National Capital Region",
+        "formatted": "Terrey Hills, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40191"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40191",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-our-lady-star-of-the-sea",
+      "slug": "church-of-our-lady-star-of-the-sea",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Terrigal",
+        "region": "National Capital Region",
+        "formatted": "Terrigal, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40215"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40215",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-our-lady-of-the-rosary",
+      "slug": "church-of-our-lady-of-the-rosary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "The Entrance",
+        "region": "National Capital Region",
+        "formatted": "The Entrance, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40216"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40216",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-john-fisher",
+      "slug": "church-of-st-john-fisher",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John Fisher",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tumbi Umbi",
+        "region": "National Capital Region",
+        "formatted": "Tumbi Umbi, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40225"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40225",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-the-holy-name",
+      "slug": "church-of-the-holy-name",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Name",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wahroonga",
+        "region": "National Capital Region",
+        "formatted": "Wahroonga, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40206"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40206",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:cathedral-of-our-lady-of-the-rosary",
+      "slug": "cathedral-of-our-lady-of-the-rosary",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cathedral of Our Lady of the Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waitara",
+        "region": "National Capital Region",
+        "formatted": "Waitara, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/4774"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/4774",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-our-lady-of-perpetual-succour",
+      "slug": "church-of-our-lady-of-perpetual-succour",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of Perpetual Succour",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "West Pymble",
+        "region": "National Capital Region",
+        "formatted": "West Pymble, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40205"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40205",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-thomas",
+      "slug": "church-of-st-thomas",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Willoughby",
+        "region": "National Capital Region",
+        "formatted": "Willoughby, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40186"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40186",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-mary-mackillop",
+      "slug": "church-of-st-mary-mackillop",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary MacKillop",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Mackillop Catholic College",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Woongarrah",
+        "region": "National Capital Region",
+        "formatted": "Woongarrah, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40226"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40226",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-john-the-baptist-woy-woy",
+      "slug": "church-of-st-john-the-baptist-woy-woy",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St John the Baptist",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Woy Woy",
+        "region": "National Capital Region",
+        "formatted": "Woy Woy, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40219"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40219",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-our-lady-of-the-rosary-wyoming",
+      "slug": "church-of-our-lady-of-the-rosary-wyoming",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Rosary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wyoming",
+        "region": "National Capital Region",
+        "formatted": "Wyoming, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40223"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40223",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "au:diocese-of-broken-bay:church-of-st-cecilia-wyong",
+      "slug": "church-of-st-cecilia-wyong",
+      "country_iso2": "au",
+      "jurisdiction_slug": "diocese-of-broken-bay",
+      "jurisdiction_name": "Diocese of Broken Bay",
+      "ecclesiastical_province_slug": "sydney",
+      "ecclesiastical_province_name": "Sydney",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Cecilia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wyong",
+        "region": "National Capital Region",
+        "formatted": "Wyong, National Capital Region, Australia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/40224"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/40224",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

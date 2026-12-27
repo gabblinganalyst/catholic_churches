@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "kr",
+  "jurisdiction": {
+    "id": "kr:diocese-of-daejeon",
+    "slug": "diocese-of-daejeon",
+    "country_iso2": "kr",
+    "name": "Diocese of Daejeon 대전",
+    "short_name": "Daejeon 대전",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Seoul 서울",
+    "ecclesiastical_province_slug": "seoul",
+    "parent_archdiocese_slug": "archdiocese-of-seoul",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/taej0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/taej0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/kr/parishes/diocese-of-daejeon.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

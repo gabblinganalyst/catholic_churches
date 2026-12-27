@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-holy-protection-of-mary-of-phoenix",
+    "slug": "diocese-of-holy-protection-of-mary-of-phoenix",
+    "country_iso2": "us",
+    "name": "Diocese of Holy Protection of Mary of Phoenix",
+    "short_name": "Holy Protection of Mary of Phoenix",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Ruthenian",
+    "ecclesiastical_province_name": "Pittsburgh",
+    "ecclesiastical_province_slug": "pittsburgh",
+    "parent_archdiocese_slug": "archdiocese-of-pittsburgh",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/vann0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/vann0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-holy-protection-of-mary-of-phoenix.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

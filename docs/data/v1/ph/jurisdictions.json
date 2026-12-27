@@ -1,0 +1,4855 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "country_name": "Philippines",
+  "accessed_at": "2026-12-22T07:07:09Z",
+  "cbcp_page_modified": "2026-06-23T16:28:53",
+  "total_jurisdictions": 87,
+  "enriched_jurisdictions": 85,
+  "total_parishes": 3341,
+  "type_counts": {
+    "metropolitan_archdiocese": 16,
+    "suffragan_diocese": 60,
+    "territorial_prelature": 4,
+    "military_ordinariate": 1,
+    "apostolic_vicariate": 6
+  },
+  "ecclesiastical_provinces": [
+    {
+      "slug": "caceres",
+      "name": "Caceres",
+      "jurisdiction_count": 7,
+      "parish_count": 302
+    },
+    {
+      "slug": "cagayan-de-oro",
+      "name": "Cagayan de Oro",
+      "jurisdiction_count": 6,
+      "parish_count": 234
+    },
+    {
+      "slug": "capiz",
+      "name": "Capiz",
+      "jurisdiction_count": 3,
+      "parish_count": 98
+    },
+    {
+      "slug": "cebu",
+      "name": "Cebu",
+      "jurisdiction_count": 5,
+      "parish_count": 374
+    },
+    {
+      "slug": "cotabato",
+      "name": "Cotabato",
+      "jurisdiction_count": 3,
+      "parish_count": 79
+    },
+    {
+      "slug": "davao",
+      "name": "Davao",
+      "jurisdiction_count": 4,
+      "parish_count": 127
+    },
+    {
+      "slug": "jaro",
+      "name": "Jaro",
+      "jurisdiction_count": 5,
+      "parish_count": 255
+    },
+    {
+      "slug": "lingayen-dagupan",
+      "name": "Lingayen-Dagupan",
+      "jurisdiction_count": 6,
+      "parish_count": 173
+    },
+    {
+      "slug": "lipa",
+      "name": "Lipa",
+      "jurisdiction_count": 6,
+      "parish_count": 192
+    },
+    {
+      "slug": "manila",
+      "name": "Manila",
+      "jurisdiction_count": 10,
+      "parish_count": 531
+    },
+    {
+      "slug": "nueva-segovia",
+      "name": "Nueva Segovia",
+      "jurisdiction_count": 4,
+      "parish_count": 135
+    },
+    {
+      "slug": "ozamiz",
+      "name": "Ozamiz",
+      "jurisdiction_count": 5,
+      "parish_count": 129
+    },
+    {
+      "slug": "palo",
+      "name": "Palo",
+      "jurisdiction_count": 5,
+      "parish_count": 199
+    },
+    {
+      "slug": "san-fernando",
+      "name": "San Fernando",
+      "jurisdiction_count": 4,
+      "parish_count": 229
+    },
+    {
+      "slug": "tuguegarao",
+      "name": "Tuguegarao",
+      "jurisdiction_count": 4,
+      "parish_count": 124
+    },
+    {
+      "slug": "zamboanga",
+      "name": "Zamboanga",
+      "jurisdiction_count": 3,
+      "parish_count": 57
+    },
+    {
+      "slug": "immediately-subject-to-holy-see",
+      "name": "Immediately Subject to Holy See",
+      "jurisdiction_count": 7,
+      "parish_count": 103
+    }
+  ],
+  "reconciliation": {
+    "gcatholic_count": 87,
+    "cbcp_row_count": 84,
+    "matched_jurisdiction_count": 81,
+    "unmatched_cbcp_count": 0,
+    "unmatched_gcatholic_jurisdictions": [
+      {
+        "name": "Diocese of Borongan",
+        "slug": "diocese-of-borongan",
+        "type": "suffragan_diocese",
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/boro0"
+      },
+      {
+        "name": "Diocese of Ilagan",
+        "slug": "diocese-of-ilagan",
+        "type": "suffragan_diocese",
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ilag0"
+      },
+      {
+        "name": "Diocese of Kabankalan",
+        "slug": "diocese-of-kabankalan",
+        "type": "suffragan_diocese",
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kaba1"
+      },
+      {
+        "name": "Diocese of Masbate",
+        "slug": "diocese-of-masbate",
+        "type": "suffragan_diocese",
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/masb0"
+      },
+      {
+        "name": "Diocese of Urdaneta",
+        "slug": "diocese-of-urdaneta",
+        "type": "suffragan_diocese",
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/urda0"
+      },
+      {
+        "name": "Apostolic Vicariate of Jolo",
+        "slug": "apostolic-vicariate-of-jolo",
+        "type": "apostolic_vicariate",
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/jolo0"
+      }
+    ],
+    "quarantined_url_count": 3
+  },
+  "jurisdictions": [
+    {
+      "id": "ph:archdiocese-of-caceres",
+      "slug": "archdiocese-of-caceres",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Caceres",
+      "short_name": "Caceres",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "parent_archdiocese_slug": null,
+      "prelate": "Rex Andrew C. Alarcon, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/rex-andrew-c-alarcon-d-d/",
+      "official_website": "https://www.archdioceseofcaceres.org/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/cace0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/cace0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [
+        "Camarines Sur",
+        "Naga",
+        "Naga City"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 96,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-caceres.json"
+    },
+    {
+      "id": "ph:diocese-of-daet",
+      "slug": "diocese-of-daet",
+      "country_iso2": "ph",
+      "name": "Diocese of Daet",
+      "short_name": "Daet",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "parent_archdiocese_slug": "archdiocese-of-caceres",
+      "prelate": "Herman G. Abcede, RCJ",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/herman-g-abcede-rcj/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/pandayannisanjose/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/daet0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/daet0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 31,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-daet.json"
+    },
+    {
+      "id": "ph:diocese-of-legazpi",
+      "slug": "diocese-of-legazpi",
+      "country_iso2": "ph",
+      "name": "Diocese of Legazpi",
+      "short_name": "Legazpi",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "parent_archdiocese_slug": "archdiocese-of-caceres",
+      "prelate": "Joel Z. Baylon, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/joel-z-baylon-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/DioceseofLegazpi",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/lega0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/lega0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Albay",
+        "Legazpi City"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 49,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-legazpi.json"
+    },
+    {
+      "id": "ph:diocese-of-libmanan",
+      "slug": "diocese-of-libmanan",
+      "country_iso2": "ph",
+      "name": "Diocese of Libmanan",
+      "short_name": "Libmanan",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "parent_archdiocese_slug": "archdiocese-of-caceres",
+      "prelate": "Jose R. Rojas, Jr., D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/jose-r-rojas-jr-d-d/",
+      "official_website": "https://libmanandiocese.org/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/libm0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/libm0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 31,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-libmanan.json"
+    },
+    {
+      "id": "ph:diocese-of-masbate",
+      "slug": "diocese-of-masbate",
+      "country_iso2": "ph",
+      "name": "Diocese of Masbate",
+      "short_name": "Masbate",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "parent_archdiocese_slug": "archdiocese-of-caceres",
+      "prelate": null,
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": null,
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/masb0",
+        "cbcp_listed": false
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/masb0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 32,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-masbate.json"
+    },
+    {
+      "id": "ph:diocese-of-sorsogon",
+      "slug": "diocese-of-sorsogon",
+      "country_iso2": "ph",
+      "name": "Diocese of Sorsogon",
+      "short_name": "Sorsogon",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "parent_archdiocese_slug": "archdiocese-of-caceres",
+      "prelate": "Jose Alan V. Dialogo, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/jose-alan-v-dialogo-d-d/",
+      "official_website": null,
+      "social_url": "https://facebook.com/profile.php?id=100064818847681",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sors0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sors0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Sorsogon City"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 32,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-sorsogon.json"
+    },
+    {
+      "id": "ph:diocese-of-virac",
+      "slug": "diocese-of-virac",
+      "country_iso2": "ph",
+      "name": "Diocese of Virac",
+      "short_name": "Virac",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "caceres",
+      "ecclesiastical_province_name": "Caceres",
+      "parent_archdiocese_slug": "archdiocese-of-caceres",
+      "prelate": "Luisito A. Occiano, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/luisito-a-occiano-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/diocese.virac",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/vira0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/vira0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 31,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-virac.json"
+    },
+    {
+      "id": "ph:archdiocese-of-cagayan-de-oro",
+      "slug": "archdiocese-of-cagayan-de-oro",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Cagayan de Oro",
+      "short_name": "Cagayan de Oro",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "parent_archdiocese_slug": null,
+      "prelate": "Jose A. Cabantan, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/jose-a-cabantan-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/ascacdo",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/caga0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/caga0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Cagayan de Oro City",
+        "Misamis Oriental"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 70,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-cagayan-de-oro.json"
+    },
+    {
+      "id": "ph:diocese-of-butuan",
+      "slug": "diocese-of-butuan",
+      "country_iso2": "ph",
+      "name": "Diocese of Butuan",
+      "short_name": "Butuan",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "parent_archdiocese_slug": "archdiocese-of-cagayan-de-oro",
+      "prelate": "Cosme Damian R. Almedilla, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/cosme-damian-r-almedilla-dd/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/bxudiocesecommunications/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/butu0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/butu0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 27,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-butuan.json"
+    },
+    {
+      "id": "ph:diocese-of-malaybalay",
+      "slug": "diocese-of-malaybalay",
+      "country_iso2": "ph",
+      "name": "Diocese of Malaybalay",
+      "short_name": "Malaybalay",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "parent_archdiocese_slug": "archdiocese-of-cagayan-de-oro",
+      "prelate": "Noel P. Pedregosa",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/noel-p-pedregosa/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/DioceseofMalaybalay",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/mala6",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/mala6",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 51,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-malaybalay.json"
+    },
+    {
+      "id": "ph:diocese-of-prosperidad",
+      "slug": "diocese-of-prosperidad",
+      "country_iso2": "ph",
+      "name": "Diocese of Prosperidad",
+      "short_name": "Prosperidad",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "parent_archdiocese_slug": "archdiocese-of-cagayan-de-oro",
+      "prelate": "Ruben C. Labajo, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/ruben-c-labajo-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/profile.php?id=61571854974328",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pros0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/pros0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 25,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-prosperidad.json"
+    },
+    {
+      "id": "ph:diocese-of-surigao",
+      "slug": "diocese-of-surigao",
+      "country_iso2": "ph",
+      "name": "Diocese of Surigao",
+      "short_name": "Surigao",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "parent_archdiocese_slug": "archdiocese-of-cagayan-de-oro",
+      "prelate": "Antonieto D. Cabajog, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/antonieto-d-cabajog-d-d/",
+      "official_website": "https://dioceseofsurigao.org/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/suri0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/suri0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 32,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-surigao.json"
+    },
+    {
+      "id": "ph:diocese-of-tandag",
+      "slug": "diocese-of-tandag",
+      "country_iso2": "ph",
+      "name": "Diocese of Tandag",
+      "short_name": "Tandag",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cagayan-de-oro",
+      "ecclesiastical_province_name": "Cagayan de Oro",
+      "parent_archdiocese_slug": "archdiocese-of-cagayan-de-oro",
+      "prelate": "Raul B. Dael, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/raul-b-dael-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/TandagDiocese",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/tand0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/tand0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 29,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-tandag.json"
+    },
+    {
+      "id": "ph:archdiocese-of-capiz",
+      "slug": "archdiocese-of-capiz",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Capiz",
+      "short_name": "Capiz",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "capiz",
+      "ecclesiastical_province_name": "Capiz",
+      "parent_archdiocese_slug": null,
+      "prelate": "Victor B. Bendico, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/victor-b-bendico-d-d/",
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/capi0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/capi0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Roxas",
+        "Roxas City"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 42,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-capiz.json"
+    },
+    {
+      "id": "ph:diocese-of-kalibo",
+      "slug": "diocese-of-kalibo",
+      "country_iso2": "ph",
+      "name": "Diocese of Kalibo",
+      "short_name": "Kalibo",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "capiz",
+      "ecclesiastical_province_name": "Capiz",
+      "parent_archdiocese_slug": "archdiocese-of-capiz",
+      "prelate": "Cyril B. Villareal, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/cyril-b-villareal-dd/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/dioceseofkalibo/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kali0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kali0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 24,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-kalibo.json"
+    },
+    {
+      "id": "ph:diocese-of-romblon",
+      "slug": "diocese-of-romblon",
+      "country_iso2": "ph",
+      "name": "Diocese of Romblon",
+      "short_name": "Romblon",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "capiz",
+      "ecclesiastical_province_name": "Capiz",
+      "parent_archdiocese_slug": "archdiocese-of-capiz",
+      "prelate": "Narciso V. Abellana, MSC, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/narciso-v-abellana-msc-d-d/",
+      "official_website": null,
+      "social_url": "https://web.facebook.com/profile.php?id=100077345437489",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/romb0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/romb0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 32,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-romblon.json"
+    },
+    {
+      "id": "ph:archdiocese-of-cebu",
+      "slug": "archdiocese-of-cebu",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Cebu",
+      "short_name": "Cebu",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cebu",
+      "ecclesiastical_province_name": "Cebu",
+      "parent_archdiocese_slug": null,
+      "prelate": "Alberto S. Uy, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/alberto-s-uy-d-d/",
+      "official_website": "https://thearchdioceseofcebu.com/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/cebu0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/cebu0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [
+        "Cebu City"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 170,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-cebu.json"
+    },
+    {
+      "id": "ph:diocese-of-dumaguete",
+      "slug": "diocese-of-dumaguete",
+      "country_iso2": "ph",
+      "name": "Diocese of Dumaguete",
+      "short_name": "Dumaguete",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cebu",
+      "ecclesiastical_province_name": "Cebu",
+      "parent_archdiocese_slug": "archdiocese-of-cebu",
+      "prelate": "Julito B. Cortes, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/julito-b-cortes-d-d/",
+      "official_website": null,
+      "social_url": "https://facebook.com/DumagueteDiocese",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/duma0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/duma0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Dumaguete City",
+        "Negros Oriental"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 51,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-dumaguete.json"
+    },
+    {
+      "id": "ph:diocese-of-maasin",
+      "slug": "diocese-of-maasin",
+      "country_iso2": "ph",
+      "name": "Diocese of Maasin",
+      "short_name": "Maasin",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cebu",
+      "ecclesiastical_province_name": "Cebu",
+      "parent_archdiocese_slug": "archdiocese-of-cebu",
+      "prelate": "Precioso D. Cantillas, SDB, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/precioso-d-cantillas-sdb-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/maasindiocese",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/maas0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/maas0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 48,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-maasin.json"
+    },
+    {
+      "id": "ph:diocese-of-tagbilaran",
+      "slug": "diocese-of-tagbilaran",
+      "country_iso2": "ph",
+      "name": "Diocese of Tagbilaran",
+      "short_name": "Tagbilaran",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cebu",
+      "ecclesiastical_province_name": "Cebu",
+      "parent_archdiocese_slug": "archdiocese-of-cebu",
+      "prelate": "Crispin B. Varquez, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/crispin-b-varquez-d-d/",
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/tagb0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/tagb0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Bohol",
+        "Tagbilaran City"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 59,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-tagbilaran.json"
+    },
+    {
+      "id": "ph:diocese-of-talibon",
+      "slug": "diocese-of-talibon",
+      "country_iso2": "ph",
+      "name": "Diocese of Talibon",
+      "short_name": "Talibon",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cebu",
+      "ecclesiastical_province_name": "Cebu",
+      "parent_archdiocese_slug": "archdiocese-of-cebu",
+      "prelate": "Patrick Daniel Y. Parcon, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/patrick-daniel-y-parcon-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/DioceseofTalibon",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/tali1",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/tali1",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 46,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-talibon.json"
+    },
+    {
+      "id": "ph:archdiocese-of-cotabato",
+      "slug": "archdiocese-of-cotabato",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Cotabato",
+      "short_name": "Cotabato",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cotabato",
+      "ecclesiastical_province_name": "Cotabato",
+      "parent_archdiocese_slug": null,
+      "prelate": "Charlie M. Inzon, OMI",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/charlie-m-inzon-omi/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/p/Archdiocese-of-Cotabato-61553646137260/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/cota0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/cota0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 34,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-cotabato.json"
+    },
+    {
+      "id": "ph:diocese-of-kidapawan",
+      "slug": "diocese-of-kidapawan",
+      "country_iso2": "ph",
+      "name": "Diocese of Kidapawan",
+      "short_name": "Kidapawan",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cotabato",
+      "ecclesiastical_province_name": "Cotabato",
+      "parent_archdiocese_slug": "archdiocese-of-cotabato",
+      "prelate": "Jose Colin M. Bagaforo, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/jose-colin-m-bagaforo-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/dioceseofkidapawan",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kida0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kida0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 18,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-kidapawan.json"
+    },
+    {
+      "id": "ph:diocese-of-marbel",
+      "slug": "diocese-of-marbel",
+      "country_iso2": "ph",
+      "name": "Diocese of Marbel",
+      "short_name": "Marbel",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "cotabato",
+      "ecclesiastical_province_name": "Cotabato",
+      "parent_archdiocese_slug": "archdiocese-of-cotabato",
+      "prelate": "Cerilo Alan U. Casicas, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/cerilo-alan-u-casicas-d-d/",
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/marb0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/marb0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "General Santos",
+        "Koronadal",
+        "South Cotabato"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 27,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-marbel.json"
+    },
+    {
+      "id": "ph:archdiocese-of-davao",
+      "slug": "archdiocese-of-davao",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Davao",
+      "short_name": "Davao",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "davao",
+      "ecclesiastical_province_name": "Davao",
+      "parent_archdiocese_slug": null,
+      "prelate": "Romulo G. Valles, D.D.",
+      "additional_cbcp_prelates": [
+        "George B. Rimando, D.D."
+      ],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/romulo-g-valles-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/archdioceseofdavao.official",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/dava0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/dava0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Davao City"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 38,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-davao.json"
+    },
+    {
+      "id": "ph:diocese-of-digos",
+      "slug": "diocese-of-digos",
+      "country_iso2": "ph",
+      "name": "Diocese of Digos",
+      "short_name": "Digos",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "davao",
+      "ecclesiastical_province_name": "Davao",
+      "parent_archdiocese_slug": "archdiocese-of-davao",
+      "prelate": "Guillermo V. Afable, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/guillermo-v-afable-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/sugidofficial/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/digo0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/digo0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 21,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-digos.json"
+    },
+    {
+      "id": "ph:diocese-of-mati",
+      "slug": "diocese-of-mati",
+      "country_iso2": "ph",
+      "name": "Diocese of Mati",
+      "short_name": "Mati",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "davao",
+      "ecclesiastical_province_name": "Davao",
+      "parent_archdiocese_slug": "archdiocese-of-davao",
+      "prelate": "Abel C. Apigo, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/abel-c-apigo-d-d/",
+      "official_website": null,
+      "social_url": "https://facebook.com/theromancatholicofthedioceseofmati",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/mati0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/mati0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 20,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-mati.json"
+    },
+    {
+      "id": "ph:diocese-of-tagum",
+      "slug": "diocese-of-tagum",
+      "country_iso2": "ph",
+      "name": "Diocese of Tagum",
+      "short_name": "Tagum",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "davao",
+      "ecclesiastical_province_name": "Davao",
+      "parent_archdiocese_slug": "archdiocese-of-davao",
+      "prelate": "Medil S. Aseo, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/medil-s-aseo-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/dioceseoftagumditascom",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/tagu0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/tagu0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 48,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-tagum.json"
+    },
+    {
+      "id": "ph:archdiocese-of-jaro",
+      "slug": "archdiocese-of-jaro",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Jaro",
+      "short_name": "Jaro",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "jaro",
+      "ecclesiastical_province_name": "Jaro",
+      "parent_archdiocese_slug": null,
+      "prelate": "Midyphil B. Billones, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/midyphil-b-billones-d-d/",
+      "official_website": "https://www.rcajaro.com/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/jaro0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/jaro0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [
+        "Iloilo",
+        "Iloilo City"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 97,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-jaro.json"
+    },
+    {
+      "id": "ph:diocese-of-bacolod",
+      "slug": "diocese-of-bacolod",
+      "country_iso2": "ph",
+      "name": "Diocese of Bacolod",
+      "short_name": "Bacolod",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "jaro",
+      "ecclesiastical_province_name": "Jaro",
+      "parent_archdiocese_slug": "archdiocese-of-jaro",
+      "prelate": "Louie P. Galbines, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/louie-p-galbines-d-d/",
+      "official_website": "https://bacoloddiocese.org/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/baco0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/baco0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [
+        "Bacolod City",
+        "Negros Occidental"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 76,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-bacolod.json"
+    },
+    {
+      "id": "ph:diocese-of-kabankalan",
+      "slug": "diocese-of-kabankalan",
+      "country_iso2": "ph",
+      "name": "Diocese of Kabankalan",
+      "short_name": "Kabankalan",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "jaro",
+      "ecclesiastical_province_name": "Jaro",
+      "parent_archdiocese_slug": "archdiocese-of-jaro",
+      "prelate": null,
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": null,
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kaba1",
+        "cbcp_listed": false
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kaba1",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 27,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-kabankalan.json"
+    },
+    {
+      "id": "ph:diocese-of-san-carlos",
+      "slug": "diocese-of-san-carlos",
+      "country_iso2": "ph",
+      "name": "Diocese of San Carlos",
+      "short_name": "San Carlos",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "jaro",
+      "ecclesiastical_province_name": "Jaro",
+      "parent_archdiocese_slug": "archdiocese-of-jaro",
+      "prelate": "Gerardo A. Alminaza, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/gerardo-a-alminaza-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/SanCarlosDiocese",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zcar0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zcar0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 30,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-san-carlos.json"
+    },
+    {
+      "id": "ph:diocese-of-san-jose-de-antique",
+      "slug": "diocese-of-san-jose-de-antique",
+      "country_iso2": "ph",
+      "name": "Diocese of San Jose de Antique",
+      "short_name": "San Jose de Antique",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "jaro",
+      "ecclesiastical_province_name": "Jaro",
+      "parent_archdiocese_slug": "archdiocese-of-jaro",
+      "prelate": "Marvyn A. Maceda, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/marvyn-a-maceda-d-d/",
+      "official_website": null,
+      "social_url": "https://facebook.com/p/Diocese-of-San-Jose-de-Antique-100092227122271/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zjos3",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zjos3",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 25,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-san-jose-de-antique.json"
+    },
+    {
+      "id": "ph:archdiocese-of-lingayen-dagupan",
+      "slug": "archdiocese-of-lingayen-dagupan",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Lingayen-Dagupan",
+      "short_name": "Lingayen-Dagupan",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lingayen-dagupan",
+      "ecclesiastical_province_name": "Lingayen-Dagupan",
+      "parent_archdiocese_slug": null,
+      "prelate": "Socrates B. Villegas, D.D.",
+      "additional_cbcp_prelates": [
+        "Fidelis B. Layog, D.D."
+      ],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/socrates-b-villegas-d-d/",
+      "official_website": "https://lingayen-dagupan.org/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ling0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ling0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 44,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-lingayen-dagupan.json"
+    },
+    {
+      "id": "ph:diocese-of-alaminos",
+      "slug": "diocese-of-alaminos",
+      "country_iso2": "ph",
+      "name": "Diocese of Alaminos",
+      "short_name": "Alaminos",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lingayen-dagupan",
+      "ecclesiastical_province_name": "Lingayen-Dagupan",
+      "parent_archdiocese_slug": "archdiocese-of-lingayen-dagupan",
+      "prelate": "Napoleon B. Sipalay, Jr., OP",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/napoleon-b-sipalay-jr-op/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/OfficialPageOfTheDioceseOfAlaminos/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/alam0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/alam0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 21,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-alaminos.json"
+    },
+    {
+      "id": "ph:diocese-of-cabanatuan",
+      "slug": "diocese-of-cabanatuan",
+      "country_iso2": "ph",
+      "name": "Diocese of Cabanatuan",
+      "short_name": "Cabanatuan",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lingayen-dagupan",
+      "ecclesiastical_province_name": "Lingayen-Dagupan",
+      "parent_archdiocese_slug": "archdiocese-of-lingayen-dagupan",
+      "prelate": "Prudencio P. Andaya, CICM, DD",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/prudencio-p-andaya-cicm-dd/",
+      "official_website": null,
+      "social_url": "https://facebook.com/dioceseofcabanatuan",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/caba0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/caba0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 32,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-cabanatuan.json"
+    },
+    {
+      "id": "ph:diocese-of-san-fernando-de-la-union",
+      "slug": "diocese-of-san-fernando-de-la-union",
+      "country_iso2": "ph",
+      "name": "Diocese of San Fernando de La Union",
+      "short_name": "San Fernando de La Union",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lingayen-dagupan",
+      "ecclesiastical_province_name": "Lingayen-Dagupan",
+      "parent_archdiocese_slug": "archdiocese-of-lingayen-dagupan",
+      "prelate": "Daniel O. Presto, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/daniel-o-presto-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/dsfluofficial/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zfer2",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zfer2",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 28,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-san-fernando-de-la-union.json"
+    },
+    {
+      "id": "ph:diocese-of-san-jose-de-nueva-ecija",
+      "slug": "diocese-of-san-jose-de-nueva-ecija",
+      "country_iso2": "ph",
+      "name": "Diocese of San Jose de Nueva Ecija",
+      "short_name": "San Jose de Nueva Ecija",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lingayen-dagupan",
+      "ecclesiastical_province_name": "Lingayen-Dagupan",
+      "parent_archdiocese_slug": "archdiocese-of-lingayen-dagupan",
+      "prelate": "Samuel N. Agcaracar, SVD, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/samuel-n-agcaracar-svd/",
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zjos1",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zjos1",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 21,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-san-jose-de-nueva-ecija.json"
+    },
+    {
+      "id": "ph:diocese-of-urdaneta",
+      "slug": "diocese-of-urdaneta",
+      "country_iso2": "ph",
+      "name": "Diocese of Urdaneta",
+      "short_name": "Urdaneta",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lingayen-dagupan",
+      "ecclesiastical_province_name": "Lingayen-Dagupan",
+      "parent_archdiocese_slug": "archdiocese-of-lingayen-dagupan",
+      "prelate": null,
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": null,
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/urda0",
+        "cbcp_listed": false
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/urda0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 27,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-urdaneta.json"
+    },
+    {
+      "id": "ph:archdiocese-of-lipa",
+      "slug": "archdiocese-of-lipa",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Lipa",
+      "short_name": "Lipa",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "parent_archdiocese_slug": null,
+      "prelate": "Gilbert A. Garcera, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/gilbert-a-garcera-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/archdioceseoflipa",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/lipa0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/lipa0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 71,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-lipa.json"
+    },
+    {
+      "id": "ph:diocese-of-boac",
+      "slug": "diocese-of-boac",
+      "country_iso2": "ph",
+      "name": "Diocese of Boac",
+      "short_name": "Boac",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "parent_archdiocese_slug": "archdiocese-of-lipa",
+      "prelate": "Edwin O. Panergo",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/edwin-o-panergo/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/DioceseofBoac",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/boac0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/boac0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 14,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-boac.json"
+    },
+    {
+      "id": "ph:diocese-of-calapan",
+      "slug": "diocese-of-calapan",
+      "country_iso2": "ph",
+      "name": "Diocese of Calapan",
+      "short_name": "Calapan",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "parent_archdiocese_slug": "archdiocese-of-lipa",
+      "prelate": "Moises M. Cuevas",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/moises-m-cuevas/",
+      "official_website": null,
+      "social_url": "https://facebook.com/DioceseofCalapan",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/cala4",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/cala4",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 24,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-calapan.json"
+    },
+    {
+      "id": "ph:diocese-of-gumaca",
+      "slug": "diocese-of-gumaca",
+      "country_iso2": "ph",
+      "name": "Diocese of Gumaca",
+      "short_name": "Gumaca",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "parent_archdiocese_slug": "archdiocese-of-lipa",
+      "prelate": "Euginius L. Cañete, MJ, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/euginius-l-canete-mj-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/GumacaDiocesePH/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/guma0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/guma0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 29,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-gumaca.json"
+    },
+    {
+      "id": "ph:diocese-of-lucena",
+      "slug": "diocese-of-lucena",
+      "country_iso2": "ph",
+      "name": "Diocese of Lucena",
+      "short_name": "Lucena",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "parent_archdiocese_slug": "archdiocese-of-lipa",
+      "prelate": "Mel Rey M. Uy, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/mel-rey-m-uy-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/RCDLOfficial",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/luce0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/luce0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 34,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-lucena.json"
+    },
+    {
+      "id": "ph:territorial-prelature-of-infanta",
+      "slug": "territorial-prelature-of-infanta",
+      "country_iso2": "ph",
+      "name": "Territorial Prelature of Infanta",
+      "short_name": "Infanta",
+      "type": "territorial_prelature",
+      "type_label": "Territorial Prelature",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "lipa",
+      "ecclesiastical_province_name": "Lipa",
+      "parent_archdiocese_slug": "archdiocese-of-lipa",
+      "prelate": "Dave D. Capucao, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/dave-d-capucao-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/PrelatureInfanta/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/infa0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/infa0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 20,
+      "parishes_url": "./data/v1/ph/parishes/territorial-prelature-of-infanta.json"
+    },
+    {
+      "id": "ph:archdiocese-of-manila",
+      "slug": "archdiocese-of-manila",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Manila",
+      "short_name": "Manila",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "parent_archdiocese_slug": null,
+      "prelate": "Jose F. Cardinal Advincula, Jr.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/jose-f-cardinal-advincula-jr/",
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/mani0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/mani0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 13,
+      "parish_count": 101,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-manila.json"
+    },
+    {
+      "id": "ph:diocese-of-antipolo",
+      "slug": "diocese-of-antipolo",
+      "country_iso2": "ph",
+      "name": "Diocese of Antipolo",
+      "short_name": "Antipolo",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "parent_archdiocese_slug": "archdiocese-of-manila",
+      "prelate": "Ruperto C. Santos, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/ruperto-c-santos-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/antipolodiocese",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/anti4",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/anti4",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Antipolo",
+        "Marikina",
+        "Rizal"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 2,
+      "parish_count": 11,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-antipolo.json"
+    },
+    {
+      "id": "ph:diocese-of-cubao",
+      "slug": "diocese-of-cubao",
+      "country_iso2": "ph",
+      "name": "Diocese of Cubao",
+      "short_name": "Cubao",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "parent_archdiocese_slug": "archdiocese-of-manila",
+      "prelate": "Elias L. Ayuban, Jr., CMF",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/elias-l-ayuban-jr-cmf/",
+      "official_website": "https://dioceseofcubao.ph/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/cuba0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/cuba0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 6,
+      "parish_count": 51,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-cubao.json"
+    },
+    {
+      "id": "ph:diocese-of-imus",
+      "slug": "diocese-of-imus",
+      "country_iso2": "ph",
+      "name": "Diocese of Imus",
+      "short_name": "Imus",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "parent_archdiocese_slug": "archdiocese-of-manila",
+      "prelate": "Reynaldo G. Evangelista, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/reynaldo-g-evangelista-d-d/",
+      "official_website": "https://www.dioceseofimus.org/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/imus0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/imus0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [
+        "Cavite"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 79,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-imus.json"
+    },
+    {
+      "id": "ph:diocese-of-kalookan",
+      "slug": "diocese-of-kalookan",
+      "country_iso2": "ph",
+      "name": "Diocese of Kalookan",
+      "short_name": "Kalookan",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "parent_archdiocese_slug": "archdiocese-of-manila",
+      "prelate": "Pablo Virgilio S. Cardinal David",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/pablo-virgilio-s-cardinal-david/",
+      "official_website": "https://dioceseofkalookan.ph/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kalo1",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kalo1",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 5,
+      "parish_count": 27,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-kalookan.json"
+    },
+    {
+      "id": "ph:diocese-of-malolos",
+      "slug": "diocese-of-malolos",
+      "country_iso2": "ph",
+      "name": "Diocese of Malolos",
+      "short_name": "Malolos",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "parent_archdiocese_slug": "archdiocese-of-manila",
+      "prelate": "Dennis C. Villarojo, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/dennis-c-villarojo-d-d/",
+      "official_website": "https://dioceseofmalolos.ph/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/malo0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/malo0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [
+        "Bulacan",
+        "Malolos",
+        "Valenzuela"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 1,
+      "parish_count": 11,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-malolos.json"
+    },
+    {
+      "id": "ph:diocese-of-novaliches",
+      "slug": "diocese-of-novaliches",
+      "country_iso2": "ph",
+      "name": "Diocese of Novaliches",
+      "short_name": "Novaliches",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "parent_archdiocese_slug": "archdiocese-of-manila",
+      "prelate": "Most Rev. Roberto O. Gaa",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/most-rev-roberto-o-gaa/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/NovalichesDiocese",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/nova3",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/nova3",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 11,
+      "parish_count": 68,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-novaliches.json"
+    },
+    {
+      "id": "ph:diocese-of-paranaque",
+      "slug": "diocese-of-paranaque",
+      "country_iso2": "ph",
+      "name": "Diocese of Parañaque",
+      "short_name": "Parañaque",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "parent_archdiocese_slug": "archdiocese-of-manila",
+      "prelate": "Jesse E. Mercado, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/jesse-e-mercado-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/romancatholicdop",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/para9",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/para9",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 6,
+      "parish_count": 55,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-paranaque.json"
+    },
+    {
+      "id": "ph:diocese-of-pasig",
+      "slug": "diocese-of-pasig",
+      "country_iso2": "ph",
+      "name": "Diocese of Pasig",
+      "short_name": "Pasig",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "parent_archdiocese_slug": "archdiocese-of-manila",
+      "prelate": "Mylo Hubert C. Vergara, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/mylo-hubert-c-vergara-d-d/",
+      "official_website": "https://dioceseofpasig.org/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pasi0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/pasi0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 4,
+      "parish_count": 35,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-pasig.json"
+    },
+    {
+      "id": "ph:diocese-of-san-pablo",
+      "slug": "diocese-of-san-pablo",
+      "country_iso2": "ph",
+      "name": "Diocese of San Pablo",
+      "short_name": "San Pablo",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "parent_archdiocese_slug": "archdiocese-of-manila",
+      "prelate": "Marcelino Antonio M. Maralit, Jr., D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/marcelino-antonio-m-maralit-jr-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/RomanCatholicLaguna",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zpab0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zpab0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Laguna"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 93,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-san-pablo.json"
+    },
+    {
+      "id": "ph:archdiocese-of-nueva-segovia",
+      "slug": "archdiocese-of-nueva-segovia",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Nueva Segovia",
+      "short_name": "Nueva Segovia",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "parent_archdiocese_slug": null,
+      "prelate": "Marlo M. Peralta, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/marlo-m-peralta-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/ArchdioceseofNuevaSegovia/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/nseg0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/nseg0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Ilocos Sur",
+        "Vigan"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 45,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-nueva-segovia.json"
+    },
+    {
+      "id": "ph:diocese-of-baguio",
+      "slug": "diocese-of-baguio",
+      "country_iso2": "ph",
+      "name": "Diocese of Baguio",
+      "short_name": "Baguio",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "parent_archdiocese_slug": "archdiocese-of-nueva-segovia",
+      "prelate": "Rafael T. Cruz, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/rafael-t-cruz-d-d/",
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bagu0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bagu0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Baguio City",
+        "Benguet"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 35,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-baguio.json"
+    },
+    {
+      "id": "ph:diocese-of-bangued",
+      "slug": "diocese-of-bangued",
+      "country_iso2": "ph",
+      "name": "Diocese of Bangued",
+      "short_name": "Bangued",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "parent_archdiocese_slug": "archdiocese-of-nueva-segovia",
+      "prelate": "Leopoldo C. Jaucian, SVD, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/leopoldo-c-jaucian-svd-d-d/",
+      "official_website": null,
+      "social_url": "https://facebook.com/DioceseOfBangued",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bang4",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bang4",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 24,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-bangued.json"
+    },
+    {
+      "id": "ph:diocese-of-laoag",
+      "slug": "diocese-of-laoag",
+      "country_iso2": "ph",
+      "name": "Diocese of Laoag",
+      "short_name": "Laoag",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "nueva-segovia",
+      "ecclesiastical_province_name": "Nueva Segovia",
+      "parent_archdiocese_slug": "archdiocese-of-nueva-segovia",
+      "prelate": "Renato P. Mayugba, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/renato-p-mayugba-d-d/",
+      "official_website": null,
+      "social_url": "https://facebook.com/romancatholicdioceseoflaoag/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/laoa0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/laoa0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 31,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-laoag.json"
+    },
+    {
+      "id": "ph:archdiocese-of-ozamiz",
+      "slug": "archdiocese-of-ozamiz",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Ozamiz",
+      "short_name": "Ozamiz",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "parent_archdiocese_slug": null,
+      "prelate": "Martin S. Jumoad, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/martin-s-jumoad-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/ArchidioecesisOzamisanus/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ozam0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ozam0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 27,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-ozamiz.json"
+    },
+    {
+      "id": "ph:diocese-of-dipolog",
+      "slug": "diocese-of-dipolog",
+      "country_iso2": "ph",
+      "name": "Diocese of Dipolog",
+      "short_name": "Dipolog",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "parent_archdiocese_slug": "archdiocese-of-ozamiz",
+      "prelate": "Severo C. Caermare, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/severo-c-caermare-d-d/",
+      "official_website": "https://romancatholicdipolog.wordpress.com/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/dipo0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/dipo0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 44,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-dipolog.json"
+    },
+    {
+      "id": "ph:diocese-of-iligan",
+      "slug": "diocese-of-iligan",
+      "country_iso2": "ph",
+      "name": "Diocese of Iligan",
+      "short_name": "Iligan",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "parent_archdiocese_slug": "archdiocese-of-ozamiz",
+      "prelate": "David William V. Antonio, D.D.",
+      "additional_cbcp_prelates": [
+        "Jose R. Rapadas III, D.D."
+      ],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/david-william-v-antonio-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/dioceseofiligan/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ilig0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ilig0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 28,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-iligan.json"
+    },
+    {
+      "id": "ph:diocese-of-pagadian",
+      "slug": "diocese-of-pagadian",
+      "country_iso2": "ph",
+      "name": "Diocese of Pagadian",
+      "short_name": "Pagadian",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "parent_archdiocese_slug": "archdiocese-of-ozamiz",
+      "prelate": "Ronald Anthony P. Timoner",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/ronald-anthony-p-timoner/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/DioceseOfPagadianOfficial",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/paga0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/paga0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 24,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-pagadian.json"
+    },
+    {
+      "id": "ph:territorial-prelature-of-marawi",
+      "slug": "territorial-prelature-of-marawi",
+      "country_iso2": "ph",
+      "name": "Territorial Prelature of Marawi",
+      "short_name": "Marawi",
+      "type": "territorial_prelature",
+      "type_label": "Territorial Prelature",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "ozamiz",
+      "ecclesiastical_province_name": "Ozamiz",
+      "parent_archdiocese_slug": "archdiocese-of-ozamiz",
+      "prelate": "Edwin A. de la Peña, MSP, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/edwin-a-de-la-pena-msp-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/PrelatureofMarawi",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/mara5",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/mara5",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 6,
+      "parishes_url": "./data/v1/ph/parishes/territorial-prelature-of-marawi.json"
+    },
+    {
+      "id": "ph:archdiocese-of-palo",
+      "slug": "archdiocese-of-palo",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Palo",
+      "short_name": "Palo",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "parent_archdiocese_slug": null,
+      "prelate": "John F. Du, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/john-f-du-d-d/",
+      "official_website": "https://archdioceseofpalo.org/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/palo0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/palo0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [
+        "Leyte",
+        "Tacloban"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 86,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-palo.json"
+    },
+    {
+      "id": "ph:diocese-of-borongan",
+      "slug": "diocese-of-borongan",
+      "country_iso2": "ph",
+      "name": "Diocese of Borongan",
+      "short_name": "Borongan",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "parent_archdiocese_slug": "archdiocese-of-palo",
+      "prelate": null,
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": null,
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/boro0",
+        "cbcp_listed": false
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/boro0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 34,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-borongan.json"
+    },
+    {
+      "id": "ph:diocese-of-calbayog",
+      "slug": "diocese-of-calbayog",
+      "country_iso2": "ph",
+      "name": "Diocese of Calbayog",
+      "short_name": "Calbayog",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "parent_archdiocese_slug": "archdiocese-of-palo",
+      "prelate": "Isabelo C. Abarquez, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/isabelo-c-abarquez-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/ECODESAMAR",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/calb0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/calb0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 34,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-calbayog.json"
+    },
+    {
+      "id": "ph:diocese-of-catarman",
+      "slug": "diocese-of-catarman",
+      "country_iso2": "ph",
+      "name": "Diocese of Catarman",
+      "short_name": "Catarman",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "parent_archdiocese_slug": "archdiocese-of-palo",
+      "prelate": "Nolly C. Buco, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/nolly-c-buco-d-d/",
+      "official_website": null,
+      "social_url": "https://facebook.com/DioceseOfCatarman50",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/cata3",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/cata3",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 29,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-catarman.json"
+    },
+    {
+      "id": "ph:diocese-of-naval",
+      "slug": "diocese-of-naval",
+      "country_iso2": "ph",
+      "name": "Diocese of Naval",
+      "short_name": "Naval",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "palo",
+      "ecclesiastical_province_name": "Palo",
+      "parent_archdiocese_slug": "archdiocese-of-palo",
+      "prelate": "Rex C. Ramirez, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/rex-c-ramirez-d-d/",
+      "official_website": null,
+      "social_url": "https://facebook.com/NavalDiocese",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/nava0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/nava0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 16,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-naval.json"
+    },
+    {
+      "id": "ph:archdiocese-of-san-fernando",
+      "slug": "archdiocese-of-san-fernando",
+      "country_iso2": "ph",
+      "name": "Archdiocese of San Fernando",
+      "short_name": "San Fernando",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "san-fernando",
+      "ecclesiastical_province_name": "San Fernando",
+      "parent_archdiocese_slug": null,
+      "prelate": "Florentino G. Lavarias, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/florentino-g-lavarias-d-d/",
+      "official_website": null,
+      "social_url": "https://facebook.com/rcasfp/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zfer0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zfer0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 98,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-san-fernando.json"
+    },
+    {
+      "id": "ph:diocese-of-balanga",
+      "slug": "diocese-of-balanga",
+      "country_iso2": "ph",
+      "name": "Diocese of Balanga",
+      "short_name": "Balanga",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "san-fernando",
+      "ecclesiastical_province_name": "San Fernando",
+      "parent_archdiocese_slug": "archdiocese-of-san-fernando",
+      "prelate": "Rufino C. Sescon Jr., D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/rufino-c-sescon-jr-d-d/",
+      "official_website": null,
+      "social_url": "https://facebook.com/balangadiocese/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bala0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bala0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 40,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-balanga.json"
+    },
+    {
+      "id": "ph:diocese-of-iba",
+      "slug": "diocese-of-iba",
+      "country_iso2": "ph",
+      "name": "Diocese of Iba",
+      "short_name": "Iba",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "san-fernando",
+      "ecclesiastical_province_name": "San Fernando",
+      "parent_archdiocese_slug": "archdiocese-of-san-fernando",
+      "prelate": "Bartolome G. Santos, Jr, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/bartolome-g-santos-jr-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/DioceseOfIba/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ibaz0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ibaz0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 27,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-iba.json"
+    },
+    {
+      "id": "ph:diocese-of-tarlac",
+      "slug": "diocese-of-tarlac",
+      "country_iso2": "ph",
+      "name": "Diocese of Tarlac",
+      "short_name": "Tarlac",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "san-fernando",
+      "ecclesiastical_province_name": "San Fernando",
+      "parent_archdiocese_slug": "archdiocese-of-san-fernando",
+      "prelate": "Roberto C. Mallari, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/roberto-c-mallari-dd/",
+      "official_website": "https://dioceseoftarlac.com/",
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/tarl0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/tarl0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "official_website"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 64,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-tarlac.json"
+    },
+    {
+      "id": "ph:archdiocese-of-tuguegarao",
+      "slug": "archdiocese-of-tuguegarao",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Tuguegarao",
+      "short_name": "Tuguegarao",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "tuguegarao",
+      "ecclesiastical_province_name": "Tuguegarao",
+      "parent_archdiocese_slug": null,
+      "prelate": "Ricardo L. Baccay, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/ricardo-l-baccay-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/ArchdioceseofTuguegaraoOfficial/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/tugu0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/tugu0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 55,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-tuguegarao.json"
+    },
+    {
+      "id": "ph:diocese-of-bayombong",
+      "slug": "diocese-of-bayombong",
+      "country_iso2": "ph",
+      "name": "Diocese of Bayombong",
+      "short_name": "Bayombong",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "tuguegarao",
+      "ecclesiastical_province_name": "Tuguegarao",
+      "parent_archdiocese_slug": "archdiocese-of-tuguegarao",
+      "prelate": "Jose Elmer I. Mangalinao, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/jose-elmer-i-mangalinao-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/bayombongchancery",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bayo0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bayo0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 21,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-bayombong.json"
+    },
+    {
+      "id": "ph:diocese-of-ilagan",
+      "slug": "diocese-of-ilagan",
+      "country_iso2": "ph",
+      "name": "Diocese of Ilagan",
+      "short_name": "Ilagan",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "tuguegarao",
+      "ecclesiastical_province_name": "Tuguegarao",
+      "parent_archdiocese_slug": "archdiocese-of-tuguegarao",
+      "prelate": null,
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": null,
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ilag0",
+        "cbcp_listed": false
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ilag0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 41,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-ilagan.json"
+    },
+    {
+      "id": "ph:territorial-prelature-of-batanes",
+      "slug": "territorial-prelature-of-batanes",
+      "country_iso2": "ph",
+      "name": "Territorial Prelature of Batanes",
+      "short_name": "Batanes",
+      "type": "territorial_prelature",
+      "type_label": "Territorial Prelature",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "tuguegarao",
+      "ecclesiastical_province_name": "Tuguegarao",
+      "parent_archdiocese_slug": "archdiocese-of-tuguegarao",
+      "prelate": "Danilo B. Ulep, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/danilo-b-ulep-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/PrelatureOfBatanes",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bata1",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bata1",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Basco",
+        "Batanes"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 7,
+      "parishes_url": "./data/v1/ph/parishes/territorial-prelature-of-batanes.json"
+    },
+    {
+      "id": "ph:archdiocese-of-zamboanga",
+      "slug": "archdiocese-of-zamboanga",
+      "country_iso2": "ph",
+      "name": "Archdiocese of Zamboanga",
+      "short_name": "Zamboanga",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "zamboanga",
+      "ecclesiastical_province_name": "Zamboanga",
+      "parent_archdiocese_slug": null,
+      "prelate": "Julius S. Tonel, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/julius-s-tonel-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/RCAZSoccom1910/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zamb0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zamb0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [
+        "Zamboanga City"
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 24,
+      "parishes_url": "./data/v1/ph/parishes/archdiocese-of-zamboanga.json"
+    },
+    {
+      "id": "ph:diocese-of-ipil",
+      "slug": "diocese-of-ipil",
+      "country_iso2": "ph",
+      "name": "Diocese of Ipil",
+      "short_name": "Ipil",
+      "type": "suffragan_diocese",
+      "type_label": "Suffragan Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "zamboanga",
+      "ecclesiastical_province_name": "Zamboanga",
+      "parent_archdiocese_slug": "archdiocese-of-zamboanga",
+      "prelate": "Glenn M. Corsiga, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/glenn-m-corsiga-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/rcdioceseofipil",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ipil0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/ipil0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 23,
+      "parishes_url": "./data/v1/ph/parishes/diocese-of-ipil.json"
+    },
+    {
+      "id": "ph:territorial-prelature-of-isabela",
+      "slug": "territorial-prelature-of-isabela",
+      "country_iso2": "ph",
+      "name": "Territorial Prelature of Isabela",
+      "short_name": "Isabela",
+      "type": "territorial_prelature",
+      "type_label": "Territorial Prelature",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "zamboanga",
+      "ecclesiastical_province_name": "Zamboanga",
+      "parent_archdiocese_slug": "archdiocese-of-zamboanga",
+      "prelate": "Leo M. Dalmao, CMF",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/leo-m-dalmao-cmf/",
+      "official_website": null,
+      "social_url": "https://facebook.com/profile.php?id=100068533110913",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/isab0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/isab0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 10,
+      "parishes_url": "./data/v1/ph/parishes/territorial-prelature-of-isabela.json"
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-bontoc-lagawe",
+      "slug": "apostolic-vicariate-of-bontoc-lagawe",
+      "country_iso2": "ph",
+      "name": "Apostolic Vicariate of Bontoc-Lagawe",
+      "short_name": "Bontoc-Lagawe",
+      "type": "apostolic_vicariate",
+      "type_label": "Apostolic Vicariate",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "parent_archdiocese_slug": null,
+      "prelate": "Valentin C. Dimoc, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/valentin-c-dimoc-d-d/",
+      "official_website": null,
+      "social_url": "https://facebook.com/APOSTOLICVICARIATEOFBONLAG",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bont0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bont0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 22,
+      "parishes_url": "./data/v1/ph/parishes/apostolic-vicariate-of-bontoc-lagawe.json"
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-jolo",
+      "slug": "apostolic-vicariate-of-jolo",
+      "country_iso2": "ph",
+      "name": "Apostolic Vicariate of Jolo",
+      "short_name": "Jolo",
+      "type": "apostolic_vicariate",
+      "type_label": "Apostolic Vicariate",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": null,
+      "official_website": null,
+      "social_url": null,
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/jolo0",
+        "cbcp_listed": false
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/jolo0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 6,
+      "parishes_url": "./data/v1/ph/parishes/apostolic-vicariate-of-jolo.json"
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-puerto-princesa",
+      "slug": "apostolic-vicariate-of-puerto-princesa",
+      "country_iso2": "ph",
+      "name": "Apostolic Vicariate of Puerto Princesa",
+      "short_name": "Puerto Princesa",
+      "type": "apostolic_vicariate",
+      "type_label": "Apostolic Vicariate",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "parent_archdiocese_slug": null,
+      "prelate": "Socrates C. Mesiona, MSP, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/socrates-c-mesiona-msp-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/AVPP.Ugnayan",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/puer8",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/puer8",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 32,
+      "parishes_url": "./data/v1/ph/parishes/apostolic-vicariate-of-puerto-princesa.json"
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-san-jose-in-mindoro",
+      "slug": "apostolic-vicariate-of-san-jose-in-mindoro",
+      "country_iso2": "ph",
+      "name": "Apostolic Vicariate of San Jose in Mindoro",
+      "short_name": "San Jose in Mindoro",
+      "type": "apostolic_vicariate",
+      "type_label": "Apostolic Vicariate",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "parent_archdiocese_slug": null,
+      "prelate": "Pablito M. Tagura, SVD, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/pablito-m-tagura-svd-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/p/Roman-Catholic-Apostolic-Vicariate-of-San-Jose-Mindoro-100079379336373/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/zjosa",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/zjosa",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/ph/parishes/apostolic-vicariate-of-san-jose-in-mindoro.json"
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-tabuk",
+      "slug": "apostolic-vicariate-of-tabuk",
+      "country_iso2": "ph",
+      "name": "Apostolic Vicariate of Tabuk",
+      "short_name": "Tabuk",
+      "type": "apostolic_vicariate",
+      "type_label": "Apostolic Vicariate",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "parent_archdiocese_slug": null,
+      "prelate": "Sean B. Mejia, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/sean-b-mejia-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/p/Apostolic-Vicariate-of-Tabuk-100094731769168/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/tabu0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/tabu0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 21,
+      "parishes_url": "./data/v1/ph/parishes/apostolic-vicariate-of-tabuk.json"
+    },
+    {
+      "id": "ph:apostolic-vicariate-of-taytay",
+      "slug": "apostolic-vicariate-of-taytay",
+      "country_iso2": "ph",
+      "name": "Apostolic Vicariate of Taytay",
+      "short_name": "Taytay",
+      "type": "apostolic_vicariate",
+      "type_label": "Apostolic Vicariate",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "parent_archdiocese_slug": null,
+      "prelate": "Broderick S. Pabillo, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/broderick-s-pabillo-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/taytayvicariate/",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/tayt0",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/tayt0",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 22,
+      "parishes_url": "./data/v1/ph/parishes/apostolic-vicariate-of-taytay.json"
+    },
+    {
+      "id": "ph:military-ordinariate-of-the-philippines",
+      "slug": "military-ordinariate-of-the-philippines",
+      "country_iso2": "ph",
+      "name": "Military Ordinariate of the Philippines",
+      "short_name": "Military Ordinariate of the Philippines",
+      "type": "military_ordinariate",
+      "type_label": "Military Ordinariate",
+      "rite": "Roman",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "parent_archdiocese_slug": null,
+      "prelate": "Oscar Jaime L. Florencio, D.D.",
+      "additional_cbcp_prelates": [],
+      "cbcp_bishop_url": "https://cbcp.ph/bishops/oscar-jaime-l-florencio-d-d/",
+      "official_website": null,
+      "social_url": "https://www.facebook.com/MilitaryOrdinariateofthePhilippines",
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/phil2",
+        "cbcp_listed": true
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic_ph",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/phil2",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "third_party_attribution",
+          "fields": [
+            "name",
+            "type",
+            "rite",
+            "ecclesiastical_province_name"
+          ]
+        },
+        {
+          "source_id": "cbcp_jurisdictions",
+          "source_name": "CBCP Official Jurisdictions Directory",
+          "source_url": "https://cbcp.ph/jurisdictions/",
+          "accessed_at": "2026-12-22T07:07:09Z",
+          "license": "first_party_public_directory",
+          "fields": [
+            "prelate",
+            "cbcp_bishop_url",
+            "social_url"
+          ]
+        }
+      ],
+      "aliases": [],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/ph/parishes/military-ordinariate-of-the-philippines.json"
+    }
+  ]
+}

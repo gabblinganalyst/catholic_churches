@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-birmingham",
+    "slug": "diocese-of-birmingham",
+    "country_iso2": "us",
+    "name": "Diocese of Birmingham",
+    "short_name": "Birmingham",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Mobile",
+    "ecclesiastical_province_slug": "mobile",
+    "parent_archdiocese_slug": "archdiocese-of-mobile",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/birm1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/birm1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-birmingham.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

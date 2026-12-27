@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "au",
+  "jurisdiction": {
+    "id": "au:diocese-of-saint-thomas-the-apostle-of-melbourne",
+    "slug": "diocese-of-saint-thomas-the-apostle-of-melbourne",
+    "country_iso2": "au",
+    "name": "Diocese of Saint Thomas the Apostle of Melbourne",
+    "short_name": "Saint Thomas the Apostle of Melbourne",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Syro-Malabar",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/ztho4"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/ztho4",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/au/parishes/diocese-of-saint-thomas-the-apostle-of-melbourne.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

@@ -1,0 +1,4684 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:diocese-of-cubao",
+    "slug": "diocese-of-cubao",
+    "country_iso2": "ph",
+    "name": "Diocese of Cubao",
+    "short_name": "Cubao",
+    "type": "suffragan_diocese",
+    "type_label": "Suffragan Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "manila",
+    "ecclesiastical_province_name": "Manila",
+    "parent_archdiocese_slug": "archdiocese-of-manila",
+    "prelate": "Elias L. Ayuban, Jr., CMF",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/elias-l-ayuban-jr-cmf/",
+    "official_website": "https://dioceseofcubao.ph/",
+    "social_url": null,
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/cuba0",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/cuba0",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "official_website"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 6,
+    "parish_count": 51,
+    "parishes_url": "./data/v1/ph/parishes/diocese-of-cubao.json"
+  },
+  "vicariates": [
+    {
+      "slug": "holy-family",
+      "name": "Holy Family",
+      "parish_count": 8
+    },
+    {
+      "slug": "our-lady-of-perpetual-help",
+      "name": "Our Lady of Perpetual Help",
+      "parish_count": 7
+    },
+    {
+      "slug": "san-pedro-bautista",
+      "name": "San Pedro Bautista",
+      "parish_count": 8
+    },
+    {
+      "slug": "santa-rita-de-cascia",
+      "name": "Santa Rita de Cascia",
+      "parish_count": 9
+    },
+    {
+      "slug": "santo-nino",
+      "name": "Santo Niño",
+      "parish_count": 10
+    },
+    {
+      "slug": "st-joseph",
+      "name": "St. Joseph",
+      "parish_count": 7
+    }
+  ],
+  "parish_count": 51,
+  "parishes": [
+    {
+      "id": "ph:diocese-of-cubao:church-of-christ-the-king",
+      "slug": "church-of-christ-the-king",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-perpetual-help",
+      "vicariate_name": "Our Lady of Perpetual Help",
+      "name": "Church of Christ the King",
+      "alt_name": null,
+      "short_name": "Christ the King",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Greenmeadows Ave., Quezon, City"
+      },
+      "geo": {
+        "lat": 14.601437,
+        "lng": 121.072437,
+        "plus_code": "7Q63J32C+HX"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Arthur Opiniano",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "christtheking@dioceseofcubao.ph, ctkgreenmeadows@yahoo.com.ph",
+        "phone": "Tels: (02) 8633-0280; 8638-4838; Telefax: (02) 8687-1909",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://christthekingparish.ph/",
+        "newsletter_url": "https://christthekingparish.ph/the-herald-newsletter/",
+        "events_url": "https://christthekingparish.ph/the-herald-newsletter/",
+        "rss_url": "https://christthekingparish.ph/feed/",
+        "socials": {
+          "facebook": "https://www.facebook.com/CTKPGreenmeadows/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62157"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://christthekingparish.ph/",
+        "office_phone": "https://christthekingparish.ph/",
+        "office_email": "https://christthekingparish.ph/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62157"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62157",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://christthekingparish.ph/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-christ-the-king-quezon-city",
+      "slug": "church-of-christ-the-king-quezon-city",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of Christ the King",
+      "alt_name": null,
+      "short_name": "Christ the King",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Greenmeadows Ave., Quezon, City"
+      },
+      "geo": {
+        "lat": 14.654938,
+        "lng": 121.023562,
+        "plus_code": "7Q63M23F+XC"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Arthur Opiniano",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "christtheking@dioceseofcubao.ph, ctkgreenmeadows@yahoo.com.ph",
+        "phone": "Tels: (02) 8633-0280; 8638-4838; Telefax: (02) 8687-1909",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://christthekingparish.ph/",
+        "newsletter_url": "https://christthekingparish.ph/the-herald-newsletter/",
+        "events_url": "https://christthekingparish.ph/the-herald-newsletter/",
+        "rss_url": "https://christthekingparish.ph/feed/",
+        "socials": {
+          "facebook": "https://www.facebook.com/CTKPGreenmeadows/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62168"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://christthekingparish.ph/",
+        "office_phone": "https://christthekingparish.ph/",
+        "office_email": "https://christthekingparish.ph/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62168"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62168",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://christthekingparish.ph/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-our-lady-of-pentecost",
+      "slug": "church-of-our-lady-of-pentecost",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of Our Lady of Pentecost",
+      "alt_name": null,
+      "short_name": "Our Lady of Pentecost",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "12F. Dela Rosa cor. Salvador Sts. Varsity Hills Brgy. Loyola Heights Quezon, City"
+      },
+      "geo": {
+        "lat": 14.639937,
+        "lng": 121.072437,
+        "plus_code": "7Q63J3QC+XX"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 09:00am, 06:30pm",
+          "Sunday: 06:30am (Filipino), 08:00am, 09:30am, 12:00pm, 04:00pm (Filipino), 05:30pm, 07:00pm",
+          "Weekdays: 06:30am, 09:00am"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Herbert Santos",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "pentecost@dioceseofcubao.ph, olpp.cubao@gmail.com",
+        "phone": "Tel: (02) 3434-2397; Telefax: (02) 8926-0665",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://ourladyofpentecostparish.wordpress.com/",
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": "https://ourladyofpentecostparish.wordpress.com/feed/",
+        "socials": {
+          "facebook": "https://www.facebook.com/ourladyofpentecostparish/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62178"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://ourladyofpentecostparish.wordpress.com/",
+        "office_phone": "https://ourladyofpentecostparish.wordpress.com/",
+        "office_email": "https://ourladyofpentecostparish.wordpress.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62178"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62178",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53662",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://ourladyofpentecostparish.wordpress.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-santo-cristo-de-bungad",
+      "slug": "church-of-santo-cristo-de-bungad",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of Santo Cristo de Bungad",
+      "alt_name": null,
+      "short_name": "Santo Cristo de Bungad",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "144 M.H Del Pillar St. Brgy Bunsad, San Fransisco Del Monte 1105 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.651313,
+        "lng": 121.025062,
+        "plus_code": "7Q63M22G+G2"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Victor William Garcia",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stocristodebungad@dioceseofcubao.ph",
+        "phone": "(02) 8371-0056",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://santocristodebungadparish.wordpress.com/",
+        "newsletter_url": null,
+        "events_url": "https://santocristodebungadparish.wordpress.com/category/parish-news/",
+        "rss_url": "https://santocristodebungadparish.wordpress.com/feed/",
+        "socials": {
+          "facebook": "https://www.facebook.com/pages/Jesuit-Communications/48883086190",
+          "x": "https://twitter.com/stocristoparish"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62165"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://santocristodebungadparish.wordpress.com/",
+        "office_phone": "https://santocristodebungadparish.wordpress.com/",
+        "office_email": "https://santocristodebungadparish.wordpress.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62165"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62165",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://santocristodebungadparish.wordpress.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-hearts-of-jesus-and-mary",
+      "slug": "church-of-the-hearts-of-jesus-and-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of the Hearts of Jesus and Mary",
+      "alt_name": null,
+      "short_name": "Hearts of Jesus and Mary",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Bulletin St. corner Daily mirror St. West Triangle Quezon, City"
+      },
+      "geo": {
+        "lat": 14.643312,
+        "lng": 121.030437,
+        "plus_code": "7Q63J2VJ+85"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Friday: 12:15pm",
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 06:30am, 09:00am, 11:00am, 05:00pm, 06:30pm",
+          "Weekdays: 06:30am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Arnel Recinto",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "heartsofjesusandmary@dioceseofcubao.ph, parishoftheheartsofjesusandmary@yahoo.com",
+        "phone": "Tel: (02) 8573-0180; Fax: (02) 8371-9102",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://parishoftheheartsofjesusandmary.wordpress.com/",
+        "newsletter_url": "https://parishoftheheartsofjesusandmary.wordpress.com/pamayananzones/bulletin/",
+        "events_url": "https://parishoftheheartsofjesusandmary.wordpress.com/pamayananzones/evening-news/",
+        "rss_url": "https://parishoftheheartsofjesusandmary.wordpress.com/feed/",
+        "socials": {
+          "facebook": "https://www.facebook.com/HJMPOFFICIAL/",
+          "instagram": "https://instagram.com/hearts_of_jesus_and_mary",
+          "x": "https://twitter.com/HeartsJMParish"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62169"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://parishoftheheartsofjesusandmary.wordpress.com/",
+        "office_phone": "https://parishoftheheartsofjesusandmary.wordpress.com/",
+        "office_email": "https://parishoftheheartsofjesusandmary.wordpress.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62169"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62169",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53646",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://parishoftheheartsofjesusandmary.wordpress.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-holy-family-62183",
+      "slug": "church-of-the-holy-family-62183",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": "Holy Family",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "K-1 cor. K-7th Sts., Kamias Quezon City"
+      },
+      "geo": {
+        "lat": 14.631437,
+        "lng": 121.052437,
+        "plus_code": "7Q63J3J2+HX"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Monday: 06:30am, 06:30pm",
+          "Tuesday: 06:30am, 06:30pm",
+          "Wednesday: 06:30am, 06:30pm",
+          "Thursday: 06:30am, 06:30pm",
+          "Friday: 06:30am, 06:30pm",
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 06:00am (Filipino), 08:00am (English), 10:00am (English), 03:00pm, 04:00pm (Filipino), 06:00pm (English), 07:15pm (English)"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jover Domanico",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "holyfamilykamias@dioceseofcubao.ph, holyfamilykamias.dioceseofcubao@yahoo.com",
+        "phone": "(02) 8929-5280",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://www.holyfamilyparish-kamias.org/",
+        "newsletter_url": null,
+        "events_url": "https://www.holyfamilyparish-kamias.org/announcements",
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/Holy-Family-Parish-Kamias"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62183"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://www.holyfamilyparish-kamias.org/",
+        "office_phone": "https://www.holyfamilyparish-kamias.org/",
+        "office_email": "https://www.holyfamilyparish-kamias.org/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62183"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62183",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://www.holyfamilyparish-kamias.org/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-immaculate-heart-of-mary",
+      "slug": "church-of-the-immaculate-heart-of-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of the Immaculate Heart of Mary",
+      "alt_name": null,
+      "short_name": "Immaculate Heart of Mary",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Mahinhin St. UP Village Diliman Quezon, City"
+      },
+      "geo": {
+        "lat": 14.647062,
+        "lng": 121.054813,
+        "plus_code": "7Q63J3W3+RW"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 05:30pm",
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 06:00am (Filipino), 07:30am, 09:00am, 10:30am, 11:00am, 03:00pm (Filipino), 04:30pm, 05:30pm, 06:00pm, 07:30pm (Filipino)",
+          "Weekdays: 06:30am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Julius Jose Coching, CMF",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "immaculateheart@dioceseofcubao.ph, ihmp_claret@yahoo.com.ph",
+        "phone": "(02) 8922-0029; (02) 8929-0986",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://ihmclaretqc.com/",
+        "newsletter_url": "https://ihmclaretqc.com/alab-newsletter",
+        "events_url": "https://ihmclaretqc.com/",
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/IHMPOfficial/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62180"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://ihmclaretqc.com/",
+        "office_phone": "https://ihmclaretqc.com/",
+        "office_email": "https://ihmclaretqc.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62180"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62180",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53652",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://ihmclaretqc.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:shrine-of-st-pio",
+      "slug": "shrine-of-st-pio",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-perpetual-help",
+      "vicariate_name": "Our Lady of Perpetual Help",
+      "name": "Shrine of St. Pio",
+      "alt_name": null,
+      "short_name": "St. Pio",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Aurora Blvd., Project 3 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.606312,
+        "lng": 121.079937,
+        "plus_code": "7Q63J34H+GX"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Gilberto Fortunato II Dumlao",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stjosephshrine@dioceseofcubao.ph",
+        "phone": "(02) 8913-5518; (02) 8961-8953",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://saintpiocenter.com/",
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": "https://saintpiocenter.com/feed/",
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/65248"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://saintpiocenter.com/",
+        "office_phone": "https://saintpiocenter.com/",
+        "office_email": "https://saintpiocenter.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/65248"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/65248",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://saintpiocenter.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:shrine-of-the-sacred-heart",
+      "slug": "shrine-of-the-sacred-heart",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Shrine of the Sacred Heart",
+      "alt_name": null,
+      "short_name": "Sacred Heart",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "28 Scout Ybardolaza St., Kamuning Quezon, City"
+      },
+      "geo": {
+        "lat": 14.631562,
+        "lng": 121.039313,
+        "plus_code": "7Q63J2JQ+JP"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Randolf Jose Flores, SVD",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sacredheart_kamuning@yahoo.com",
+        "phone": "Tels: (02) 3415-4353; 8929-0419; Telefax: (02) 8923-0687",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://www.osacredheart.com/",
+        "newsletter_url": null,
+        "events_url": "https://www.osacredheart.com/events",
+        "rss_url": "https://www.osacredheart.com/blog-feed.xml",
+        "socials": {
+          "facebook": "https://www.facebook.com/sacredheartparishshrine",
+          "youtube": "https://www.youtube.com/c/SacredHeartParishShrine"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62148"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://www.osacredheart.com/",
+        "office_phone": "https://www.osacredheart.com/",
+        "office_email": "https://www.osacredheart.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62148"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62148",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://www.osacredheart.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:basilica-minore-de-san-pedro-bautista",
+      "slug": "basilica-minore-de-san-pedro-bautista",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-pedro-bautista",
+      "vicariate_name": "San Pedro Bautista",
+      "name": "Basilica Minore de San Pedro Bautista",
+      "alt_name": null,
+      "short_name": "San Pedro Bautista",
+      "designation": "Minor Basilica",
+      "rite": "Roman (Latin)",
+      "history": "1590.02.17; parish 1932.11.11; archdiocesan shrine 2001.02.25",
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "69 San Pedro Bautista Street San Francisco Del Monte, 115 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.638062,
+        "lng": 121.012938,
+        "plus_code": "7Q63J2Q7+65"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Bernardo Lanuza, OFM",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanpedrobautista@dioceseofcubao.ph, sanpedrobautistaparish@yahoo.com",
+        "phone": "(02) 8373-2971; (02) 8373-2972",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/6510"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia/6510"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/6510",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:basilica-of-the-national-shrine-of-our-lady-of-mount-carmel",
+      "slug": "basilica-of-the-national-shrine-of-our-lady-of-mount-carmel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Basilica of the National Shrine of Our Lady of Mount Carmel",
+      "alt_name": null,
+      "short_name": "Our Lady of Mount Carmel",
+      "designation": "Minor Basilica",
+      "rite": "Roman (Latin)",
+      "history": "built 1954-1964; parish 1975.02.17; canonical coronation 2020.08.15",
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Broadway Avenue New Manila Quezon, City"
+      },
+      "geo": {
+        "lat": 14.614437,
+        "lng": 121.030812,
+        "plus_code": "7Q63J27J+Q8"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 07:00am, 12:15pm, 06:15pm",
+          "Sunday: 06:00am (Filipino), 07:30am, 08:45am, 10:00am, 11:15am, 12:30pm, 03:30pm, 04:45pm, 06:15pm, 07:30pm",
+          "Weekdays: 06:30am, 07:00am, 12:15pm, 06:15pm, 06:45pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Dionesio Balute, OCD",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "mtcarmelbasilica@yahoo.com",
+        "phone": "(02) 8724-5938 loc. 106",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/minorbasilicaofourladyofmountcarmel/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/5526"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia/5526"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/5526",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53661",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:cathedral-of-the-immaculate-conception",
+      "slug": "cathedral-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Cathedral of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": "Immaculate Conception",
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": "parish 1950.07.15; cath. 2003",
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "40 Lantana St. Cubao Quezon, City"
+      },
+      "geo": {
+        "lat": 14.622062,
+        "lng": 121.043438,
+        "plus_code": "7Q63J2CV+R9"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 06:30am, 05:30pm",
+          "Thursday: 06:30am, 05:30pm",
+          "Friday: 06:30am, 05:30pm",
+          "Saturday: 06:00am, 06:30am, 06:45am, 07:30am, 05:30pm, 06:00pm",
+          "Sunday: 06:00am (English), 07:30am, 09:00am, 10:00am, 11:00am (English), 03:00pm, 04:30pm, 05:30pm, 06:00pm, 07:30pm",
+          "Weekdays: 06:00am, 06:45am, 07:30am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Steven Zabala",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "cathedral@dioceseofcubao.ph, info@cubaocathedral.org",
+        "phone": "Tels: (02) 3413-0337; 3412-4227 local 101, 102, 116; Fax: (02) 8725-5962",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/cubaocathedral/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/1915"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia/1915"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/1915",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53649",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-mary-the-immaculate-conception",
+      "slug": "church-of-mary-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of Mary the Immaculate Conception",
+      "alt_name": null,
+      "short_name": "Mary the Immaculate Conception",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "13 Wisdom St, Teresa Village Project 6 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.666313,
+        "lng": 121.040063,
+        "plus_code": "7Q63M28R+G2"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 07:00am, 09:00am, 04:00pm, 06:00pm",
+          "Weekdays: 06:00am, 06:00pm (English)"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Ben Arceño",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "maryimmaculate@dioceseofcubao.ph",
+        "phone": "Telefax: (02) 8928-6908",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/parishofmarytheimmaculateconception/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62176"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62176"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62176",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53653",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-our-lady-of-fatima",
+      "slug": "church-of-our-lady-of-fatima",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": "Our Lady of Fatima",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "37 Cordillera St., Quezon, City"
+      },
+      "geo": {
+        "lat": 14.616062,
+        "lng": 121.007812,
+        "plus_code": "7Q63J285+C4"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 07:30am, 09:00am, 12:00pm, 04:30pm, 06:00pm",
+          "Weekdays: 06:30am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Fredrick Edward Simon",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "olfpqc@dioceseofcubao.ph, ourladyoffatimaparishqc@yahoo.com",
+        "phone": "Tel: (02) 3413-4512; Fax: (02) 8711-7200",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/OLFPQC/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62150"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62150"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62150",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53658",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-our-lady-of-hope",
+      "slug": "church-of-our-lady-of-hope",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of Our Lady of Hope",
+      "alt_name": null,
+      "short_name": "Our Lady of Hope",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "107 Road 3 Brgy. Bagong Pag-asa Quezon, City"
+      },
+      "geo": {
+        "lat": 14.659188,
+        "lng": 121.033813,
+        "plus_code": "7Q63M25M+MG"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:30pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 10:30am, 05:00pm, 06:30pm",
+          "Weekdays: 06:30am, 06:30pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Raymond Joseph Arre",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "ourladyofhope@dioceseofcubao.ph, olhopeparish@gmail.com",
+        "phone": "Telefax: (02) 8924-4259",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/ourladyofhopeparishchurch/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62174"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62174"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62174",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53659",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-our-lady-of-mount-carmel",
+      "slug": "church-of-our-lady-of-mount-carmel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of Our Lady of Mount Carmel",
+      "alt_name": null,
+      "short_name": "Our Lady of Mount Carmel",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Road 8 cor. Road 2 Project 6 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.662438,
+        "lng": 121.041438,
+        "plus_code": "7Q63M26R+XH"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 07:00am, 12:15pm, 06:15pm",
+          "Sunday: 06:00am (Filipino), 07:30am, 08:45am, 10:00am, 11:15am, 12:30pm, 03:30pm, 04:45pm, 06:15pm, 07:30pm",
+          "Weekdays: 06:30am, 07:00am, 12:15pm, 06:15pm, 06:45pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Ronald Macale",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "mtcarmelparish@dioceseofcubao.ph, olmcp6@yahoo.com",
+        "phone": "Tel : (02) 8927-5496 ; Fax : (02) 3455-7718",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/minorbasilicaofourladyofmountcarmel/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62170"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62170"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62170",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53661",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-our-lady-of-perpetual-help",
+      "slug": "church-of-our-lady-of-perpetual-help",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of Our Lady of Perpetual Help",
+      "alt_name": null,
+      "short_name": "Our Lady of Perpetual Help",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "126 13th Ave., Cubao Quezon, City"
+      },
+      "geo": {
+        "lat": 14.663813,
+        "lng": 121.025562,
+        "plus_code": "7Q63M27G+G6"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 05:00pm",
+          "Friday: 05:00pm",
+          "Saturday: 06:00am, 05:00pm, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 10:30am, 03:30pm, 05:00pm, 06:30pm, 08:00pm",
+          "Weekdays: 06:30am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Ronaldo Santos",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "perpetualhelpcubao@dioceseofcubao.ph, olphcubao1964@gmail.com",
+        "phone": "Tels : (02) 8911-7327 ; Fax : (02) 8912-5953",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/olphcubao/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62171"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62171"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62171",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129103",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-our-lady-of-the-miraculous-medal",
+      "slug": "church-of-our-lady-of-the-miraculous-medal",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-perpetual-help",
+      "vicariate_name": "Our Lady of Perpetual Help",
+      "name": "Church of Our Lady of the Miraculous Medal",
+      "alt_name": null,
+      "short_name": "Our Lady of the Miraculous Medal",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Legaspi cor. Camerino St., Project 4 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.624812,
+        "lng": 121.069687,
+        "plus_code": "7Q63J3F9+WV"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:30pm",
+          "Sunday: 03:30am, 06:00am, 07:30am, 09:00am, 10:30am, 05:00pm, 06:30pm",
+          "Weekdays: 06:30am, 06:30pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Herbel Torres",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "miraculousmedal@dioceseofcubao.ph, olmmpfour@yahoo.com",
+        "phone": "Telfax: (02) 8709-5836; 8438-4103",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/OLMMProject4/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62156"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62156"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62156",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53664",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-san-antonio-de-padua",
+      "slug": "church-of-san-antonio-de-padua",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of San Antonio de Padua",
+      "alt_name": null,
+      "short_name": "San Antonio de Padua",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "172 West Riverside cor. Lincoln St. SFDM Quezon, City"
+      },
+      "geo": {
+        "lat": 14.649312,
+        "lng": 121.013562,
+        "plus_code": "7Q63J2X7+PC"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Friday: 06:30pm",
+          "Saturday: 07:00am",
+          "Sunday: 07:00am, 04:30pm, 06:00pm",
+          "Weekdays: 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Adlai Barre",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanantoniodepadua@dioceseofcubao.ph, sanantoniodepadua.cubao@gmail.com",
+        "phone": "(02) 3448-6852",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/BalaraMissionStationSADPMS/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62163"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62163"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62163",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129106",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-san-isidro-labrador",
+      "slug": "church-of-san-isidro-labrador",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of San Isidro Labrador",
+      "alt_name": null,
+      "short_name": "San Isidro Labrador",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "35 Malakas St. Brgy. Pinyahan 1100 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.634937,
+        "lng": 121.047437,
+        "plus_code": "7Q63J2MW+XX"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00pm",
+          "Sunday: 06:30am, 08:00am, 10:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Rowan Rebustillo",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanisidro@dioceseofcubao.ph",
+        "phone": "Telefax: (02) 8920-3496",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SILPCubao/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62185"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62185"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62185",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129104",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-san-nicolas-de-tolentino",
+      "slug": "church-of-san-nicolas-de-tolentino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of San Nicolas de Tolentino",
+      "alt_name": null,
+      "short_name": "San Nicolas de Tolentino",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "20 Neptune St., Congressional Subd., Project 6 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.672188,
+        "lng": 121.037688,
+        "plus_code": "7Q63M2CQ+V3"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 11:00am, 04:00pm, 06:00pm",
+          "Weekdays: 06:30am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Niño Cesar Ruiz, OAR",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sannicolas@dioceseofcubao.ph, sannicolasparish@yahoo.com",
+        "phone": "Telefax: (02) 7901-6595",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/sannicolasdetolentinoparishQC/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62175"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62175"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62175",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53669",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-san-roque",
+      "slug": "church-of-san-roque",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-perpetual-help",
+      "vicariate_name": "Our Lady of Perpetual Help",
+      "name": "Church of San Roque",
+      "alt_name": null,
+      "short_name": "San Roque",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "33 San Roque St., Bagumbayan, Libis Quezon, City"
+      },
+      "geo": {
+        "lat": 14.606937,
+        "lng": 121.083813,
+        "plus_code": "7Q63J34M+QG"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Frederic Rocha",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanroque@dioceseofcubao.ph",
+        "phone": "(02) 8634-9098",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62154"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62154"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62154",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-santa-maria-della-strada",
+      "slug": "church-of-santa-maria-della-strada",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of Santa Maria della Strada",
+      "alt_name": null,
+      "short_name": "Santa Maria della Strada",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Katipunan Road corner Pansol St., Brgy. Pansol Quezon, City"
+      },
+      "geo": {
+        "lat": 14.647437,
+        "lng": 121.074937,
+        "plus_code": "7Q63J3WF+XX"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Friday: 07:00am, 06:30pm",
+          "Saturday: 06:30am, 07:00am, 12:15pm, 06:00pm, 07:00pm",
+          "Sunday: 06:00am (Filipino), 07:30am, 09:00am, 10:00am, 10:30am, 12:00pm, 02:30pm (Filipino), 04:00pm, 05:00pm, 05:30pm, 07:00pm (Filipino)",
+          "Weekdays: 06:30am, 12:15pm, 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Dennis Soriano",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "dellastrada@dioceseofcubao.ph",
+        "phone": "Tels: (02) 8929-7790; 3426-9143; Fax: (02) 3434-0379",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/stamariadellastrada/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62179"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62179"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62179",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129105",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-santa-perpetua",
+      "slug": "church-of-santa-perpetua",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-pedro-bautista",
+      "vicariate_name": "San Pedro Bautista",
+      "name": "Church of Santa Perpetua",
+      "alt_name": null,
+      "short_name": "Santa Perpetua",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "280 D. Tuazon cor. Mauban St., Quezon, City"
+      },
+      "geo": {
+        "lat": 14.640688,
+        "lng": 120.995562,
+        "plus_code": "7Q62JXRW+76"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Fred Cristian Narvasa",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "staperpetua@dioceseofcubao.ph",
+        "phone": "(02) 8363-4326",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62162"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62162"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62162",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-santa-rita-de-cascia",
+      "slug": "church-of-santa-rita-de-cascia",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of Santa Rita de Cascia",
+      "alt_name": null,
+      "short_name": "Santa Rita de Cascia",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "South Lawin St. Philamlife Homes 1104 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.648312,
+        "lng": 121.032062,
+        "plus_code": "7Q63J2XJ+8R"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 07:00am, 09:00am, 10:30am, 12:15pm, 05:00pm",
+          "Weekdays: 06:30am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Ariston Sison, Jr.",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "staritadecascia@dioceseofcubao.ph, staritaparish1957@yahoo.com",
+        "phone": "(02) 8928-8930; (02) 8663-7663",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/starita60/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62167"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62167"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62167",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=128998",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-santa-teresita-del-nino",
+      "slug": "church-of-santa-teresita-del-nino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-pedro-bautista",
+      "vicariate_name": "San Pedro Bautista",
+      "name": "Church of Santa Teresita del Niño",
+      "alt_name": null,
+      "short_name": "Santa Teresita del Niño",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "43 Kanlaon St., Brgy. Sta. Teresita Quezon, City"
+      },
+      "geo": {
+        "lat": 14.621312,
+        "lng": 121.000188,
+        "plus_code": "7Q63J2C2+G3"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 06:15am, 08:00am, 09:00am, 10:00am, 05:00pm, 06:00pm",
+          "Weekdays: 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Ron Antemio Ojeda, OFMCap",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stateresitadelnino@dioceseofcubao.ph",
+        "phone": "(02) 8731-9227",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62158"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62158"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62158",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53674",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-st-john-paul-ii",
+      "slug": "church-of-st-john-paul-ii",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-perpetual-help",
+      "vicariate_name": "Our Lady of Perpetual Help",
+      "name": "Church of St. John Paul II",
+      "alt_name": null,
+      "short_name": "St. John Paul II",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Orchard Road, Eastwood City Brgy. Bagumbayan Quezon, City"
+      },
+      "geo": {
+        "lat": 14.610187,
+        "lng": 121.078187,
+        "plus_code": "7Q63J36H+37"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 12:15pm, 06:00pm",
+          "Sunday: 09:00am, 10:30am, 12:00pm, 04:30pm, 06:00pm, 07:30pm",
+          "Weekdays: 12:15pm, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jose Tupino III",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "johnpaul2@dioceseofcubao.ph, saintjohnpaul2parish@gmail.com",
+        "phone": "(02) 8635-6732; 8219-2614; 8437-1749",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SJP2P/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62152"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62152"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62152",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=128997",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-st-joseph-the-worker",
+      "slug": "church-of-st-joseph-the-worker",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-pedro-bautista",
+      "vicariate_name": "San Pedro Bautista",
+      "name": "Church of St. Joseph the Worker",
+      "alt_name": null,
+      "short_name": "St. Joseph the Worker",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Cloverleaf Balintawak Quezon, City"
+      },
+      "geo": {
+        "lat": 14.656437,
+        "lng": 120.999063,
+        "plus_code": "7Q62MX4X+HJ"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Michell Joe Zerrudo",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stjosephtheworker@dioceseofcubao.ph, sjwp.balintawak@yahoo.com",
+        "phone": "(02) 8361-5840",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62159"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62159"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62159",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-st-jude-thaddeus",
+      "slug": "church-of-st-jude-thaddeus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of St. Jude Thaddeus",
+      "alt_name": null,
+      "short_name": "St. Jude Thaddeus",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Zamboanga St., Brgy. Nayong Kanluran, West Ave., Quezon, City"
+      },
+      "geo": {
+        "lat": 14.639562,
+        "lng": 121.021937,
+        "plus_code": "7Q63J2QC+RQ"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Thursday: 06:00am (Filipino)",
+          "Saturday: 06:00am (Filipino), 07:00am, 03:30pm",
+          "Sunday: 08:00am, 06:00pm (Filipino)",
+          "Weekdays: 07:00am"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Rhen Caculitan, Ocarm",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stjude@dioceseofcubao.ph",
+        "phone": "(02) 8372-8318",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SaintJudeThaddeusQuasiParish/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62164"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62164"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62164",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129090",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-st-paul-the-apostle",
+      "slug": "church-of-st-paul-the-apostle",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Church of St. Paul the Apostle",
+      "alt_name": null,
+      "short_name": "St. Paul the Apostle",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "3 Sct. Rallos St., corner Mother Ignacia Ave., Quezon, City"
+      },
+      "geo": {
+        "lat": 14.635812,
+        "lng": 121.028687,
+        "plus_code": "7Q63J2PH+8F"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 07:00am, 05:30pm",
+          "Friday: 07:00am, 05:30pm",
+          "Saturday: 06:00am, 07:00am, 07:15am, 12:00pm, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am (English), 10:30am, 12:00pm, 04:00pm, 05:30pm, 07:00pm, 08:15pm",
+          "Weekdays: 06:00am, 07:15am, 12:00pm, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Romerico Prieto",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "paultheapostle@dioceseofcubao.ph, spap.secre@gmail.com",
+        "phone": "(02) 3415-7199",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SPAPQC/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62149"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62149"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62149",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53670",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-holy-cross",
+      "slug": "church-of-the-holy-cross",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of the Holy Cross",
+      "alt_name": null,
+      "short_name": "Holy Cross",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Plaza Sta. Ines Brgy. Krus na ligas Diliman, Quezon, City"
+      },
+      "geo": {
+        "lat": 14.644312,
+        "lng": 121.063688,
+        "plus_code": "7Q63J3V7+PF"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am",
+          "Sunday: 06:00am (English), 07:30am, 09:00am, 03:30pm, 05:00pm, 06:00pm",
+          "Weekdays: 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Frederick Carlo Narvasa",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "holycrosscubao@gmail.com, holycross@dioceseofcubao.ph",
+        "phone": "(02) 8332-8640",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/hcpknl/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62184"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62184"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62184",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105234",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": "Holy Family",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "K-1 cor. K-7th Sts., Kamias Quezon City"
+      },
+      "geo": {
+        "lat": 14.627438,
+        "lng": 121.021563,
+        "plus_code": "7Q63J2GC+XJ"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jover Domanico",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "holyfamilykamias@dioceseofcubao.ph, holyfamilykamias.dioceseofcubao@yahoo.com",
+        "phone": "(02) 8929-5280",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43411"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/43411"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43411",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-holy-family-quezon-city",
+      "slug": "church-of-the-holy-family-quezon-city",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": "Holy Family",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "K-1 cor. K-7th Sts., Kamias Quezon City"
+      },
+      "geo": {
+        "lat": 14.672313,
+        "lng": 121.028312,
+        "plus_code": "7Q63M2CH+W8"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jover Domanico",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "holyfamilykamias@dioceseofcubao.ph, holyfamilykamias.dioceseofcubao@yahoo.com",
+        "phone": "(02) 8929-5280",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62173"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62173"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62173",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-holy-redeemer",
+      "slug": "church-of-the-holy-redeemer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-pedro-bautista",
+      "vicariate_name": "San Pedro Bautista",
+      "name": "Church of the Holy Redeemer",
+      "alt_name": null,
+      "short_name": "Holy Redeemer",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Inaman-Malac St. Masambong San Francisco Del Monte, 115 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.641437,
+        "lng": 121.010312,
+        "plus_code": "7Q63J2R6+H4"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Nicolas Salamanca",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "holyredeemermasambong@dioceseofcubao.ph, mostholyredeemermasambong@yahoo.com",
+        "phone": "(02) 8365-1011",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62160"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62160"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62160",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-holy-sacrifice",
+      "slug": "church-of-the-holy-sacrifice",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of the Holy Sacrifice",
+      "alt_name": null,
+      "short_name": "Holy Sacrifice",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "University of the Philippines Campus Diliman Quezon, City"
+      },
+      "geo": {
+        "lat": 14.658937,
+        "lng": 121.071437,
+        "plus_code": "7Q63M35C+HH"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Nelson Orqueta",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "holysacrifice@dioceseofcubao.ph, parishoftheholysacrifice@yahoo.com",
+        "phone": "Tel: (02) 8926-9496; Fax: (02) 8926-1592",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62182"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62182"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62182",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-pedro-bautista",
+      "vicariate_name": "San Pedro Bautista",
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": "Immaculate Conception",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Damar Loop St., Damar Village Quezon, City"
+      },
+      "geo": {
+        "lat": 14.645312,
+        "lng": 121.001313,
+        "plus_code": "7Q63J2W2+4G"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Lloyd Tio, LRMS",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "immaculateconceptiondamar@dioceseofcubao.ph, icp_damar@yahoo.com",
+        "phone": "(02) 8364-9862",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62161"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62161"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62161",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-immaculate-conception-quezon-city",
+      "slug": "church-of-the-immaculate-conception-quezon-city",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": "Immaculate Conception",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Damar Loop St., Damar Village Quezon, City"
+      },
+      "geo": {
+        "lat": 14.674188,
+        "lng": 121.020937,
+        "plus_code": "7Q63M2FC+M9"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Lloyd Tio, LRMS",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "immaculateconceptiondamar@dioceseofcubao.ph, icp_damar@yahoo.com",
+        "phone": "(02) 8364-9862",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62177"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62177"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62177",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-lord-of-divine-mercy",
+      "slug": "church-of-the-lord-of-divine-mercy",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of the Lord of Divine Mercy",
+      "alt_name": null,
+      "short_name": "Lord of Divine Mercy",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Madasalin corner Maamo Sts., Sikatuna Village Quezon, City"
+      },
+      "geo": {
+        "lat": 14.636062,
+        "lng": 121.057563,
+        "plus_code": "7Q63J3P5+C2"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 06:30am, 06:30pm",
+          "Friday: 06:30am, 06:30pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am (English), 08:00am, 08:00am (English), 09:30am, 12:00pm, 02:00pm (Latin), 03:30pm (English), 05:00pm, 05:00pm (English), 06:30pm",
+          "Weekdays: 06:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Latin"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Ricky Montañez, AA",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "divinemercy@dioceseofcubao.ph, divinemercy93@gmail.com",
+        "phone": "(02) 8921-3337",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/pldmsikatuna/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43409"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/43409"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43409",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105235",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-most-holy-redeemer",
+      "slug": "church-of-the-most-holy-redeemer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Church of the Most Holy Redeemer",
+      "alt_name": null,
+      "short_name": "Holy Redeemer",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "1 Brixton Hill corner Landargon Streets, G. Araneta Avenue Quezon, City"
+      },
+      "geo": {
+        "lat": 14.611813,
+        "lng": 121.016062,
+        "plus_code": "7Q63J268+PC"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Allan Rubett Cabatian, OAR",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "mostholyredeemeraraneta@dioceseofcubao.ph, mhrp.araneta@yahoo.com",
+        "phone": "Tel: (02) 8716-0464; Fax: (02) 8714-3325",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62151"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62151"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62151",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-nativity-of-the-lord",
+      "slug": "church-of-the-nativity-of-the-lord",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-perpetual-help",
+      "vicariate_name": "Our Lady of Perpetual Help",
+      "name": "Church of the Nativity of the Lord",
+      "alt_name": null,
+      "short_name": "Nativity of the Lord",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "151 Ermin Garcia St. Brgy. E. Rodriguez 1109 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.629813,
+        "lng": 121.052688,
+        "plus_code": "7Q63J3H3+W3"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Raul Buen",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "nativity@dioceseofcubao.ph",
+        "phone": "(02) 8912-0364",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62155"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62155"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62155",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-resurrection-of-our-lord",
+      "slug": "church-of-the-resurrection-of-our-lord",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of the Resurrection of Our Lord",
+      "alt_name": null,
+      "short_name": "Resurrection of Our Lord",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "39 Basa St., Paltok, SFDM Quezon, City"
+      },
+      "geo": {
+        "lat": 14.643187,
+        "lng": 121.021937,
+        "plus_code": "7Q63J2VC+7Q"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Rey Hector Paglinawan",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "resurrection@dioceseofcubao.ph, rolppaltok.parish75@gmail.com",
+        "phone": "(02) 8374-2390",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62166"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62166"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62166",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-transfiguration-of-our-lord",
+      "slug": "church-of-the-transfiguration-of-our-lord",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-perpetual-help",
+      "vicariate_name": "Our Lady of Perpetual Help",
+      "name": "Church of the Transfiguration of Our Lord",
+      "alt_name": null,
+      "short_name": "Transfiguration of Our Lord",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "46 18th Ave., Murphy Quezon, City"
+      },
+      "geo": {
+        "lat": 14.616562,
+        "lng": 121.063188,
+        "plus_code": "7Q63J387+J7"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 08:00am, 10:00am, 04:00pm, 06:00pm",
+          "Weekdays: 06:00am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Mark Anthony Catilogo",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "transfiguration@dioceseofcubao.ph",
+        "phone": "(02) 8709-3662",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/transficubao/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62153"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62153"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62153",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=128996",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:national-shrine-of-our-lady-of-lourdes",
+      "slug": "national-shrine-of-our-lady-of-lourdes",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-pedro-bautista",
+      "vicariate_name": "San Pedro Bautista",
+      "name": "National Shrine of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": "Our Lady of Lourdes",
+      "designation": "National Shrine",
+      "rite": "Roman (Latin)",
+      "history": "parish 1942.03.21; canonically crowned 2020.08.22",
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Kanlaon St. corner Amoranto Ave. Sta. Mesa Heights Quezon, City"
+      },
+      "geo": {
+        "lat": 14.630062,
+        "lng": 120.996687,
+        "plus_code": "7Q62JXJW+2M"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 07:00am, 07:30am, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am (English), 10:30am, 12:00pm, 03:00pm, 04:30pm, 06:00pm, 07:30pm",
+          "Weekdays: 06:00am, 07:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jefferson Agustin, OFMCap",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "nsollparishoffice@gmail.com",
+        "phone": "(02) 8371-9306 ; (02) 8740-8878",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/nsollqc/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3661"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia/3661"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3661",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53660",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:national-shrine-of-our-lady-of-the-holy-rosary-of-la-naval-de-manila",
+      "slug": "national-shrine-of-our-lady-of-the-holy-rosary-of-la-naval-de-manila",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-pedro-bautista",
+      "vicariate_name": "San Pedro Bautista",
+      "name": "National Shrine of Our Lady of the Holy Rosary of La Naval de Manila",
+      "alt_name": null,
+      "short_name": "Our Lady of the Holy Rosary",
+      "designation": "National Shrine",
+      "rite": "Roman (Latin)",
+      "history": "parish 1972.02.23; national treasure 2012",
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "537 Quezon Avenue Brgy, Sto. Domingo Quezon, City"
+      },
+      "geo": {
+        "lat": 14.626437,
+        "lng": 121.010562,
+        "plus_code": "7Q63J2G6+H6"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Mhandy Malijan, OP",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "santodomingoparish@yahoo.com",
+        "phone": "(02) 8743-7756; (02) 8350-6986",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3662"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia/3662"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3662",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:shrine-of-jesus-the-divine-word",
+      "slug": "shrine-of-jesus-the-divine-word",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Shrine of Jesus, the Divine Word",
+      "alt_name": null,
+      "short_name": "Jesus, the Divine Word",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Christ the King Seminary, E. Rodriguez, Sr., Avenue Brgy. Kristong Hari Quezon, City"
+      },
+      "geo": {
+        "lat": 14.623937,
+        "lng": 121.029812,
+        "plus_code": "7Q63J2FH+HW"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Ronnie Crisostomo, SVD",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "shrineofjesusthedivineword@gmail.com",
+        "phone": "(02) 754 2507",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62146"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62146"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62146",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:shrine-of-santo-nino",
+      "slug": "shrine-of-santo-nino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Shrine of Santo Niño",
+      "alt_name": null,
+      "short_name": "Santo Niño",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": "parish 1967.04.22",
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "E. Rodriguez, Sr., Avenue Brgy. Kalusugan Quezon, City"
+      },
+      "geo": {
+        "lat": 14.660188,
+        "lng": 121.026187,
+        "plus_code": "7Q63M26G+3F"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Arlo Yap, SVD",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sndvqp@gmail.com",
+        "phone": "(02) 8748-9008",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62172"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62172"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62172",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:shrine-of-st-joseph",
+      "slug": "shrine-of-st-joseph",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Shrine of St. Joseph",
+      "alt_name": null,
+      "short_name": "St. Joseph",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": "parish 1951.11.23; shrine 1999.12.03",
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Aurora Blvd., Project 3 Quezon, City"
+      },
+      "geo": {
+        "lat": 14.628063,
+        "lng": 121.064187,
+        "plus_code": "7Q63J3H7+6M"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Gilberto Fortunato II Dumlao",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stjosephshrine@dioceseofcubao.ph",
+        "phone": "(02) 8913-5518; (02) 8961-8953",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62181"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/cubao/",
+        "office_phone": "https://catholink.ph/cubao/",
+        "office_email": "https://catholink.ph/cubao/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62181"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62181",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/cubao/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:chapel-of-our-lady-of-the-most-holy-rosary",
+      "slug": "chapel-of-our-lady-of-the-most-holy-rosary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Chapel of Our Lady of the Most Holy Rosary",
+      "alt_name": null,
+      "short_name": "Our Lady of the Most Holy Rosary",
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": "ded. 2019.06.08",
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Quezon City, Metro Manila, Philippines"
+      },
+      "geo": {
+        "lat": 14.656813,
+        "lng": 121.030437,
+        "plus_code": "7Q63M24J+P5"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/70615"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/70615"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/70615",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:church-of-the-gesu",
+      "slug": "church-of-the-gesu",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santo-nino",
+      "vicariate_name": "Santo Niño",
+      "name": "Church of the Gesù",
+      "alt_name": null,
+      "short_name": "Gesù",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": "2002.07",
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Quezon City, Metro Manila, Philippines"
+      },
+      "geo": {
+        "lat": 14.640187,
+        "lng": 121.079812,
+        "plus_code": "7Q63J3RH+3W"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62145"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/62145"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62145",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:st-ignatius-de-loyola-cathedral",
+      "slug": "st-ignatius-de-loyola-cathedral",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St. Ignatius de Loyola Cathedral",
+      "alt_name": null,
+      "short_name": "St. Ignatius de Loyola",
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Quezon City, Metro Manila, Philippines"
+      },
+      "geo": {
+        "lat": 14.611562,
+        "lng": 121.060938,
+        "plus_code": "7Q63J366+J9"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3865"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3865",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-cubao:st-joseph-pro-cathedral",
+      "slug": "st-joseph-pro-cathedral",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-cubao",
+      "jurisdiction_name": "Diocese of Cubao",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "St. Joseph Pro-Cathedral",
+      "alt_name": null,
+      "short_name": "St. Joseph",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Quezon City",
+        "region": "Metro Manila",
+        "formatted": "Quezon City, Metro Manila, Philippines"
+      },
+      "geo": {
+        "lat": 14.608312,
+        "lng": 121.053062,
+        "plus_code": "7Q63J353+86"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/6503"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/cuba0",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/6503",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

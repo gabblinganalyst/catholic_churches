@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "id",
+  "jurisdiction": {
+    "id": "id:military-ordinariate-of-indonesia",
+    "slug": "military-ordinariate-of-indonesia",
+    "country_iso2": "id",
+    "name": "Military Ordinariate of Indonesia",
+    "short_name": "Military Ordinariate of Indonesia",
+    "type": "military_ordinariate",
+    "type_label": "Military Ordinariate",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/indo1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/indo1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/id/parishes/military-ordinariate-of-indonesia.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

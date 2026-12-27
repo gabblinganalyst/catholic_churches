@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "vn",
+  "jurisdiction": {
+    "id": "vn:diocese-of-phat-diem",
+    "slug": "diocese-of-phat-diem",
+    "country_iso2": "vn",
+    "name": "Diocese of Phát Diêm",
+    "short_name": "Phát Diêm",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Hà Nôi",
+    "ecclesiastical_province_slug": "ha-noi",
+    "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/phat0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/phat0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/vn/parishes/diocese-of-phat-diem.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

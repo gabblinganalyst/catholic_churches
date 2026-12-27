@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:military-ordinariate-of-the-philippines",
+    "slug": "military-ordinariate-of-the-philippines",
+    "country_iso2": "ph",
+    "name": "Military Ordinariate of the Philippines",
+    "short_name": "Military Ordinariate of the Philippines",
+    "type": "military_ordinariate",
+    "type_label": "Military Ordinariate",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "parent_archdiocese_slug": null,
+    "prelate": "Oscar Jaime L. Florencio, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/oscar-jaime-l-florencio-d-d/",
+    "official_website": null,
+    "social_url": "https://www.facebook.com/MilitaryOrdinariateofthePhilippines",
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/phil2",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/phil2",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "social_url"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/ph/parishes/military-ordinariate-of-the-philippines.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

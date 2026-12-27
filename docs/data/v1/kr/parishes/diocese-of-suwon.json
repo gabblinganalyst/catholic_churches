@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "kr",
+  "jurisdiction": {
+    "id": "kr:diocese-of-suwon",
+    "slug": "diocese-of-suwon",
+    "country_iso2": "kr",
+    "name": "Diocese of Suwon 수원",
+    "short_name": "Suwon 수원",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Seoul 서울",
+    "ecclesiastical_province_slug": "seoul",
+    "parent_archdiocese_slug": "archdiocese-of-seoul",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/suwo0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/suwo0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/kr/parishes/diocese-of-suwon.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

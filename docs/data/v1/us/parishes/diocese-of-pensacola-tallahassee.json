@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-pensacola-tallahassee",
+    "slug": "diocese-of-pensacola-tallahassee",
+    "country_iso2": "us",
+    "name": "Diocese of Pensacola-Tallahassee",
+    "short_name": "Pensacola-Tallahassee",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Miami",
+    "ecclesiastical_province_slug": "miami",
+    "parent_archdiocese_slug": "archdiocese-of-miami",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pens0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/pens0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-pensacola-tallahassee.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

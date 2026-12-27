@@ -1,0 +1,899 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "vn",
+  "country_name": "Vietnam",
+  "accessed_at": "2026-12-27",
+  "total_jurisdictions": 27,
+  "enriched_jurisdictions": 0,
+  "total_parishes": 0,
+  "type_counts": {
+    "metropolitan_archdiocese": 3,
+    "suffragan_diocese": 24
+  },
+  "ecclesiastical_provinces": [
+    {
+      "slug": "hue",
+      "name": "Huê",
+      "jurisdiction_count": 6,
+      "parish_count": 0
+    },
+    {
+      "slug": "ha-noi",
+      "name": "Hà Nôi",
+      "jurisdiction_count": 11,
+      "parish_count": 0
+    },
+    {
+      "slug": "thanh-pho-ho-chi-minh",
+      "name": "Thành-Phô Hô Chí Minh",
+      "jurisdiction_count": 10,
+      "parish_count": 0
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "vn:archdiocese-of-hue",
+      "slug": "archdiocese-of-hue",
+      "country_iso2": "vn",
+      "name": "Archdiocese of Huê",
+      "short_name": "Huê",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Huê",
+      "ecclesiastical_province_slug": "hue",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/huez0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/huez0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/archdiocese-of-hue.json"
+    },
+    {
+      "id": "vn:archdiocese-of-ha-noi",
+      "slug": "archdiocese-of-ha-noi",
+      "country_iso2": "vn",
+      "name": "Archdiocese of Hà Nôi",
+      "short_name": "Hà Nôi",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Hà Nôi",
+      "ecclesiastical_province_slug": "ha-noi",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/hano0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/hano0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/archdiocese-of-ha-noi.json"
+    },
+    {
+      "id": "vn:archdiocese-of-thanh-pho-ho-chi-minh",
+      "slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+      "country_iso2": "vn",
+      "name": "Archdiocese of Thành-Phô Hô Chí Minh",
+      "short_name": "Thành-Phô Hô Chí Minh",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+      "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/than0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/than0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/archdiocese-of-thanh-pho-ho-chi-minh.json"
+    },
+    {
+      "id": "vn:diocese-of-bac-ninh",
+      "slug": "diocese-of-bac-ninh",
+      "country_iso2": "vn",
+      "name": "Diocese of Bac Ninh",
+      "short_name": "Bac Ninh",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Hà Nôi",
+      "ecclesiastical_province_slug": "ha-noi",
+      "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bacn0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bacn0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-bac-ninh.json"
+    },
+    {
+      "id": "vn:diocese-of-ban-me-thuot",
+      "slug": "diocese-of-ban-me-thuot",
+      "country_iso2": "vn",
+      "name": "Diocese of Ban Mê Thuôt",
+      "short_name": "Ban Mê Thuôt",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Huê",
+      "ecclesiastical_province_slug": "hue",
+      "parent_archdiocese_slug": "archdiocese-of-hue",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/banm0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/banm0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-ban-me-thuot.json"
+    },
+    {
+      "id": "vn:diocese-of-ba-ria",
+      "slug": "diocese-of-ba-ria",
+      "country_iso2": "vn",
+      "name": "Diocese of Bà Ria",
+      "short_name": "Bà Ria",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+      "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+      "parent_archdiocese_slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bari2"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/bari2",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-ba-ria.json"
+    },
+    {
+      "id": "vn:diocese-of-bui-chu",
+      "slug": "diocese-of-bui-chu",
+      "country_iso2": "vn",
+      "name": "Diocese of Bùi Chu",
+      "short_name": "Bùi Chu",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Hà Nôi",
+      "ecclesiastical_province_slug": "ha-noi",
+      "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/buic0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/buic0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-bui-chu.json"
+    },
+    {
+      "id": "vn:diocese-of-can-tho",
+      "slug": "diocese-of-can-tho",
+      "country_iso2": "vn",
+      "name": "Diocese of Cân Tho",
+      "short_name": "Cân Tho",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+      "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+      "parent_archdiocese_slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/cant1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/cant1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-can-tho.json"
+    },
+    {
+      "id": "vn:diocese-of-hai-phong",
+      "slug": "diocese-of-hai-phong",
+      "country_iso2": "vn",
+      "name": "Diocese of Hai Phòng",
+      "short_name": "Hai Phòng",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Hà Nôi",
+      "ecclesiastical_province_slug": "ha-noi",
+      "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/haip0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/haip0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-hai-phong.json"
+    },
+    {
+      "id": "vn:diocese-of-hung-hoa",
+      "slug": "diocese-of-hung-hoa",
+      "country_iso2": "vn",
+      "name": "Diocese of Hung Hoá",
+      "short_name": "Hung Hoá",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Hà Nôi",
+      "ecclesiastical_province_slug": "ha-noi",
+      "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/hung0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/hung0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-hung-hoa.json"
+    },
+    {
+      "id": "vn:diocese-of-ha-tinh",
+      "slug": "diocese-of-ha-tinh",
+      "country_iso2": "vn",
+      "name": "Diocese of Hà Tĩnh",
+      "short_name": "Hà Tĩnh",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Hà Nôi",
+      "ecclesiastical_province_slug": "ha-noi",
+      "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/hati0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/hati0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-ha-tinh.json"
+    },
+    {
+      "id": "vn:diocese-of-kontum",
+      "slug": "diocese-of-kontum",
+      "country_iso2": "vn",
+      "name": "Diocese of Kontum",
+      "short_name": "Kontum",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Huê",
+      "ecclesiastical_province_slug": "hue",
+      "parent_archdiocese_slug": "archdiocese-of-hue",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kont0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kont0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-kontum.json"
+    },
+    {
+      "id": "vn:diocese-of-lang-son-et-cao-bang",
+      "slug": "diocese-of-lang-son-et-cao-bang",
+      "country_iso2": "vn",
+      "name": "Diocese of Lang Són et Cao Bang",
+      "short_name": "Lang Són et Cao Bang",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Hà Nôi",
+      "ecclesiastical_province_slug": "ha-noi",
+      "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/lang0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/lang0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-lang-son-et-cao-bang.json"
+    },
+    {
+      "id": "vn:diocese-of-long-xuyen",
+      "slug": "diocese-of-long-xuyen",
+      "country_iso2": "vn",
+      "name": "Diocese of Long Xuyên",
+      "short_name": "Long Xuyên",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+      "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+      "parent_archdiocese_slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/long0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/long0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-long-xuyen.json"
+    },
+    {
+      "id": "vn:diocese-of-my-tho",
+      "slug": "diocese-of-my-tho",
+      "country_iso2": "vn",
+      "name": "Diocese of My Tho",
+      "short_name": "My Tho",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+      "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+      "parent_archdiocese_slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/myth0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/myth0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-my-tho.json"
+    },
+    {
+      "id": "vn:diocese-of-nha-trang",
+      "slug": "diocese-of-nha-trang",
+      "country_iso2": "vn",
+      "name": "Diocese of Nha Trang",
+      "short_name": "Nha Trang",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Huê",
+      "ecclesiastical_province_slug": "hue",
+      "parent_archdiocese_slug": "archdiocese-of-hue",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/nhat0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/nhat0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-nha-trang.json"
+    },
+    {
+      "id": "vn:diocese-of-phan-thiet",
+      "slug": "diocese-of-phan-thiet",
+      "country_iso2": "vn",
+      "name": "Diocese of Phan Thiêt",
+      "short_name": "Phan Thiêt",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+      "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+      "parent_archdiocese_slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/phan0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/phan0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-phan-thiet.json"
+    },
+    {
+      "id": "vn:diocese-of-phat-diem",
+      "slug": "diocese-of-phat-diem",
+      "country_iso2": "vn",
+      "name": "Diocese of Phát Diêm",
+      "short_name": "Phát Diêm",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Hà Nôi",
+      "ecclesiastical_province_slug": "ha-noi",
+      "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/phat0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/phat0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-phat-diem.json"
+    },
+    {
+      "id": "vn:diocese-of-phu-cuong",
+      "slug": "diocese-of-phu-cuong",
+      "country_iso2": "vn",
+      "name": "Diocese of Phú Cuong",
+      "short_name": "Phú Cuong",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+      "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+      "parent_archdiocese_slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/phuc0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/phuc0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-phu-cuong.json"
+    },
+    {
+      "id": "vn:diocese-of-quy-nhon",
+      "slug": "diocese-of-quy-nhon",
+      "country_iso2": "vn",
+      "name": "Diocese of Quy Nhon",
+      "short_name": "Quy Nhon",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Huê",
+      "ecclesiastical_province_slug": "hue",
+      "parent_archdiocese_slug": "archdiocese-of-hue",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/quyn0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/quyn0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-quy-nhon.json"
+    },
+    {
+      "id": "vn:diocese-of-thanh-hoa",
+      "slug": "diocese-of-thanh-hoa",
+      "country_iso2": "vn",
+      "name": "Diocese of Thanh Hoá",
+      "short_name": "Thanh Hoá",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Hà Nôi",
+      "ecclesiastical_province_slug": "ha-noi",
+      "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/than1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/than1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-thanh-hoa.json"
+    },
+    {
+      "id": "vn:diocese-of-thai-binh",
+      "slug": "diocese-of-thai-binh",
+      "country_iso2": "vn",
+      "name": "Diocese of Thái Bính",
+      "short_name": "Thái Bính",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Hà Nôi",
+      "ecclesiastical_province_slug": "ha-noi",
+      "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/thai0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/thai0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-thai-binh.json"
+    },
+    {
+      "id": "vn:diocese-of-vinh",
+      "slug": "diocese-of-vinh",
+      "country_iso2": "vn",
+      "name": "Diocese of Vinh",
+      "short_name": "Vinh",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Hà Nôi",
+      "ecclesiastical_province_slug": "ha-noi",
+      "parent_archdiocese_slug": "archdiocese-of-ha-noi",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/vinh0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/vinh0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-vinh.json"
+    },
+    {
+      "id": "vn:diocese-of-vinh-long",
+      "slug": "diocese-of-vinh-long",
+      "country_iso2": "vn",
+      "name": "Diocese of Vinh Long",
+      "short_name": "Vinh Long",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+      "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+      "parent_archdiocese_slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/vinh1"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/vinh1",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-vinh-long.json"
+    },
+    {
+      "id": "vn:diocese-of-xuan-loc",
+      "slug": "diocese-of-xuan-loc",
+      "country_iso2": "vn",
+      "name": "Diocese of Xuân Lôc",
+      "short_name": "Xuân Lôc",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+      "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+      "parent_archdiocese_slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/xuan0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/xuan0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-xuan-loc.json"
+    },
+    {
+      "id": "vn:diocese-of-a-lat",
+      "slug": "diocese-of-a-lat",
+      "country_iso2": "vn",
+      "name": "Diocese of Đà Lat",
+      "short_name": "Đà Lat",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+      "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+      "parent_archdiocese_slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/dala0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/dala0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-a-lat.json"
+    },
+    {
+      "id": "vn:diocese-of-a-nang",
+      "slug": "diocese-of-a-nang",
+      "country_iso2": "vn",
+      "name": "Diocese of Đà Nang",
+      "short_name": "Đà Nang",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Huê",
+      "ecclesiastical_province_slug": "hue",
+      "parent_archdiocese_slug": "archdiocese-of-hue",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/dana0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/dana0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/vn/parishes/diocese-of-a-nang.json"
+    }
+  ]
+}

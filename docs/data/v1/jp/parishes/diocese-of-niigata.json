@@ -1,0 +1,2700 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "jp",
+  "jurisdiction": {
+    "id": "jp:diocese-of-niigata",
+    "slug": "diocese-of-niigata",
+    "country_iso2": "jp",
+    "name": "Diocese of Niigata 新潟",
+    "short_name": "Niigata 新潟",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Tokyo 東京",
+    "ecclesiastical_province_slug": "tokyo",
+    "parent_archdiocese_slug": "archdiocese-of-tokyo",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/niig0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/niig0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 38,
+    "parishes_url": "./data/v1/jp/parishes/diocese-of-niigata.json"
+  },
+  "vicariates": [],
+  "parish_count": 38,
+  "parishes": [
+    {
+      "id": "jp:diocese-of-niigata:parish-28346",
+      "slug": "parish-28346",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "三条教会（王であるキリスト）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Christ the King (Sanjoo Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "三条 (Sanjō)",
+        "region": "新潟県",
+        "formatted": "三条 (Sanjō), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28346"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28346",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28342",
+      "slug": "parish-28342",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "直江津教会（お告げの聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of the Annunciation (Naoetsu Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "上越 (Jōetsu)",
+        "region": "新潟県",
+        "formatted": "上越 (Jōetsu), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28342"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28342",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28339",
+      "slug": "parish-28339",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "高田教会（王であるキリスト）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Christ the King (Takada Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "上越 (Jōetsu)",
+        "region": "新潟県",
+        "formatted": "上越 (Jōetsu), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28339"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28339",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28351",
+      "slug": "parish-28351",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "村松教会（聖母の汚れなきみ心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Immaculate Heart of Mary (Muramatsu Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "五泉 (Gosen)",
+        "region": "新潟県",
+        "formatted": "五泉 (Gosen), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28351"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28351",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28336",
+      "slug": "parish-28336",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "佐渡教会（聖スザンナ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Susanna (Sado Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "佐渡 (Sado)",
+        "region": "新潟県",
+        "formatted": "佐渡 (Sado), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28336"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28336",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28345",
+      "slug": "parish-28345",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "加茂教会（救い主なるキリスト）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Christ the Saviour (Kamo Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "加茂 (Kamo)",
+        "region": "新潟県",
+        "formatted": "加茂 (Kamo), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28345"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28345",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28341",
+      "slug": "parish-28341",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "十日町教会（被昇天の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of the Assumption (Tookamachi Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "十日町 (Tōkamachi)",
+        "region": "新潟県",
+        "formatted": "十日町 (Tōkamachi), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28341"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28341",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28365",
+      "slug": "parish-28365",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "上宿教会",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Uwashuku Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "大仙 (Daisen)",
+        "region": "秋田県",
+        "formatted": "大仙 (Daisen), 秋田県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28365"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28365",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28359",
+      "slug": "parish-28359",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "大館教会（聖ミ力エル）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Michael the Archangel (Oodate Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "大館 (Ōdate)",
+        "region": "秋田県",
+        "formatted": "大館 (Ōdate), 秋田県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28359"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28359",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28340",
+      "slug": "parish-28340",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "妙高教会（雪の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of the Snows (Myookoo Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "妙高 (Myōkō)",
+        "region": "新潟県",
+        "formatted": "妙高 (Myōkō), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28340"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28340",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28356",
+      "slug": "parish-28356",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "山形教会（洗礼者聖ヨハネ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. John the Baptist (Yamagata Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "山形 (Yamagata)",
+        "region": "山形県",
+        "formatted": "山形 (Yamagata), 山形県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28356"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28356",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:cathedral-of-christ-the-king-niigata-church",
+      "slug": "cathedral-of-christ-the-king-niigata-church",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cathedral of Christ the King (Niigata Church)",
+      "alt_name": "Niigata Church",
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "新潟 (Niigata)",
+        "region": "新潟県",
+        "formatted": "新潟 (Niigata), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/2488"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/2488",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28330",
+      "slug": "parish-28330",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "亀田教会（聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph (Kameda Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "新潟 (Niigata)",
+        "region": "新潟県",
+        "formatted": "新潟 (Niigata), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28330"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28330",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28332",
+      "slug": "parish-28332",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "寺尾教会（使徒聖ヨハネ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. John the Apostle (Terao Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "新潟 (Niigata)",
+        "region": "新潟県",
+        "formatted": "新潟 (Niigata), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28332"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28332",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28350",
+      "slug": "parish-28350",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "新津教会（聖アンナ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Ann (Niitsu Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "新潟 (Niigata)",
+        "region": "新潟県",
+        "formatted": "新潟 (Niigata), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28350"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28350",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28331",
+      "slug": "parish-28331",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "白根教会（使徒聖ペトロ・聖パウロ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Sts. Peter and Paul (Shirone Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "新潟 (Niigata)",
+        "region": "新潟県",
+        "formatted": "新潟 (Niigata), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28331"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28331",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28334",
+      "slug": "parish-28334",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "花園教会（守護の天使）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Guardian Angels (Hanazono Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "新潟 (Niigata)",
+        "region": "新潟県",
+        "formatted": "新潟 (Niigata), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28334"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28334",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28329",
+      "slug": "parish-28329",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "青山教会（聖家族）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Holy Family (Aoyama Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "新潟 (Niigata)",
+        "region": "新潟県",
+        "formatted": "新潟 (Niigata), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28329"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28329",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28335",
+      "slug": "parish-28335",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "鳥屋野教会（聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph (Toyano Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "新潟 (Niigata)",
+        "region": "新潟県",
+        "formatted": "新潟 (Niigata), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28335"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28335",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28347",
+      "slug": "parish-28347",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "新発田教会（イエスのみ心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Sacred Heart of Jesus (Shibata Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "新発田 (Shibata)",
+        "region": "新潟県",
+        "formatted": "新発田 (Shibata), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28347"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28347",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28348",
+      "slug": "parish-28348",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "村上教会（ロザリオの元后）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Queen of the Holy Rosary (Murakami Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "村上 (Murakami)",
+        "region": "新潟県",
+        "formatted": "村上 (Murakami), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28348"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28348",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28338",
+      "slug": "parish-28338",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "柏崎教会（パドバの聖アントニオ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Anthony of Padua (Kashiwazaki Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "柏崎 (Kashiwazaki)",
+        "region": "新潟県",
+        "formatted": "柏崎 (Kashiwazaki), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28338"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28338",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28364",
+      "slug": "parish-28364",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "横手教会（幼きイエス）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Holy Infant (Yokote Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "横手 (Yokote)",
+        "region": "秋田県",
+        "formatted": "横手 (Yokote), 秋田県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28364"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28364",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28363",
+      "slug": "parish-28363",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "本荘教会（聖家族）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Holy Family (Honjoo Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "由利本荘 (Yurihonjō)",
+        "region": "秋田県",
+        "formatted": "由利本荘 (Yurihonjō), 秋田県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28363"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28363",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28361",
+      "slug": "parish-28361",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "土崎教会（勤労者聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph the Worker (Tsuchizaki Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "秋田 (Akita)",
+        "region": "秋田県",
+        "formatted": "秋田 (Akita), 秋田県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28361"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28361",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28358",
+      "slug": "parish-28358",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "秋田教会（聖アウグスチヌス）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Augustine (Akita Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "秋田 (Akita)",
+        "region": "秋田県",
+        "formatted": "秋田 (Akita), 秋田県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28358"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28358",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-44075",
+      "slug": "parish-44075",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "聖体奉仕会修道院",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Monastery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "秋田 (Akita)",
+        "region": "秋田県",
+        "formatted": "秋田 (Akita), 秋田県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/44075"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/44075",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28357",
+      "slug": "parish-28357",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "米沢教会（聖クレメンス）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Clement (Yonezawa Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "米沢 (Yonezawa)",
+        "region": "山形県",
+        "formatted": "米沢 (Yonezawa), 山形県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28357"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28357",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28337",
+      "slug": "parish-28337",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "糸魚川教会（アシジの聖フランシスコ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Francis of Assisi (Itoigawa Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "糸魚川 (Itoigawa)",
+        "region": "新潟県",
+        "formatted": "糸魚川 (Itoigawa), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28337"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28337",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28362",
+      "slug": "parish-28362",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "能代教会（聖ペトロ・聖パウロ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Sts. Peter and Paul (Noshiro Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "能代 (Noshiro)",
+        "region": "秋田県",
+        "formatted": "能代 (Noshiro), 秋田県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28362"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28362",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28352",
+      "slug": "parish-28352",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "見附教会（無原罪の聖母）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of the Immaculate Conception (Mitsuke Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "見附 (Mitsuke)",
+        "region": "新潟県",
+        "formatted": "見附 (Mitsuke), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28352"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28352",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28354",
+      "slug": "parish-28354",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "酒田教会（聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph (Sakata Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "酒田 (Sakata)",
+        "region": "山形県",
+        "formatted": "酒田 (Sakata), 山形県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28354"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28354",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28355",
+      "slug": "parish-28355",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "長井教会（王であるキリスト）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Christ the King (Nagai Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "長井 (Nagai)",
+        "region": "山形県",
+        "formatted": "長井 (Nagai), 山形県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28355"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28355",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28349",
+      "slug": "parish-28349",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "栃尾教会（無原罪の聖マリア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Our Lady of the Immaculate Conception (Tochio Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "長岡 (Nagaoka)",
+        "region": "新潟県",
+        "formatted": "長岡 (Nagaoka), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28349"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28349",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28344",
+      "slug": "parish-28344",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "福住教会（イエスのみ心）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of the Sacred Heart of Jesus (Nagaokafukuzumi Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "長岡 (Nagaoka)",
+        "region": "新潟県",
+        "formatted": "長岡 (Nagaoka), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28344"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28344",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28343",
+      "slug": "parish-28343",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "表町教会（聖ヨセフ）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Joseph (Nagaokaomotemachi Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "長岡 (Nagaoka)",
+        "region": "新潟県",
+        "formatted": "長岡 (Nagaoka), 新潟県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28343"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28343",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28353",
+      "slug": "parish-28353",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "鶴岡教会（聖マリア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Mary (Tsuruoka Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "鶴岡 (Tsuruoka)",
+        "region": "山形県",
+        "formatted": "鶴岡 (Tsuruoka), 山形県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28353"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28353",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "jp:diocese-of-niigata:parish-28360",
+      "slug": "parish-28360",
+      "country_iso2": "jp",
+      "jurisdiction_slug": "diocese-of-niigata",
+      "jurisdiction_name": "Diocese of Niigata 新潟",
+      "ecclesiastical_province_slug": "tokyo",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "鹿角教会（天の元后聖マリア）",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Mary Queen of Heaven (Kaduno Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "鹿角 (Kazuno)",
+        "region": "秋田県",
+        "formatted": "鹿角 (Kazuno), 秋田県, Japan"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/28360"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/28360",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

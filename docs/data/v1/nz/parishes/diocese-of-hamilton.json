@@ -1,0 +1,3120 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "nz",
+  "jurisdiction": {
+    "id": "nz:diocese-of-hamilton",
+    "slug": "diocese-of-hamilton",
+    "country_iso2": "nz",
+    "name": "Diocese of Hamilton",
+    "short_name": "Hamilton",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Wellington",
+    "ecclesiastical_province_slug": "wellington",
+    "parent_archdiocese_slug": "archdiocese-of-wellington",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/hami2"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/hami2",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 44,
+    "parishes_url": "./data/v1/nz/parishes/diocese-of-hamilton.json"
+  },
+  "vicariates": [],
+  "parish_count": 44,
+  "parishes": [
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-peter",
+      "slug": "church-of-st-peter",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Cambridge",
+        "region": "Waikato",
+        "formatted": "Cambridge, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41690"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41690",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-mary-star-of-the-sea",
+      "slug": "church-of-st-mary-star-of-the-sea",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary, Star of the Sea",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Gisborne",
+        "region": "Gisborne District",
+        "formatted": "Gisborne, Gisborne District, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41670"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41670",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:cathedral-of-the-blessed-virgin-mary",
+      "slug": "cathedral-of-the-blessed-virgin-mary",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Cathedral of the Blessed Virgin Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hamilton",
+        "region": "Waikato",
+        "formatted": "Hamilton, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/2265"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/2265",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-columba",
+      "slug": "church-of-st-columba",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Columba",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hamilton",
+        "region": "Waikato",
+        "formatted": "Hamilton, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41702"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41702",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hamilton",
+        "region": "Waikato",
+        "formatted": "Hamilton, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41700"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41700",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-matthew",
+      "slug": "church-of-st-matthew",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Matthew",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hamilton",
+        "region": "Waikato",
+        "formatted": "Hamilton, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41696"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41696",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-peter-chanel",
+      "slug": "church-of-st-peter-chanel",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter Chanel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hamilton",
+        "region": "Waikato",
+        "formatted": "Hamilton, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41701"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41701",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-pius-x",
+      "slug": "church-of-st-pius-x",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Pius X",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hamilton",
+        "region": "Waikato",
+        "formatted": "Hamilton, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41698"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41698",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:waikato-university-chaplaincy",
+      "slug": "waikato-university-chaplaincy",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Waikato University Chaplaincy",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Chapel",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hamilton",
+        "region": "Waikato",
+        "formatted": "Hamilton, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41697"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41697",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-anthony",
+      "slug": "church-of-st-anthony",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Anthony",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Huntly",
+        "region": "Waikato",
+        "formatted": "Huntly, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41694"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41694",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-pius-x-katikati",
+      "slug": "church-of-st-pius-x-katikati",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Pius X",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Katikati",
+        "region": "Bay of Plenty",
+        "formatted": "Katikati, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41709"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41709",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-gerard",
+      "slug": "church-of-st-gerard",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Gerard",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kawerau",
+        "region": "Bay of Plenty",
+        "formatted": "Kawerau, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41678"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41678",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-peter-kawhia",
+      "slug": "church-of-st-peter-kawhia",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kawhia",
+        "region": "Waikato",
+        "formatted": "Kawhia, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41691"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41691",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-the-holy-angels",
+      "slug": "church-of-the-holy-angels",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Angels",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Matamata",
+        "region": "Waikato",
+        "formatted": "Matamata, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41686"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41686",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-joseph-matata",
+      "slug": "church-of-st-joseph-matata",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Matata",
+        "region": "Bay of Plenty",
+        "formatted": "Matata, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41677"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41677",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-joseph-morrinsville",
+      "slug": "church-of-st-joseph-morrinsville",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Morrinsville",
+        "region": "Waikato",
+        "formatted": "Morrinsville, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41703"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41703",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-thomas-more",
+      "slug": "church-of-st-thomas-more",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Thomas More",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mount Maunganui",
+        "region": "Bay of Plenty",
+        "formatted": "Mount Maunganui, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41712"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41712",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-the-sacred-heart",
+      "slug": "church-of-the-sacred-heart",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Murupara",
+        "region": "Bay of Plenty",
+        "formatted": "Murupara, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41681"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41681",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-hato-paora",
+      "slug": "church-of-hato-paora",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Hato Paora",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ngaputahi",
+        "region": "Bay of Plenty",
+        "formatted": "Ngaputahi, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41682"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41682",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-paul",
+      "slug": "church-of-st-paul",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Paul",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ngaruawahia",
+        "region": "Waikato",
+        "formatted": "Ngaruawahia, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41695"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41695",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-mary",
+      "slug": "church-of-st-mary",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Opotiki",
+        "region": "Bay of Plenty",
+        "formatted": "Opotiki, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41674"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41674",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-our-lady-of-the-sacred-heart",
+      "slug": "church-of-our-lady-of-the-sacred-heart",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Our Lady of the Sacred Heart",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Otorohanga",
+        "region": "Waikato",
+        "formatted": "Otorohanga, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41688"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41688",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-mary-paeroa",
+      "slug": "church-of-st-mary-paeroa",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Paeroa",
+        "region": "Waikato",
+        "formatted": "Paeroa, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41707"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41707",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:ko-maria-te-whaea-tapu-o-te-haahi",
+      "slug": "ko-maria-te-whaea-tapu-o-te-haahi",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Ko Maria Te Whaea Tapu o te Haahi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of Mary, Mother of the Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Poroporo",
+        "region": "Bay of Plenty",
+        "formatted": "Poroporo, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41676"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41676",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-patrick",
+      "slug": "church-of-st-patrick",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Putaruru",
+        "region": "Waikato",
+        "formatted": "Putaruru, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41685"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41685",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church",
+      "slug": "church",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Raglan",
+        "region": "Waikato",
+        "formatted": "Raglan, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41693"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41693",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-the-holy-name",
+      "slug": "church-of-the-holy-name",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Holy Name",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Raglan",
+        "region": "Waikato",
+        "formatted": "Raglan, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41692"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41692",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-mary-rotorua",
+      "slug": "church-of-st-mary-rotorua",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rotorua",
+        "region": "Bay of Plenty",
+        "formatted": "Rotorua, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41680"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41680",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-michael",
+      "slug": "church-of-st-michael",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Michael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Pastoral Area of St Mary of the Cross",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rotorua",
+        "region": "Bay of Plenty",
+        "formatted": "Rotorua, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41679"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41679",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:tyburn-monastery",
+      "slug": "tyburn-monastery",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Tyburn Monastery",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Monastery",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Rotorua",
+        "region": "Bay of Plenty",
+        "formatted": "Rotorua, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41683"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41683",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taumarunui",
+        "region": "Manawatu-Wanganui",
+        "formatted": "Taumarunui, Manawatu-Wanganui, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41671"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41671",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-patrick-taupo",
+      "slug": "church-of-st-patrick-taupo",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Taupo",
+        "region": "Waikato",
+        "formatted": "Taupo, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41673"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41673",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-mary-immaculate",
+      "slug": "church-of-st-mary-immaculate",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Mary Immaculate",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tauranga",
+        "region": "Bay of Plenty",
+        "formatted": "Tauranga, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41711"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41711",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-joseph-te-aroha",
+      "slug": "church-of-st-joseph-te-aroha",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Te Aroha",
+        "region": "Waikato",
+        "formatted": "Te Aroha, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41708"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41708",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-patrick-te-awamutu",
+      "slug": "church-of-st-patrick-te-awamutu",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Te Awamutu",
+        "region": "Waikato",
+        "formatted": "Te Awamutu, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41689"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41689",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-george",
+      "slug": "church-of-st-george",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St George",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Te Kuiti",
+        "region": "Waikato",
+        "formatted": "Te Kuiti, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41687"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41687",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-patrick-te-puke",
+      "slug": "church-of-st-patrick-te-puke",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Te Puke",
+        "region": "Bay of Plenty",
+        "formatted": "Te Puke, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41713"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41713",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-joseph-te-puna",
+      "slug": "church-of-st-joseph-te-puna",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Te Puna",
+        "region": "Bay of Plenty",
+        "formatted": "Te Puna, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41710"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41710",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-pius-x-tokoroa",
+      "slug": "church-of-st-pius-x-tokoroa",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Pius X",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tokoroa",
+        "region": "Waikato",
+        "formatted": "Tokoroa, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41684"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41684",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-joseph-the-worker",
+      "slug": "church-of-st-joseph-the-worker",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph the Worker",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Turangi",
+        "region": "Waikato",
+        "formatted": "Turangi, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41672"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41672",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-joseph-waihi",
+      "slug": "church-of-st-joseph-waihi",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Joseph",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waihi",
+        "region": "Waikato",
+        "formatted": "Waihi, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41704"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41704",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-the-stella-maris",
+      "slug": "church-of-the-stella-maris",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of the Stella Maris",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waihi Beach",
+        "region": "Bay of Plenty",
+        "formatted": "Waihi Beach, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41706"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41706",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-peter-chanel-whakatane",
+      "slug": "church-of-st-peter-chanel-whakatane",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Peter Chanel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Whakatane",
+        "region": "Bay of Plenty",
+        "formatted": "Whakatane, Bay of Plenty, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41675"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41675",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "nz:diocese-of-hamilton:church-of-st-patrick-whangamata",
+      "slug": "church-of-st-patrick-whangamata",
+      "country_iso2": "nz",
+      "jurisdiction_slug": "diocese-of-hamilton",
+      "jurisdiction_name": "Diocese of Hamilton",
+      "ecclesiastical_province_slug": "wellington",
+      "ecclesiastical_province_name": "Wellington",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of St Patrick",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Whangamata",
+        "region": "Waikato",
+        "formatted": "Whangamata, Waikato, New Zealand"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/oceania/41705"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/oceania/41705",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

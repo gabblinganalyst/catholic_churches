@@ -1,0 +1,1105 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:diocese-of-antipolo",
+    "slug": "diocese-of-antipolo",
+    "country_iso2": "ph",
+    "name": "Diocese of Antipolo",
+    "short_name": "Antipolo",
+    "type": "suffragan_diocese",
+    "type_label": "Suffragan Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "manila",
+    "ecclesiastical_province_name": "Manila",
+    "parent_archdiocese_slug": "archdiocese-of-manila",
+    "prelate": "Ruperto C. Santos, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/ruperto-c-santos-d-d/",
+    "official_website": null,
+    "social_url": "https://www.facebook.com/antipolodiocese",
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/anti4",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/anti4",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "social_url"
+        ]
+      }
+    ],
+    "aliases": [
+      "Antipolo",
+      "Marikina",
+      "Rizal"
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 2,
+    "parish_count": 11,
+    "parishes_url": "./data/v1/ph/parishes/diocese-of-antipolo.json"
+  },
+  "vicariates": [
+    {
+      "slug": "immaculate-conception",
+      "name": "Immaculate Conception",
+      "parish_count": 5
+    },
+    {
+      "slug": "our-lady-of-the-abandoned",
+      "name": "Our Lady of the Abandoned",
+      "parish_count": 6
+    }
+  ],
+  "parish_count": 11,
+  "parishes": [
+    {
+      "id": "ph:diocese-of-antipolo:basilica-of-st-paul-of-the-cross",
+      "slug": "basilica-of-st-paul-of-the-cross",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-antipolo",
+      "jurisdiction_name": "Diocese of Antipolo",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-the-abandoned",
+      "vicariate_name": "Our Lady of the Abandoned",
+      "name": "Basilica of St. Paul of the Cross",
+      "alt_name": null,
+      "short_name": "St. Paul of the Cross",
+      "designation": "Minor Basilica",
+      "rite": "Roman (Latin)",
+      "history": "parish 1975; built 2012-2018; ded. 2018.10.20; diocesan shrine 2021.03.19",
+      "address": {
+        "city_or_municipality": "Marikina",
+        "region": "Metro Manila",
+        "formatted": "Sapphire cor. Sandalwood St., SSS Village Brgy Concepcion II Marikina, City"
+      },
+      "geo": {
+        "lat": 14.640187,
+        "lng": 121.120688,
+        "plus_code": "7Q63J4RC+37"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Monday: 06:00am",
+          "Tuesday: 06:00am, 06:00pm",
+          "Wednesday: 06:00am, 06:00pm",
+          "Thursday: 06:00am, 06:00pm",
+          "Friday: 06:00am, 06:00pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 10:30am, 04:00pm, 05:30pm, 07:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Vicentico Flores, Jr.",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stpaulmarikina@antipolodiocese.org",
+        "phone": "8941-7617",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://spcph.cloud/",
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/MBDSPSPCMarikina/",
+          "youtube": "https://www.youtube.com/@MBDSPSPCMarikina"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/6782"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://spcph.cloud/",
+        "office_phone": "https://spcph.cloud/",
+        "office_email": "https://spcph.cloud/",
+        "vicariate": "https://gcatholic.org/churches/asia/6782"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/anti4",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/6782",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/antipolo/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129654",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://spcph.cloud/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-antipolo:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-antipolo",
+      "jurisdiction_name": "Diocese of Antipolo",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": "Holy Family",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1984",
+      "address": {
+        "city_or_municipality": "Marikina",
+        "region": "Metro Manila",
+        "formatted": "C.M Recto, Parang 1809 Marikina, City"
+      },
+      "geo": {
+        "lat": 14.661938,
+        "lng": 121.113813,
+        "plus_code": "7Q63M467+QG"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 06:00pm",
+          "Thursday: 06:00pm",
+          "Friday: 06:00pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 04:00pm, 06:00pm",
+          "Weekdays: 06:00am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Fernando Cornejo",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "hfp.parang@gmail.com",
+        "phone": "8941-7531",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://hfpparang.wixsite.com/ourholyfamily",
+        "newsletter_url": null,
+        "events_url": "https://hfpparang.wixsite.com/ourholyfamily/news-blogs",
+        "rss_url": "https://hfpparang.wixsite.com/ourholyfamily/blog-feed.xml",
+        "socials": {
+          "facebook": "https://www.facebook.com/OurHolyFamilyPH/",
+          "instagram": "https://www.instagram.com/ourholyfamilyph/",
+          "threads": "https://www.threads.net/@ourholyfamilyph"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45954"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://hfpparang.wixsite.com/ourholyfamily",
+        "office_phone": "https://hfpparang.wixsite.com/ourholyfamily",
+        "office_email": "https://hfpparang.wixsite.com/ourholyfamily",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45954"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/anti4",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45954",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/antipolo/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129656",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://hfpparang.wixsite.com/ourholyfamily",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-antipolo:church-of-our-lady-of-guadalupe",
+      "slug": "church-of-our-lady-of-guadalupe",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-antipolo",
+      "jurisdiction_name": "Diocese of Antipolo",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of Our Lady of Guadalupe",
+      "alt_name": null,
+      "short_name": "Our Lady of Guadalupe",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "2009",
+      "address": {
+        "city_or_municipality": "Marikina",
+        "region": "Metro Manila",
+        "formatted": "110 Bulelak St. Malanday Marikina, City"
+      },
+      "geo": {
+        "lat": 14.650937,
+        "lng": 121.096188,
+        "plus_code": "7Q63M32W+9F"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 07:00pm",
+          "Sunday: 06:00am, 07:00am, 08:30am, 05:00pm, 06:00pm",
+          "Weekdays: 06:00am"
+        ],
+        "mass_languages": [
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Emanuele Borelli, SX",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "olgpmarikina@gmail.com",
+        "phone": "8948-2264",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/olgp.marikina/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62420"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/antipolo/",
+        "office_phone": "https://catholink.ph/antipolo/",
+        "office_email": "https://catholink.ph/antipolo/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62420"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/anti4",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62420",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/antipolo/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129662",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-antipolo:church-of-san-antonio-de-padua",
+      "slug": "church-of-san-antonio-de-padua",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-antipolo",
+      "jurisdiction_name": "Diocese of Antipolo",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-the-abandoned",
+      "vicariate_name": "Our Lady of the Abandoned",
+      "name": "Church of San Antonio de Padua",
+      "alt_name": null,
+      "short_name": "San Antonio de Padua",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "2002",
+      "address": {
+        "city_or_municipality": "Marikina",
+        "region": "Metro Manila",
+        "formatted": "76 JP Rizal St. Calumpang Marikina, City"
+      },
+      "geo": {
+        "lat": 14.624812,
+        "lng": 121.088688,
+        "plus_code": "7Q63J3FQ+WF"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Monday: 06:30am",
+          "Tuesday: 05:30pm",
+          "Wednesday: 06:30am",
+          "Thursday: 06:30am",
+          "Friday: 06:30am",
+          "Saturday: 06:30am",
+          "Sunday: 06:00am, 09:00am, 04:30pm, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Alan Oresca",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "rcabansanantoniodepadua@gmail.com",
+        "phone": "8287-1291",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SADPPMarikina/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62421"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/antipolo/",
+        "office_phone": "https://catholink.ph/antipolo/",
+        "office_email": "https://catholink.ph/antipolo/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62421"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/anti4",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62421",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/antipolo/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129651",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-antipolo:church-of-san-isidro-labrador",
+      "slug": "church-of-san-isidro-labrador",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-antipolo",
+      "jurisdiction_name": "Diocese of Antipolo",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of San Isidro Labrador",
+      "alt_name": null,
+      "short_name": "San Isidro Labrador",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1993",
+      "address": {
+        "city_or_municipality": "Marikina",
+        "region": "Metro Manila",
+        "formatted": "Buenmar Ave., Greenland I Brgy. Nangka Marikina, City"
+      },
+      "geo": {
+        "lat": 14.670063,
+        "lng": 121.107187,
+        "plus_code": "7Q63M4C4+2V"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Lourdesto Garcia",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "silpnangka92@gmail.com",
+        "phone": "8948-2829",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45955"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/antipolo/",
+        "office_phone": "https://catholink.ph/antipolo/",
+        "office_email": "https://catholink.ph/antipolo/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45955"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/anti4",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45955",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/antipolo/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-antipolo:church-of-san-jose-manggagawa",
+      "slug": "church-of-san-jose-manggagawa",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-antipolo",
+      "jurisdiction_name": "Diocese of Antipolo",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-the-abandoned",
+      "vicariate_name": "Our Lady of the Abandoned",
+      "name": "Church of San Jose Manggagawa",
+      "alt_name": null,
+      "short_name": "San Jose Manggagawa",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1975",
+      "address": {
+        "city_or_municipality": "Marikina",
+        "region": "Metro Manila",
+        "formatted": "Chorillo-Barangka Marikina, City"
+      },
+      "geo": {
+        "lat": 14.637437,
+        "lng": 121.083813,
+        "plus_code": "7Q63J3PM+XG"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 07:00am, 06:00pm",
+          "Sunday: 08:00am, 10:00am, 06:30pm",
+          "Weekdays: 07:00am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Joselito Santos",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanjoseangmanggagawaparish@gmail.com",
+        "phone": "8948-1073",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SJMPMarikina/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62422"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/antipolo/",
+        "office_phone": "https://catholink.ph/antipolo/",
+        "office_email": "https://catholink.ph/antipolo/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62422"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/anti4",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62422",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/antipolo/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129652",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-antipolo:church-of-st-gabriel-of-our-lady-of-sorrows",
+      "slug": "church-of-st-gabriel-of-our-lady-of-sorrows",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-antipolo",
+      "jurisdiction_name": "Diocese of Antipolo",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of St. Gabriel of Our Lady of Sorrows",
+      "alt_name": null,
+      "short_name": "St. Gabriel of Our Lady of Sorrows",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "2003",
+      "address": {
+        "city_or_municipality": "Marikina",
+        "region": "Metro Manila",
+        "formatted": "143 Narra St. cor. East Drive Brgy. Marikina Heights Marikina, City"
+      },
+      "geo": {
+        "lat": 14.653563,
+        "lng": 121.118813,
+        "plus_code": "7Q63M439+CG"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Monday: 06:00am",
+          "Tuesday: 06:00am, 06:00pm",
+          "Wednesday: 06:00am, 06:00pm",
+          "Thursday: 06:00am, 06:00pm",
+          "Friday: 06:00am, 06:00pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 10:30am, 04:00pm, 05:30pm, 07:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Rey Carvyn Ondap, CP",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sgolsoffice@gmail.com",
+        "phone": "86713805; 89974507",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SGOLSPMarikina/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62419"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/antipolo/",
+        "office_phone": "https://catholink.ph/antipolo/",
+        "office_email": "https://catholink.ph/antipolo/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62419"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/anti4",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62419",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/antipolo/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129660",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-antipolo:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-antipolo",
+      "jurisdiction_name": "Diocese of Antipolo",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-the-abandoned",
+      "vicariate_name": "Our Lady of the Abandoned",
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": "Immaculate Conception",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "2013",
+      "address": {
+        "city_or_municipality": "Marikina",
+        "region": "Metro Manila",
+        "formatted": "Mary Mount St., Provident Villages Brgy. Dela Pena Marikina, City"
+      },
+      "geo": {
+        "lat": 14.629188,
+        "lng": 121.090063,
+        "plus_code": "7Q63J3HR+M2"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Gervacio Evarola",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "icparish.pv@gmail.com",
+        "phone": "8721-9316; 8998-4375; 8650-2188",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45961"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/antipolo/",
+        "office_phone": "https://catholink.ph/antipolo/",
+        "office_email": "https://catholink.ph/antipolo/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45961"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/anti4",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45961",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/antipolo/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-antipolo:church-of-the-immaculate-conception-marikina",
+      "slug": "church-of-the-immaculate-conception-marikina",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-antipolo",
+      "jurisdiction_name": "Diocese of Antipolo",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "immaculate-conception",
+      "vicariate_name": "Immaculate Conception",
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": "Immaculate Conception",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1958",
+      "address": {
+        "city_or_municipality": "Marikina",
+        "region": "Metro Manila",
+        "formatted": "Mary Mount St., Provident Villages Brgy. Dela Pena Marikina, City"
+      },
+      "geo": {
+        "lat": 14.651188,
+        "lng": 121.104188,
+        "plus_code": "7Q63M423+FM"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Gervacio Evarola",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "icparish.pv@gmail.com",
+        "phone": "8721-9316; 8998-4375; 8650-2188",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62425"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/antipolo/",
+        "office_phone": "https://catholink.ph/antipolo/",
+        "office_email": "https://catholink.ph/antipolo/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62425"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/anti4",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62425",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/antipolo/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-antipolo:church-of-the-nativity-of-our-lady",
+      "slug": "church-of-the-nativity-of-our-lady",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-antipolo",
+      "jurisdiction_name": "Diocese of Antipolo",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-the-abandoned",
+      "vicariate_name": "Our Lady of the Abandoned",
+      "name": "Church of the Nativity of Our Lady",
+      "alt_name": null,
+      "short_name": "Nativity of Our Lady",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1992",
+      "address": {
+        "city_or_municipality": "Marikina",
+        "region": "Metro Manila",
+        "formatted": "Industrial Valley Subd. Major Dizon St. Brgy IVC Marikina, City"
+      },
+      "geo": {
+        "lat": 14.626312,
+        "lng": 121.079187,
+        "plus_code": "7Q63J3GH+GM"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 06:00pm",
+          "Friday: 06:00pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 08:00am, 10:00am, 05:00pm, 06:30pm",
+          "Weekdays: 06:00am"
+        ],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Cristopher Gonzales",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "nolp.marikina@gmail.com",
+        "phone": "8681-5950",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/45960"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/antipolo/",
+        "office_phone": "https://catholink.ph/antipolo/",
+        "office_email": "https://catholink.ph/antipolo/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/45960"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/anti4",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/45960",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/antipolo/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129650",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-antipolo:shrine-of-our-lady-of-the-abandoned",
+      "slug": "shrine-of-our-lady-of-the-abandoned",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-antipolo",
+      "jurisdiction_name": "Diocese of Antipolo",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-the-abandoned",
+      "vicariate_name": "Our Lady of the Abandoned",
+      "name": "Shrine of Our Lady of the Abandoned",
+      "alt_name": null,
+      "short_name": "Our Lady of the Abandoned",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": "1690",
+      "address": {
+        "city_or_municipality": "Marikina",
+        "region": "Metro Manila",
+        "formatted": "J.P. Rizal cor V. Gomez St. Brgy. Sta. Elena, 1800 Marikina, City"
+      },
+      "geo": {
+        "lat": 14.630312,
+        "lng": 121.096313,
+        "plus_code": "7Q63J3JW+4G"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Most Rev. Nolly Buco, JCD, DD",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "ola_parish@yahoo.com",
+        "phone": "8646-1781",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62423"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/antipolo/",
+        "office_phone": "https://catholink.ph/antipolo/",
+        "office_email": "https://catholink.ph/antipolo/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62423"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/anti4",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62423",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/antipolo/",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

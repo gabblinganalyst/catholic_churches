@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "vn",
+  "jurisdiction": {
+    "id": "vn:diocese-of-a-lat",
+    "slug": "diocese-of-a-lat",
+    "country_iso2": "vn",
+    "name": "Diocese of Đà Lat",
+    "short_name": "Đà Lat",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+    "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+    "parent_archdiocese_slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/dala0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/dala0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/vn/parishes/diocese-of-a-lat.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

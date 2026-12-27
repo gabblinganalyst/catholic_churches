@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "kr",
+  "jurisdiction": {
+    "id": "kr:archdiocese-of-gwangju",
+    "slug": "archdiocese-of-gwangju",
+    "country_iso2": "kr",
+    "name": "Archdiocese of Gwangju 광주",
+    "short_name": "Gwangju 광주",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Gwangju 광주",
+    "ecclesiastical_province_slug": "gwangju",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kwan0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/kwan0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/kr/parishes/archdiocese-of-gwangju.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

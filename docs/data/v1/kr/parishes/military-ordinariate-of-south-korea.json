@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "kr",
+  "jurisdiction": {
+    "id": "kr:military-ordinariate-of-south-korea",
+    "slug": "military-ordinariate-of-south-korea",
+    "country_iso2": "kr",
+    "name": "Military Ordinariate of South Korea",
+    "short_name": "Military Ordinariate of South Korea",
+    "type": "military_ordinariate",
+    "type_label": "Military Ordinariate",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/skor0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/skor0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/kr/parishes/military-ordinariate-of-south-korea.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

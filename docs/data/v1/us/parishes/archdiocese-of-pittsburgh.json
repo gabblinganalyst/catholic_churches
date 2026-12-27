@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:archdiocese-of-pittsburgh",
+    "slug": "archdiocese-of-pittsburgh",
+    "country_iso2": "us",
+    "name": "Archdiocese of Pittsburgh",
+    "short_name": "Pittsburgh",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Ruthenian",
+    "ecclesiastical_province_name": "Pittsburgh",
+    "ecclesiastical_province_slug": "pittsburgh",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/pitt0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/pitt0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/archdiocese-of-pittsburgh.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

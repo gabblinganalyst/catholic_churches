@@ -1,0 +1,554 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "jp",
+  "country_name": "Japan",
+  "accessed_at": "2026-12-27",
+  "total_jurisdictions": 16,
+  "enriched_jurisdictions": 15,
+  "total_parishes": 965,
+  "type_counts": {
+    "metropolitan_archdiocese": 3,
+    "suffragan_diocese": 12,
+    "personal_ordinariate": 1
+  },
+  "ecclesiastical_provinces": [
+    {
+      "slug": "nagasaki",
+      "name": "Nagasaki 長崎",
+      "jurisdiction_count": 5,
+      "parish_count": 278
+    },
+    {
+      "slug": "osaka-takamatsu",
+      "name": "Osaka-Takamatsu 大阪高松",
+      "jurisdiction_count": 4,
+      "parish_count": 281
+    },
+    {
+      "slug": "tokyo",
+      "name": "Tokyo 東京",
+      "jurisdiction_count": 6,
+      "parish_count": 406
+    },
+    {
+      "slug": "immediately-subject-to-holy-see",
+      "name": "Immediately Subject to Holy See",
+      "jurisdiction_count": 1,
+      "parish_count": 0
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "jp:archdiocese-of-nagasaki",
+      "slug": "archdiocese-of-nagasaki",
+      "country_iso2": "jp",
+      "name": "Archdiocese of Nagasaki 長崎",
+      "short_name": "Nagasaki 長崎",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Nagasaki 長崎",
+      "ecclesiastical_province_slug": "nagasaki",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/naga0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/naga0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 135,
+      "parishes_url": "./data/v1/jp/parishes/archdiocese-of-nagasaki.json"
+    },
+    {
+      "id": "jp:archdiocese-of-osaka-takamatsu",
+      "slug": "archdiocese-of-osaka-takamatsu",
+      "country_iso2": "jp",
+      "name": "Archdiocese of Osaka-Takamatsu 大阪高松",
+      "short_name": "Osaka-Takamatsu 大阪高松",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/osak0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/osak0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 111,
+      "parishes_url": "./data/v1/jp/parishes/archdiocese-of-osaka-takamatsu.json"
+    },
+    {
+      "id": "jp:archdiocese-of-tokyo",
+      "slug": "archdiocese-of-tokyo",
+      "country_iso2": "jp",
+      "name": "Archdiocese of Tokyo 東京",
+      "short_name": "Tokyo 東京",
+      "type": "metropolitan_archdiocese",
+      "type_label": "Metropolitan Archdiocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "ecclesiastical_province_slug": "tokyo",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/toky0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/toky0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 80,
+      "parishes_url": "./data/v1/jp/parishes/archdiocese-of-tokyo.json"
+    },
+    {
+      "id": "jp:diocese-of-fukuoka",
+      "slug": "diocese-of-fukuoka",
+      "country_iso2": "jp",
+      "name": "Diocese of Fukuoka 福岡",
+      "short_name": "Fukuoka 福岡",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Nagasaki 長崎",
+      "ecclesiastical_province_slug": "nagasaki",
+      "parent_archdiocese_slug": "archdiocese-of-nagasaki",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/fuku0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/fuku0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 68,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-fukuoka.json"
+    },
+    {
+      "id": "jp:diocese-of-hiroshima",
+      "slug": "diocese-of-hiroshima",
+      "country_iso2": "jp",
+      "name": "Diocese of Hiroshima 広島",
+      "short_name": "Hiroshima 広島",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "parent_archdiocese_slug": "archdiocese-of-osaka-takamatsu",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/hiro0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/hiro0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 49,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-hiroshima.json"
+    },
+    {
+      "id": "jp:diocese-of-kagoshima",
+      "slug": "diocese-of-kagoshima",
+      "country_iso2": "jp",
+      "name": "Diocese of Kagoshima 鹿児島",
+      "short_name": "Kagoshima 鹿児島",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Nagasaki 長崎",
+      "ecclesiastical_province_slug": "nagasaki",
+      "parent_archdiocese_slug": "archdiocese-of-nagasaki",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kago0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kago0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 31,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-kagoshima.json"
+    },
+    {
+      "id": "jp:diocese-of-kyoto",
+      "slug": "diocese-of-kyoto",
+      "country_iso2": "jp",
+      "name": "Diocese of Kyoto 京都",
+      "short_name": "Kyoto 京都",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "parent_archdiocese_slug": "archdiocese-of-osaka-takamatsu",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kyot0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/kyot0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 60,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-kyoto.json"
+    },
+    {
+      "id": "jp:diocese-of-nagoya",
+      "slug": "diocese-of-nagoya",
+      "country_iso2": "jp",
+      "name": "Diocese of Nagoya 名古屋",
+      "short_name": "Nagoya 名古屋",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Osaka-Takamatsu 大阪高松",
+      "ecclesiastical_province_slug": "osaka-takamatsu",
+      "parent_archdiocese_slug": "archdiocese-of-osaka-takamatsu",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/nago0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/nago0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 61,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-nagoya.json"
+    },
+    {
+      "id": "jp:diocese-of-naha",
+      "slug": "diocese-of-naha",
+      "country_iso2": "jp",
+      "name": "Diocese of Naha 那覇",
+      "short_name": "Naha 那覇",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Nagasaki 長崎",
+      "ecclesiastical_province_slug": "nagasaki",
+      "parent_archdiocese_slug": "archdiocese-of-nagasaki",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/naha0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/naha0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 14,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-naha.json"
+    },
+    {
+      "id": "jp:diocese-of-niigata",
+      "slug": "diocese-of-niigata",
+      "country_iso2": "jp",
+      "name": "Diocese of Niigata 新潟",
+      "short_name": "Niigata 新潟",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "ecclesiastical_province_slug": "tokyo",
+      "parent_archdiocese_slug": "archdiocese-of-tokyo",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/niig0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/niig0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 38,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-niigata.json"
+    },
+    {
+      "id": "jp:diocese-of-oita",
+      "slug": "diocese-of-oita",
+      "country_iso2": "jp",
+      "name": "Diocese of Oita 大分",
+      "short_name": "Oita 大分",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Nagasaki 長崎",
+      "ecclesiastical_province_slug": "nagasaki",
+      "parent_archdiocese_slug": "archdiocese-of-nagasaki",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/oita0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/oita0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 30,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-oita.json"
+    },
+    {
+      "id": "jp:diocese-of-saitama",
+      "slug": "diocese-of-saitama",
+      "country_iso2": "jp",
+      "name": "Diocese of Saitama さいたま",
+      "short_name": "Saitama さいたま",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "ecclesiastical_province_slug": "tokyo",
+      "parent_archdiocese_slug": "archdiocese-of-tokyo",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sait0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sait0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 61,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-saitama.json"
+    },
+    {
+      "id": "jp:diocese-of-sapporo",
+      "slug": "diocese-of-sapporo",
+      "country_iso2": "jp",
+      "name": "Diocese of Sapporo 札幌",
+      "short_name": "Sapporo 札幌",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "ecclesiastical_province_slug": "tokyo",
+      "parent_archdiocese_slug": "archdiocese-of-tokyo",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sapp0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sapp0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 68,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-sapporo.json"
+    },
+    {
+      "id": "jp:diocese-of-sendai",
+      "slug": "diocese-of-sendai",
+      "country_iso2": "jp",
+      "name": "Diocese of Sendai 仙台",
+      "short_name": "Sendai 仙台",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "ecclesiastical_province_slug": "tokyo",
+      "parent_archdiocese_slug": "archdiocese-of-tokyo",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/send0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/send0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 62,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-sendai.json"
+    },
+    {
+      "id": "jp:diocese-of-yokohama",
+      "slug": "diocese-of-yokohama",
+      "country_iso2": "jp",
+      "name": "Diocese of Yokohama 横浜",
+      "short_name": "Yokohama 横浜",
+      "type": "suffragan_diocese",
+      "type_label": "Diocese",
+      "rite": "Roman",
+      "ecclesiastical_province_name": "Tokyo 東京",
+      "ecclesiastical_province_slug": "tokyo",
+      "parent_archdiocese_slug": "archdiocese-of-tokyo",
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/yoko0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/yoko0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 97,
+      "parishes_url": "./data/v1/jp/parishes/diocese-of-yokohama.json"
+    },
+    {
+      "id": "jp:personal-ordinariate-of-our-lady-of-the-southern-cross",
+      "slug": "personal-ordinariate-of-our-lady-of-the-southern-cross",
+      "country_iso2": "jp",
+      "name": "Personal Ordinariate of Our Lady of the Southern Cross",
+      "short_name": "Our Lady of the Southern Cross",
+      "type": "personal_ordinariate",
+      "type_label": "Personal Ordinariate",
+      "rite": "Anglican",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": null,
+      "social_url": null,
+      "aliases": [],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sout0"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/dioceses/diocese/sout0",
+          "license": "third_party_attribution"
+        }
+      ],
+      "coverage_status": "backbone_only",
+      "vicariate_count": 0,
+      "parish_count": 0,
+      "parishes_url": "./data/v1/jp/parishes/personal-ordinariate-of-our-lady-of-the-southern-cross.json"
+    }
+  ]
+}

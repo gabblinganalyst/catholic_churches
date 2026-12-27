@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "th",
+  "jurisdiction": {
+    "id": "th:archdiocese-of-bangkok",
+    "slug": "archdiocese-of-bangkok",
+    "country_iso2": "th",
+    "name": "Archdiocese of Bangkok",
+    "short_name": "Bangkok",
+    "type": "metropolitan_archdiocese",
+    "type_label": "Metropolitan Archdiocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Bangkok",
+    "ecclesiastical_province_slug": "bangkok",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/bang1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/bang1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/th/parishes/archdiocese-of-bangkok.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

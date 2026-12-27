@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:personal-ordinariate-of-the-chair-of-saint-peter",
+    "slug": "personal-ordinariate-of-the-chair-of-saint-peter",
+    "country_iso2": "us",
+    "name": "Personal Ordinariate of The Chair of Saint Peter",
+    "short_name": "The Chair of Saint Peter",
+    "type": "personal_ordinariate",
+    "type_label": "Personal Ordinariate",
+    "rite": "Anglican",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/chai0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/chai0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/personal-ordinariate-of-the-chair-of-saint-peter.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

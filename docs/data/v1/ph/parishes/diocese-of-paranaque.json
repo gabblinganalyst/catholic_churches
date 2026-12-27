@@ -1,0 +1,5170 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:diocese-of-paranaque",
+    "slug": "diocese-of-paranaque",
+    "country_iso2": "ph",
+    "name": "Diocese of Parañaque",
+    "short_name": "Parañaque",
+    "type": "suffragan_diocese",
+    "type_label": "Suffragan Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "manila",
+    "ecclesiastical_province_name": "Manila",
+    "parent_archdiocese_slug": "archdiocese-of-manila",
+    "prelate": "Jesse E. Mercado, D.D.",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/jesse-e-mercado-d-d/",
+    "official_website": null,
+    "social_url": "https://www.facebook.com/romancatholicdop",
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/para9",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/para9",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "social_url"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 6,
+    "parish_count": 55,
+    "parishes_url": "./data/v1/ph/parishes/diocese-of-paranaque.json"
+  },
+  "vicariates": [
+    {
+      "slug": "holy-family",
+      "name": "Holy Family",
+      "parish_count": 8
+    },
+    {
+      "slug": "our-lady-of-abandoned",
+      "name": "Our Lady of Abandoned",
+      "parish_count": 14
+    },
+    {
+      "slug": "san-antonio-de-padua",
+      "name": "San Antonio de Padua",
+      "parish_count": 10
+    },
+    {
+      "slug": "santa-rita-de-cascia",
+      "name": "Santa Rita de Cascia",
+      "parish_count": 8
+    },
+    {
+      "slug": "st-joseph",
+      "name": "St. Joseph",
+      "parish_count": 7
+    },
+    {
+      "slug": "st-martin-de-porres",
+      "name": "St. Martin de Porres",
+      "parish_count": 8
+    }
+  ],
+  "parish_count": 55,
+  "parishes": [
+    {
+      "id": "ph:diocese-of-paranaque:church-of-ina-ng-awa",
+      "slug": "church-of-ina-ng-awa",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Church of Ina ng Awa",
+      "alt_name": null,
+      "short_name": "Ina ng Awa",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1994",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "National Bureau of Correction, NBP Reservation Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.384688,
+        "lng": 121.032437,
+        "plus_code": "7Q6392MJ+VX"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 08:00am",
+          "Sunday: 08:00am, 05:00pm",
+          "Weekdays: 07:00am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Agalito Tarog",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "inangawaparish@gmail.com, lannunziata.parish@yahoo.com, mcjparish@gmail.com, mmgparish2009@yahoo.com, olapmapagampon@yahoo.com, olmmnsp@yahoo.com, banalnapusonijesus@gmail.com, sannicolasdetolentinojubilee@gmail.com, parokyacalungsod@gmail.com, sanroqueparokya@yahoo.com, stjamesthegreat.parish@yahoo.com.ph, st.jeromeemiliani_alabang@yahoo.com, peregrinepinoy@yahoo.com",
+        "phone": "Telefax: 8846-8685",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://www.inangawaparish.org.ph/",
+        "newsletter_url": "https://www.inangawaparish.org.ph/bulletin",
+        "events_url": "https://www.inangawaparish.org.ph/articles-news-readings",
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/inangawaparish/?locale=tl_PH"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62270"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://www.inangawaparish.org.ph/",
+        "office_phone": "https://www.inangawaparish.org.ph/",
+        "office_email": "https://www.inangawaparish.org.ph/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62270"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62270",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129477",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://www.inangawaparish.org.ph/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-st-james-the-great",
+      "slug": "church-of-st-james-the-great",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Church of St. James the Great",
+      "alt_name": null,
+      "short_name": "St. James the Great",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1990",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "Cuenca cor. Ibaan St. Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.391562,
+        "lng": 121.014562,
+        "plus_code": "7Q6392R7+JR"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 03:30pm, 05:30pm",
+          "Sunday: 08:00am, 10:00am, 11:30am, 04:00pm (Filipino), 06:00pm, 07:30pm",
+          "Weekdays: 06:30am, 05:00pm, 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Rodel Paulino",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stjamesthegreat.parish@yahoo.com.ph",
+        "phone": "Tel: 8807-1623 Fax: 8842-5140",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://stjamesbecs.org/",
+        "newsletter_url": null,
+        "events_url": "https://stjamesbecs.org",
+        "rss_url": "https://stjamesbecs.org/feed/",
+        "socials": {
+          "facebook": "https://www.facebook.com/stjamesthegreatalabang/",
+          "youtube": "https://www.youtube.com/@MannyBlasII/videos"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62269"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://stjamesbecs.org/",
+        "office_phone": "https://stjamesbecs.org/",
+        "office_email": "https://stjamesbecs.org/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62269"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62269",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129485",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://stjamesbecs.org/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:diocesan-shrine-of-st-peregrine-laziosi",
+      "slug": "diocesan-shrine-of-st-peregrine-laziosi",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Diocesan Shrine of St. Peregrine Laziosi",
+      "alt_name": null,
+      "short_name": "St. Peregrine Laziosi",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": "1985",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "National Road Tunasan, Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.373687,
+        "lng": 121.047563,
+        "plus_code": "7Q6392FX+F2"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Monday: 06:00am (Filipino), 06:00pm (English)",
+          "Tuesday: 06:00am (Filipino), 12:00pm (Filipino), 06:00pm (English)",
+          "Wednesday: 06:00am (Filipino), 06:00pm (English)",
+          "Thursday: 06:00am (Filipino), 06:00pm (English)",
+          "Friday: 06:00am (Filipino), 06:00pm (English)",
+          "Saturday: 06:00am (Filipino), 06:00pm (English)",
+          "Sunday: 05:30am (Filipino), 07:00am (Filipino), 09:00am (Filipino), 11:00am (Filipino), 02:00pm (Filipino), 04:00pm (Filipino), 06:00pm (English), 07:30pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Renato Ma. Gella, OSM",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "peregrinepinoy@yahoo.com",
+        "phone": "Tel: 8842-2424",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://stperegrineparish.org/",
+        "newsletter_url": null,
+        "events_url": "https://stperegrineparish.org/category/news/",
+        "rss_url": "https://stperegrineparish.org/feed/",
+        "socials": {
+          "facebook": "https://www.facebook.com/stperegrine.ph/",
+          "instagram": "https://www.instagram.com/stperegrineparish/",
+          "x": "https://twitter.com/stperegrine_ph",
+          "youtube": "https://www.youtube.com/c/stperegrineparishorg"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43414"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://stperegrineparish.org/",
+        "office_phone": "https://stperegrineparish.org/",
+        "office_email": "https://stperegrineparish.org/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/43414"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43414",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://stperegrineparish.org/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:basilica-of-mary-help-of-christians",
+      "slug": "basilica-of-mary-help-of-christians",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-martin-de-porres",
+      "vicariate_name": "St. Martin de Porres",
+      "name": "Basilica of Mary Help of Christians",
+      "alt_name": null,
+      "short_name": "Mary Help of Christians",
+      "designation": "Minor Basilica",
+      "rite": "Roman (Latin)",
+      "history": "parish 1975; nat. shrine 1985.08.15; canonically crowned 2022.05.24",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Better Living Subd. Parañaque City"
+      },
+      "geo": {
+        "lat": 14.481938,
+        "lng": 121.028687,
+        "plus_code": "7Q63F2JH+QF"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 06:30am, 07:00am, 07:30am, 06:30pm, 07:00pm",
+          "Sunday: 06:00am, 08:00am (Filipino), 10:00am (Filipino), 12:00pm (Filipino), 03:00pm (Filipino), 05:00pm, 07:00pm",
+          "Weekdays: 06:00am, 06:30am, 07:00am, 07:30am, 06:30pm (Filipino), 07:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Crisostomo Magbitang, SDB",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "nsmhcp@gmail.com",
+        "phone": "TeleFax: 8823-9220, 8398-0629; 8986-9001",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://nsmhcp.weebly.com/",
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/NSMHCParish/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3654"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://nsmhcp.weebly.com/",
+        "office_phone": "https://nsmhcp.weebly.com/",
+        "office_email": "https://nsmhcp.weebly.com/",
+        "vicariate": "https://gcatholic.org/churches/asia/3654"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3654",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129317",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://nsmhcp.weebly.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-mary-mother-of-good-counsel",
+      "slug": "church-of-mary-mother-of-good-counsel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-antonio-de-padua",
+      "vicariate_name": "San Antonio de Padua",
+      "name": "Church of Mary, Mother of Good Counsel",
+      "alt_name": null,
+      "short_name": "Mary, Mother of Good Counsel",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1979",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Peach St. Marcelo Green Village Parañaque City"
+      },
+      "geo": {
+        "lat": 14.477188,
+        "lng": 121.039438,
+        "plus_code": "7Q63F2GQ+VQ"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 07:00pm",
+          "Friday: 07:00pm",
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 06:30am (Filipino), 08:30am, 10:30am, 05:00pm, 07:00pm",
+          "Weekdays: 06:30am"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Msgr. Mario Josefino Martinez",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "marymother_28@yahoo.com.ph",
+        "phone": "Telefax: 8821-3789",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://mmgcparish.com/",
+        "newsletter_url": null,
+        "events_url": "https://mmgcparish.com/faculty-and-students-talk-about-faith-in-the-sciences/",
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/MMGCPOfficial/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62282"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://mmgcparish.com/",
+        "office_phone": "https://mmgcparish.com/",
+        "office_email": "https://mmgcparish.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62282"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62282",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129294",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://mmgcparish.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-our-lady-of-beautiful-love",
+      "slug": "church-of-our-lady-of-beautiful-love",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-martin-de-porres",
+      "vicariate_name": "St. Martin de Porres",
+      "name": "Church of Our Lady of Beautiful Love",
+      "alt_name": null,
+      "short_name": "Our Lady of Beautiful Love",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1969",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "80 Washington St. Merville Park Subd. Parañaque City"
+      },
+      "geo": {
+        "lat": 14.498937,
+        "lng": 121.022062,
+        "plus_code": "7Q63F2XC+HR"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Thursday: 05:00pm",
+          "Saturday: 09:00am, 06:00pm",
+          "Sunday: 07:30am, 09:00am, 10:30am, 04:00pm, 05:30pm, 07:00pm",
+          "Weekdays: 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Benjamin Molina, Jr.",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "olblparish2016@yahoo.com",
+        "phone": "Tel: 8824-2688",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://olblparish.wordpress.com/",
+        "newsletter_url": null,
+        "events_url": "https://olblparish.wordpress.com/category/announcements/",
+        "rss_url": "https://olblparish.wordpress.com/feed/",
+        "socials": {
+          "facebook": "https://www.facebook.com/olblparish/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62274"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://olblparish.wordpress.com/",
+        "office_phone": "https://olblparish.wordpress.com/",
+        "office_email": "https://olblparish.wordpress.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62274"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62274",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129319",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://olblparish.wordpress.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-the-acsension-of-our-lord",
+      "slug": "church-of-the-acsension-of-our-lord",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-antonio-de-padua",
+      "vicariate_name": "San Antonio de Padua",
+      "name": "Church of the Acsension of Our Lord",
+      "alt_name": null,
+      "short_name": "Acsension of Our Lord",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1983",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Goodwill 2 Subd. Sucat, Parañaque City"
+      },
+      "geo": {
+        "lat": 14.453812,
+        "lng": 121.039687,
+        "plus_code": "7Q63F23Q+GV"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Roderick Pacoma",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "ascensionparishsucat@yahoo.com",
+        "phone": "Telefax: 8826-4396",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://myparish.wordpress.com/",
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": "https://myparish.wordpress.com/feed/",
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62284"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://myparish.wordpress.com/",
+        "office_phone": "https://myparish.wordpress.com/",
+        "office_email": "https://myparish.wordpress.com/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62284"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62284",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://myparish.wordpress.com/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-the-presentation-of-the-child-jesus",
+      "slug": "church-of-the-presentation-of-the-child-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-antonio-de-padua",
+      "vicariate_name": "San Antonio de Padua",
+      "name": "Church of the Presentation of the Child Jesus",
+      "alt_name": null,
+      "short_name": "Presentation of the Child Jesus",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1982",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "34 Aguirre Ave. Cor. . Cruz St. Parañaque City"
+      },
+      "geo": {
+        "lat": 14.454688,
+        "lng": 121.011313,
+        "plus_code": "7Q63F236+VG"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 05:00pm, 06:00pm",
+          "Sunday: 06:00am (Filipino), 07:30am, 09:00am, 10:30am, 12:30pm, 03:00pm, 04:30pm, 06:00pm, 07:30pm",
+          "Weekdays: 06:30am, 05:00pm, 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Elmer Ilao",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "pcjparishoffice@gmail.com",
+        "phone": "Tel: 8825-4151 Fax: 8826-7390",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://www.pcjparish.org/",
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/pcjparish/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43416"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://www.pcjparish.org/",
+        "office_phone": "https://www.pcjparish.org/",
+        "office_email": "https://www.pcjparish.org/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/43416"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43416",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129305",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://www.pcjparish.org/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-the-resurrection-of-our-lord",
+      "slug": "church-of-the-resurrection-of-our-lord",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-antonio-de-padua",
+      "vicariate_name": "San Antonio de Padua",
+      "name": "Church of the Resurrection of Our Lord",
+      "alt_name": null,
+      "short_name": "Resurrection of Our Lord",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1972",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "J. Cabarrus cor. Gng. Elsie Gatches St. Parañaque City"
+      },
+      "geo": {
+        "lat": 14.446688,
+        "lng": 121.027687,
+        "plus_code": "7Q63C2WH+M3"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Friday: 04:00pm",
+          "Saturday: 06:30am, 12:15pm, 06:30pm",
+          "Sunday: 06:30am (Filipino), 08:00am, 09:30am, 11:00am, 03:30pm (Filipino), 05:00pm, 06:30pm",
+          "Weekdays: 06:30am, 12:15pm, 06:30pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Msgr. Melchor David",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "rolp1972@yahoo.com",
+        "phone": "Telefax: 8842-5434; 8703-1285",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://www.rolpbf.org/",
+        "newsletter_url": null,
+        "events_url": "https://www.rolpbf.org/news.php",
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/resurrectionbf",
+          "instagram": "https://www.instagram.com/resurrectionbf/",
+          "x": "https://twitter.com/resurrectionbf"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62281"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://www.rolpbf.org/",
+        "office_phone": "https://www.rolpbf.org/",
+        "office_email": "https://www.rolpbf.org/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62281"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62281",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129532",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://www.rolpbf.org/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:national-shrine-of-our-lady-of-perpetual-help",
+      "slug": "national-shrine-of-our-lady-of-perpetual-help",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "National Shrine of Our Lady of Perpetual Help",
+      "alt_name": null,
+      "short_name": "Our Lady of Perpetual Help",
+      "designation": "National Shrine",
+      "rite": "Roman (Latin)",
+      "history": "parish 1932; nat. shrine 1958.01; cons. 1958.12.01",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Redemptorist Road Baclaran, Parañaque City"
+      },
+      "geo": {
+        "lat": 14.531437,
+        "lng": 120.994813,
+        "plus_code": "7Q62GXJV+HW"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Sunday: 06:30am (Filipino), 08:00am (Filipino), 09:30am (English), 11:00am (English), 12:30pm (Filipino), 02:00pm (Filipino), 03:30pm (Filipino), 05:00pm (English), 06:30pm (English), 08:00pm (English)"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Victorino Cueto, CSSR",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "baclaranrector@yahoo.com",
+        "phone": "Tels: 8832-1150 to 51; 8833-5016; 8551-1753",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://www.baclaranchurch.org/",
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/omphbaclaran",
+          "instagram": "https://www.instagram.com/baclaran",
+          "youtube": "https://www.youtube.com/@BaclaranChurchRedemptorist"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3657"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://www.baclaranchurch.org/",
+        "office_phone": "https://www.baclaranchurch.org/",
+        "office_email": "https://www.baclaranchurch.org/",
+        "vicariate": "https://gcatholic.org/churches/asia/3657"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3657",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://www.baclaranchurch.org/",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-christ-the-king",
+      "slug": "church-of-christ-the-king",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of Christ the King",
+      "alt_name": null,
+      "short_name": "Christ the King",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1979",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "San Isidro Subd. Pamplona, Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.458312,
+        "lng": 120.969562,
+        "plus_code": "7Q62FX59+8R"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jason Bill Valeza",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "ctk_parish@yahoo.com",
+        "phone": "Telefax: 8874-0640",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62257"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62257"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62257",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-madonna-del-divino-amore",
+      "slug": "church-of-madonna-del-divino-amore",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Church of Madonna del Divino Amore",
+      "alt_name": null,
+      "short_name": "Madonna del Divino Amore",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": "quasi-parish 2010",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "Ayala Southvale Drive, Almanza Dos Daang Reyna, Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.402438,
+        "lng": 121.008188,
+        "plus_code": "7Q63C225+X7"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 07:00am, 05:00pm",
+          "Sunday: 07:00am (Filipino), 09:00am, 11:00am, 05:00pm (Filipino), 06:30pm",
+          "Weekdays: 07:00am"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Carmelo Estores",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "mddamoreparish@gmail.com",
+        "phone": "Tel: 8475-4402",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/madonnadeldivinoamore/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62295"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62295"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62295",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129438",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-mary-immaculate",
+      "slug": "church-of-mary-immaculate",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Church of Mary Immaculate",
+      "alt_name": null,
+      "short_name": "Mary Immaculate",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1979",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "Apollo III St. Moonwalk Village Talon V, Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.426063,
+        "lng": 120.999063,
+        "plus_code": "7Q62CXGX+CJ"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Fidel Fabile",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "maryimmaculateparishchurch@yahoo.com",
+        "phone": "Tel: 8801-7806",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/mipnaturechurch/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62290"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62290"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62290",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129439",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-mary-mother-of-the-church",
+      "slug": "church-of-mary-mother-of-the-church",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Church of Mary, Mother of the Church",
+      "alt_name": null,
+      "short_name": "Mary, Mother of the Church",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1979",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "Capitoline Hills Street, Vista Grande Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.426563,
+        "lng": 120.992563,
+        "plus_code": "7Q62CXGV+J2"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Tuesday: 05:30pm",
+          "Wednesday: 05:30pm",
+          "Thursday: 05:30pm",
+          "Friday: 05:30pm",
+          "Saturday: 06:30am, 06:30pm",
+          "Sunday: 06:00am (English), 07:30am, 09:00am, 10:30am, 12:15pm, 03:00pm, 05:00pm, 07:00pm",
+          "Weekdays: 06:30am, 06:30pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Ernesto Sican",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "mmcp.bfrv1979@gmail.com",
+        "phone": "TeleFax: 8873-9287, 8834-5424",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://m.facebook.com/MMCPBFResort"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62291"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62291"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62291",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105362",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-our-lady-of-fatima",
+      "slug": "church-of-our-lady-of-fatima",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of Our Lady of Fatima",
+      "alt_name": null,
+      "short_name": "Our Lady of Fatima",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1976",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "Fatima St., Philamlife Village Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.447438,
+        "lng": 120.977187,
+        "plus_code": "7Q62CXWG+XV"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Raul Tito Rañola",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "fatima.philam@yahoo.com",
+        "phone": "Tel: 8871-0223",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43415"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/43415"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43415",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-our-lady-of-the-pillar",
+      "slug": "church-of-our-lady-of-the-pillar",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Church of Our Lady of the Pillar",
+      "alt_name": null,
+      "short_name": "Our Lady of the Pillar",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1986",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "Mercury Road, Pilar Village Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.418688,
+        "lng": 121.008937,
+        "plus_code": "7Q63C295+FH"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 07:30am, 06:30pm",
+          "Sunday: 06:00am (Filipino), 07:30am, 09:00am, 10:30am, 04:00pm (Filipino), 05:30pm, 07:00pm",
+          "Weekdays: 06:00am, 07:30am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Christian Emmanuel Gabinete",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "pillarparish@yahoo.com",
+        "phone": "Tel: 8806-1555",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/OurLadyofthePillarParishLasPinas/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62292"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62292"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62292",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129441",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-san-isidro-labrador",
+      "slug": "church-of-san-isidro-labrador",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Church of San Isidro Labrador",
+      "alt_name": null,
+      "short_name": "San Isidro Labrador",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1999",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "Zodiac Ave. Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.431938,
+        "lng": 121.012312,
+        "plus_code": "7Q63C2J6+QW"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jonathan Cadiz",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "silparish@yahoo.com.ph",
+        "phone": "TeleFax: 8800-8679, 8800-4667",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62294"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62294"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62294",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-santo-cristo",
+      "slug": "church-of-santo-cristo",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Church of Santo Cristo",
+      "alt_name": null,
+      "short_name": "Santo Cristo",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1995",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "Soldier’s Hill II Subd. Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.411813,
+        "lng": 120.996813,
+        "plus_code": "7Q62CX6W+PP"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Mariel Sarez",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stocristoparish@ymail.com",
+        "phone": "Tel: 8805-4081",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62293"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62293"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62293",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-st-joseph-the-worker",
+      "slug": "church-of-st-joseph-the-worker",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of St. Joseph the Worker",
+      "alt_name": null,
+      "short_name": "St. Joseph the Worker",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1997",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "Mariposa cor. Georgia Sts. Talon 3, Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.447313,
+        "lng": 121.000438,
+        "plus_code": "7Q63C2W2+W5"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Joselito Villanueva",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanjosetheworker@yahoo.com",
+        "phone": "Telefax: 8820-9617, 8836-3319",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62261"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62261"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62261",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-the-good-shepherd",
+      "slug": "church-of-the-good-shepherd",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of the Good Shepherd",
+      "alt_name": null,
+      "short_name": "Good Shepherd",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1986",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "14 Sanggumay St., Doña Manuela Subd. Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.460688,
+        "lng": 120.977062,
+        "plus_code": "7Q62FX6G+7R"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Wilmer Cacao, SMA",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "gsp_office01@yahoo.com",
+        "phone": "Telefax: 8873-5837, 8873-2040",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62258"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62258"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62258",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-the-holy-family",
+      "slug": "church-of-the-holy-family",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Church of the Holy Family",
+      "alt_name": null,
+      "short_name": "Holy Family",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1970",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "29 CRM Dulce cor. CRM Ave. Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.419062,
+        "lng": 121.013813,
+        "plus_code": "7Q63C297+JG"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Gilbert Romulo Jr.",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "holyfamily_parish@yahoo.com",
+        "phone": "TeleFax: 8801-4919",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62289"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62289"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62289",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-the-immaculate-conception",
+      "slug": "church-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": "Immaculate Conception",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1996",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "Marquez St.. Cor. Chapel Road Manuyo Dos, Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.470563,
+        "lng": 120.992688,
+        "plus_code": "7Q62FXCV+63"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Marcelo Arturo Morota",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "immaculatemanuyodos@yahoo.com.ph",
+        "phone": "Telefax: 8571-1097",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62260"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62260"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62260",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-the-last-supper-of-our-lord",
+      "slug": "church-of-the-last-supper-of-our-lord",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Church of the Last Supper of Our Lord",
+      "alt_name": null,
+      "short_name": "Last Supper of Our Lord",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1986",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "Manila Times Village Pamplona, Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.449688,
+        "lng": 120.986563,
+        "plus_code": "7Q62CXXP+VJ"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Virginio Pedregosa",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "lastsupperparish@yahoo.com",
+        "phone": "Telefax: 8872-4392",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62259"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62259"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62259",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:diocesan-shrine-of-the-five-wounds-of-our-lord-jesus-christ",
+      "slug": "diocesan-shrine-of-the-five-wounds-of-our-lord-jesus-christ",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "holy-family",
+      "vicariate_name": "Holy Family",
+      "name": "Diocesan Shrine of the Five Wounds of Our Lord Jesus Christ",
+      "alt_name": null,
+      "short_name": "Five Wounds of Our Lord Jesus Christ",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": "1985",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "364 Real St. Talon, Las Piñas"
+      },
+      "geo": {
+        "lat": 14.439188,
+        "lng": 121.002313,
+        "plus_code": "7Q63C2Q2+MW"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am (Filipino), 06:30pm",
+          "Sunday: 07:00am (Filipino), 09:30am, 10:45am (Filipino), 12:15pm, 03:30pm (Filipino), 05:00pm (Filipino), 06:30pm",
+          "Weekdays: 07:00am (Filipino), 06:30pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Abel Maglines, CSS",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "fivewoundsshrine@yahoo.com",
+        "phone": "Tels: 8801-4020, 8800-5291, 8800-1456",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/5WoundsShrine/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/43413"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/43413"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/43413",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129436",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:shrine-of-st-joseph",
+      "slug": "shrine-of-st-joseph",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-joseph",
+      "vicariate_name": "St. Joseph",
+      "name": "Shrine of St. Joseph",
+      "alt_name": null,
+      "short_name": "St. Joseph",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": "1795; diocesan shrine 2020.02.13; episcopal coronation of St. Joseph 2020",
+      "address": {
+        "city_or_municipality": "Las Piñas",
+        "region": "Metro Manila",
+        "formatted": "P. Diego Cerra Ave., Las Piñas City"
+      },
+      "geo": {
+        "lat": 14.481188,
+        "lng": 120.981562,
+        "plus_code": "7Q62FXJJ+FJ"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Msgr. Roberto Olaguer",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sjpbambooorgan@yahoo.com",
+        "phone": "Tels: 8828-5316 to 17; Fax: 8828-5315",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/46526"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/46526"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/46526",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:chapel-of-our-lady-of-lourdes",
+      "slug": "chapel-of-our-lady-of-lourdes",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Chapel of Our Lady of Lourdes",
+      "alt_name": null,
+      "short_name": "Our Lady of Lourdes",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "National Bureau of Correction, NBP Reservation Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.414188,
+        "lng": 121.040688,
+        "plus_code": "7Q63C27R+M7"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 05:00pm, 06:00pm",
+          "Friday: 05:00pm, 06:00pm",
+          "Saturday: 05:00pm",
+          "Sunday: 08:30am, 10:00am, 03:30pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Agalito Tarog",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "inangawaparish@gmail.com, lannunziata.parish@yahoo.com, mcjparish@gmail.com, mmgparish2009@yahoo.com, olapmapagampon@yahoo.com, olmmnsp@yahoo.com, banalnapusonijesus@gmail.com, sannicolasdetolentinojubilee@gmail.com, parokyacalungsod@gmail.com, sanroqueparokya@yahoo.com, stjamesthegreat.parish@yahoo.com.ph, st.jeromeemiliani_alabang@yahoo.com, peregrinepinoy@yahoo.com",
+        "phone": "Telefax: 8846-8685",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/lourdeschapel.alabang/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119661"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/119661"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119661",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129927",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-lannunziata",
+      "slug": "church-of-lannunziata",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Church of L’Annunziata",
+      "alt_name": null,
+      "short_name": "L’Annunziata",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1984",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "Victoria Homes Subd. Tunasan, Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.364188,
+        "lng": 121.016062,
+        "plus_code": "7Q639278+MC"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am",
+          "Sunday: 06:30am, 08:00am, 05:00pm",
+          "Weekdays: 06:30am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Nelson Osorio, OSJ",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "lannunziata.parish@yahoo.com",
+        "phone": "Tel: 7577-3707",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/LANNUNZIATA.PARISH/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62267"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62267"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62267",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129478",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-mary-cause-of-our-joy",
+      "slug": "church-of-mary-cause-of-our-joy",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Church of Mary Cause of Our Joy",
+      "alt_name": null,
+      "short_name": "Mary Cause of Our Joy",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1982",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "Soldier’s Hill Village Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.401438,
+        "lng": 121.035063,
+        "plus_code": "7Q63C22P+H2"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 06:00am, 08:00am, 10:00am, 05:00pm, 07:00pm",
+          "Weekdays: 06:00pm, 06:30pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Rustico Cruz",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "mcjparish@gmail.com",
+        "phone": "Telefax: 7340-0900",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/mcjparish/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62265"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62265"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62265",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129479",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-mary-mother-of-god",
+      "slug": "church-of-mary-mother-of-god",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Church of Mary, Mother of God",
+      "alt_name": null,
+      "short_name": "Mary, Mother of God",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1980",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "National Road Bayanan, Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.408187,
+        "lng": 121.047187,
+        "plus_code": "7Q63C25W+7V"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Bon Navarro",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "mmgparish2009@yahoo.com",
+        "phone": "Telefax: 8862-1746",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62264"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62264"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62264",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-san-nicolas-de-tolentino",
+      "slug": "church-of-san-nicolas-de-tolentino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Church of San Nicolas de Tolentino",
+      "alt_name": null,
+      "short_name": "San Nicolas de Tolentino",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1987",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "M.L. Quezon St. Cupang, Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.437313,
+        "lng": 121.050313,
+        "plus_code": "7Q63C3P2+W4"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 07:00am, 06:30pm",
+          "Sunday: 06:00am, 07:30am, 05:00pm, 06:30pm",
+          "Weekdays: 06:00pm, 06:30pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Remigio Omale",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sannicolasdetolentinojubilee@gmail.com",
+        "phone": "Telefax: 8372-6542",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/ParokyaNiKulas/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62268"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62268"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62268",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129483",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-san-pedro-calungsod",
+      "slug": "church-of-san-pedro-calungsod",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Church of San Pedro Calungsod",
+      "alt_name": null,
+      "short_name": "San Pedro Calungsod",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": "quasi-parish 2012",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "Southville 3 Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.368937,
+        "lng": 121.021187,
+        "plus_code": "7Q63929C+HF"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Tuesday: 05:00pm",
+          "Wednesday: 05:00pm",
+          "Thursday: 05:00pm",
+          "Friday: 05:00pm",
+          "Saturday: 11:00am",
+          "Sunday: 06:00am, 08:00am, 04:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Rodel Paulino",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "parokyacalungsod@gmail.com",
+        "phone": "Tel: 8651-1986",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62272"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62272"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62272",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129531",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-san-roque",
+      "slug": "church-of-san-roque",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Church of San Roque",
+      "alt_name": null,
+      "short_name": "San Roque",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1970",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "T. Molina cor. Mendiola St. Alabang, Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.418563,
+        "lng": 121.048438,
+        "plus_code": "7Q63C29X+C9"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jose Duabe",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanroqueparokya@yahoo.com",
+        "phone": "Telefax: 8809-0436; 8842-2017",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62263"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62263"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62263",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-st-jerome-emiliani-and-santa-susana",
+      "slug": "church-of-st-jerome-emiliani-and-santa-susana",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Church of St. Jerome Emiliani and Santa Susana",
+      "alt_name": null,
+      "short_name": "St. Jerome Emiliani and Santa Susana",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1982",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "New Alabang Village Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.422438,
+        "lng": 121.031687,
+        "plus_code": "7Q63C2CJ+XM"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Angeles Javier San Jose",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "st.jeromeemiliani_alabang@yahoo.com",
+        "phone": "Tel: 8842-4947",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62266"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62266"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62266",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-the-sacred-heart-of-jesus",
+      "slug": "church-of-the-sacred-heart-of-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Church of the Sacred Heart of Jesus",
+      "alt_name": null,
+      "short_name": "Sacred Heart of Jesus",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1997",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "Alabang Hills Village Cupang, Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.434813,
+        "lng": 121.042063,
+        "plus_code": "7Q63C2MR+WR"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 05:00pm",
+          "Thursday: 05:00pm",
+          "Saturday: 06:00am, 04:00pm, 05:00pm",
+          "Sunday: 08:00am, 10:00am, 05:00pm, 06:30pm",
+          "Weekdays: 06:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Msgr. Allen Aganon",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "banalnapusonijesus@gmail.com",
+        "phone": "Tel: 8807-9847, 8777-3443",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/shjpmunti/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62271"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62271"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62271",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129482",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:national-shrine-of-our-lady-of-the-miraculous-medal",
+      "slug": "national-shrine-of-our-lady-of-the-miraculous-medal",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "National Shrine of Our Lady of the Miraculous Medal",
+      "alt_name": null,
+      "short_name": "Our Lady of the Miraculous Medal",
+      "designation": "National Shrine",
+      "rite": "Roman (Latin)",
+      "history": "ded. 1980.09.07; parish 1981",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "Posadas Village Sucat, Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.461188,
+        "lng": 121.050188,
+        "plus_code": "7Q63F362+F3"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 07:00am, 06:00pm",
+          "Sunday: 07:00am (Filipino), 09:00am, 12:00pm, 04:00pm (Filipino), 06:00pm (Filipino)",
+          "Weekdays: 07:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Raul Pura, CM",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "olmmnsp@yahoo.com",
+        "phone": "Tel: 8837-1004, 8837-0693",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/miraculousmedalsucat/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3656"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia/3656"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3656",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129481",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:shrine-of-our-lady-of-the-abandoned",
+      "slug": "shrine-of-our-lady-of-the-abandoned",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-abandoned",
+      "vicariate_name": "Our Lady of Abandoned",
+      "name": "Shrine of Our Lady of the Abandoned",
+      "alt_name": null,
+      "short_name": "Our Lady of the Abandoned",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": "1863",
+      "address": {
+        "city_or_municipality": "Muntinlupa",
+        "region": "Metro Manila",
+        "formatted": "National Road Poblacion, 1766 Muntinlupa City"
+      },
+      "geo": {
+        "lat": 14.389437,
+        "lng": 121.045438,
+        "plus_code": "7Q6392QW+Q5"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Tuesday: 06:15pm",
+          "Wednesday: 06:15pm",
+          "Thursday: 06:15pm",
+          "Friday: 06:15pm",
+          "Saturday: 06:00am, 06:15pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 10:30am, 03:00pm, 04:30pm, 06:15pm",
+          "Weekdays: 06:00am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Rosello Hernandez",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "olapmapagampon@yahoo.com",
+        "phone": "Tel. 861-0519, 861-5801",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/OLAPMuntinlupa/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62262"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62262"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62262",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129480",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-jesus-the-divine-healer",
+      "slug": "church-of-jesus-the-divine-healer",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-antonio-de-padua",
+      "vicariate_name": "San Antonio de Padua",
+      "name": "Church of Jesus, the Divine Healer",
+      "alt_name": null,
+      "short_name": "Jesus, the Divine Healer",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1989",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "12 Lily St., Tahanan Village Parañaque City"
+      },
+      "geo": {
+        "lat": 14.444063,
+        "lng": 121.033563,
+        "plus_code": "7Q63C2VM+JC"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Tuesday: 06:30am, 07:00am",
+          "Wednesday: 06:30am, 07:00am",
+          "Thursday: 06:30am, 07:00am",
+          "Friday: 06:30am, 07:00am",
+          "Saturday: 06:30am, 07:00am, 06:00pm, 06:30pm",
+          "Sunday: 06:30am, 07:00am (Filipino), 09:00am, 09:30am, 05:30pm, 06:00pm",
+          "Weekdays: 06:00pm, 06:30pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Gerard Vicente Mascariña",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "jdhparish89@yahoo.com.ph",
+        "phone": "Tel: 8809-0978",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/JesusDivineHealerParish/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62285"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62285"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62285",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129292",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-mary-immaculate-paranaque",
+      "slug": "church-of-mary-immaculate-paranaque",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-martin-de-porres",
+      "vicariate_name": "St. Martin de Porres",
+      "name": "Church of Mary Immaculate",
+      "alt_name": null,
+      "short_name": "Mary Immaculate",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1979",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Don Lauro Ave., Levitown Estate, Better Living Subdivision Parañaque City"
+      },
+      "geo": {
+        "lat": 14.483188,
+        "lng": 121.013687,
+        "plus_code": "7Q63F2M7+7F"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. John Paulo Bautista",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "mipoffice@yahoo.com",
+        "phone": "TeleFax: 8776-7855",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62275"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62275"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62275",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-mary-queen-of-apostles",
+      "slug": "church-of-mary-queen-of-apostles",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of Mary, Queen of Apostles",
+      "alt_name": null,
+      "short_name": "Mary, Queen of Apostles",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1985",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "San Miguel St., San Antonio Valley 6 Parañaque City"
+      },
+      "geo": {
+        "lat": 14.468063,
+        "lng": 121.003937,
+        "plus_code": "7Q63F293+6H"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 05:30pm, 06:00pm",
+          "Sunday: 07:00am (Filipino), 08:30am, 10:00am, 05:00pm (Filipino), 07:00pm",
+          "Weekdays: 05:30pm, 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Simone Caelli, PIME",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "mqapofficial@gmail.com",
+        "phone": "Tel: 8826 5315",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62255"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62255"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62255",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129530",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-our-lady-of-grace",
+      "slug": "church-of-our-lady-of-grace",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-antonio-de-padua",
+      "vicariate_name": "San Antonio de Padua",
+      "name": "Church of Our Lady of Grace",
+      "alt_name": null,
+      "short_name": "Our Lady of Grace",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1983",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Doña Irenea Ave. Parañaque City"
+      },
+      "geo": {
+        "lat": 14.449313,
+        "lng": 121.033688,
+        "plus_code": "7Q63C2XM+PF"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Monday: 06:00am",
+          "Tuesday: 06:00am",
+          "Wednesday: 06:00pm",
+          "Thursday: 06:00am",
+          "Friday: 06:00pm",
+          "Saturday: 06:00am, 06:30pm",
+          "Sunday: 06:00am, 09:30am (Filipino), 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. John Paul Frias",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "olgparish2016@yahoo.com",
+        "phone": "Telefax: 8826-9606",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/olgp2020/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62283"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62283"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62283",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129301",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-our-lady-of-peace",
+      "slug": "church-of-our-lady-of-peace",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-antonio-de-padua",
+      "vicariate_name": "San Antonio de Padua",
+      "name": "Church of Our Lady of Peace",
+      "alt_name": null,
+      "short_name": "Our Lady of Peace",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1989",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Press Drive cor. Headline St. Fourth Estate, Parañaque City"
+      },
+      "geo": {
+        "lat": 14.462188,
+        "lng": 121.028187,
+        "plus_code": "7Q63F26H+V7"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Friday: 05:30pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 08:00am, 10:00am, 05:00pm, 06:30pm",
+          "Weekdays: 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Christopher Tejido",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "marje_gyle@yahoo.com",
+        "phone": "Telefax: 8825-4604",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/OLPPOfficial/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62286"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62286"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62286",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129303",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-our-lady-of-the-most-holy-rosary",
+      "slug": "church-of-our-lady-of-the-most-holy-rosary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of Our Lady of the Most Holy Rosary",
+      "alt_name": null,
+      "short_name": "Our Lady of the Most Holy Rosary",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1979",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Multinational Village Parañaque City"
+      },
+      "geo": {
+        "lat": 14.479688,
+        "lng": 121.006313,
+        "plus_code": "7Q63F2H4+VG"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 07:30am, 09:00am (Filipino), 11:00am, 04:30pm (Filipino), 06:00pm, 07:30pm",
+          "Weekdays: 06:30am, 06:30pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Chris Melvic Floralde, RCJ",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "olmhrp2011@gmail.com",
+        "phone": "Tel: 8825-0216",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/OLMHRPMulti/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62254"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62254"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62254",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129266",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-our-lady-of-the-most-holy-rosary-paranaque",
+      "slug": "church-of-our-lady-of-the-most-holy-rosary-paranaque",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-martin-de-porres",
+      "vicariate_name": "St. Martin de Porres",
+      "name": "Church of Our Lady of the Most Holy Rosary",
+      "alt_name": null,
+      "short_name": "Our Lady of the Most Holy Rosary",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1980",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "4098 Bougainville Road Parañaque City"
+      },
+      "geo": {
+        "lat": 14.488563,
+        "lng": 121.036188,
+        "plus_code": "7Q63F2QP+CF"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 07:30am, 09:00am (Filipino), 11:00am, 04:30pm (Filipino), 06:00pm, 07:30pm",
+          "Weekdays: 06:30am, 06:30pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Locarno Anor, CP",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "olmhrp.sunvalley2019@gmail.com",
+        "phone": "TeleFax: 8823-1210; 8823-0330",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/OLMHRPMulti/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62276"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62276"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62276",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129266",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-our-lady-of-unity",
+      "slug": "church-of-our-lady-of-unity",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-antonio-de-padua",
+      "vicariate_name": "San Antonio de Padua",
+      "name": "Church of Our Lady of Unity",
+      "alt_name": null,
+      "short_name": "Our Lady of Unity",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1989",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "9th St., UPS-V Sucat, Parañaque City"
+      },
+      "geo": {
+        "lat": 14.459688,
+        "lng": 121.012312,
+        "plus_code": "7Q63F256+VW"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 07:00am, 05:30pm",
+          "Sunday: 07:30am, 09:00am, 04:30pm, 06:00pm",
+          "Weekdays: 07:00am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Danilo Flores",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "olupparish@yahoo.com",
+        "phone": "Telefax: 8825-7589",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/olup20/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62287"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62287"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62287",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129304",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-san-agustin",
+      "slug": "church-of-san-agustin",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-martin-de-porres",
+      "vicariate_name": "St. Martin de Porres",
+      "name": "Church of San Agustin",
+      "alt_name": null,
+      "short_name": "San Agustin",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1996",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "E. Rodriguez Avenue, Bo. San Agustin, Moonwalk, Parañaque City"
+      },
+      "geo": {
+        "lat": 14.490188,
+        "lng": 121.014687,
+        "plus_code": "7Q63F2R7+3V"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 04:30am, 06:00am, 07:30am, 09:00am",
+          "Weekdays: 06:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Gerard Lofranco, OFMConv.",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "tatagustin.parish@gmail.com",
+        "phone": "TeleFax: 8836-7233",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/tatagustinsap/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62279"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62279"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62279",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129325",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-san-antonio-de-padua",
+      "slug": "church-of-san-antonio-de-padua",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-antonio-de-padua",
+      "vicariate_name": "San Antonio de Padua",
+      "name": "Church of San Antonio de Padua",
+      "alt_name": null,
+      "short_name": "San Antonio de Padua",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1970",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "139 San Antonio Avenue San Antonio Valley I Sucat, Parañaque"
+      },
+      "geo": {
+        "lat": 14.469062,
+        "lng": 121.021062,
+        "plus_code": "7Q63F29C+JC"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am (Filipino), 07:30am (Filipino), 09:00am, 10:30am, 04:00pm (Filipino), 05:30pm (Filipino), 07:00pm, 08:15pm",
+          "Weekdays: 06:00am, 06:30am, 06:00pm, 06:30pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Kevin Luther Crisostomo",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanantonio_parish@yahoo.com",
+        "phone": "Tel: 8826-8877",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/TataTonioDeParanaque/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62280"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62280"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62280",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129308",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-santa-rita-de-cascia",
+      "slug": "church-of-santa-rita-de-cascia",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of Santa Rita de Cascia",
+      "alt_name": null,
+      "short_name": "Santa Rita de Cascia",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1906",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Quirino Ave. Baclaran, Parañaque City"
+      },
+      "geo": {
+        "lat": 14.528688,
+        "lng": 120.997812,
+        "plus_code": "7Q62GXHX+F4"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Angel Venancio Sanchez",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "decasciasta.rita@yahoo.com",
+        "phone": "Telefax: 8853-0063",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62252"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62252"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62252",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-santo-nino",
+      "slug": "church-of-santo-nino",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of Santo Niño",
+      "alt_name": null,
+      "short_name": "Santo Niño",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1995",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "8542 Col. E.L. de Leon St. Sto. Niño, Parañaque City"
+      },
+      "geo": {
+        "lat": 14.503437,
+        "lng": 120.996437,
+        "plus_code": "7Q62GX3W+9H"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jose Soler",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "parishsantonino@yahoo.com",
+        "phone": "Telefax: 8563-6937",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62256"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62256"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62256",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-st-joseph",
+      "slug": "church-of-st-joseph",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Church of St. Joseph",
+      "alt_name": null,
+      "short_name": "St. Joseph",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1969",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Quirino Ave. Tambo, Parañaque City"
+      },
+      "geo": {
+        "lat": 14.514813,
+        "lng": 120.996188,
+        "plus_code": "7Q62GX7W+WF"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Tommy Gawain Lira",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stjosephparishtambo@yahoo.com",
+        "phone": "Telefax: 8852-8441",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62253"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62253"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62253",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-st-martin-de-porres",
+      "slug": "church-of-st-martin-de-porres",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-martin-de-porres",
+      "vicariate_name": "St. Martin de Porres",
+      "name": "Church of St. Martin De Porres",
+      "alt_name": null,
+      "short_name": "St. Martin De Porres",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1967",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "2222 Narra St. United Hills Village Parañaque City"
+      },
+      "geo": {
+        "lat": 14.500563,
+        "lng": 121.043063,
+        "plus_code": "7Q63G22V+66"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Tuesday: 06:30pm",
+          "Wednesday: 06:30pm",
+          "Thursday: 06:30pm",
+          "Friday: 06:30pm",
+          "Saturday: 06:30am, 06:30pm",
+          "Sunday: 06:00am (Filipino), 08:00am, 10:00am, 04:00pm (Filipino), 06:00pm",
+          "Weekdays: 06:30am"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Santiago Avelino Fernandez",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "smdp_dop@yahoo.com",
+        "phone": "TeleFax: 8823-2842",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/smdp.dop/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62273"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62273"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62273",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129326",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-st-pius-of-pietrelcina",
+      "slug": "church-of-st-pius-of-pietrelcina",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-antonio-de-padua",
+      "vicariate_name": "San Antonio de Padua",
+      "name": "Church of St. Pius of Pietrelcina",
+      "alt_name": null,
+      "short_name": "St. Pius of Pietrelcina",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "2012",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Severina Diamond Subd., West Service Road Brgy.Macelo Green Vill Parañaque City"
+      },
+      "geo": {
+        "lat": 14.468188,
+        "lng": 121.037437,
+        "plus_code": "7Q63F29P+7X"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Msgr. Armando Villarruz",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "padrepioparish@yahoo.com",
+        "phone": "Tel: 7739-0079",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62288"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62288"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62288",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-the-holy-eucharist",
+      "slug": "church-of-the-holy-eucharist",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-martin-de-porres",
+      "vicariate_name": "St. Martin de Porres",
+      "name": "Church of the Holy Eucharist",
+      "alt_name": null,
+      "short_name": "Holy Eucharist",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1984",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Armstrong Avenue, Moonwalk Village, Parañaque City"
+      },
+      "geo": {
+        "lat": 14.499688,
+        "lng": 121.014937,
+        "plus_code": "7Q63F2X7+VX"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jerico Habunal",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "holyeucharistparish@yahoo.com",
+        "phone": "TeleFax: 8821-4437",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62277"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62277"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62277",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:church-of-the-holy-infant-jesus",
+      "slug": "church-of-the-holy-infant-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "st-martin-de-porres",
+      "vicariate_name": "St. Martin de Porres",
+      "name": "Church of the Holy Infant Jesus",
+      "alt_name": null,
+      "short_name": "Holy Infant Jesus",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": "1991",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Roxas cor. Aguinaldo St. Brgy. Merville Parañaque City"
+      },
+      "geo": {
+        "lat": 14.497812,
+        "lng": 121.027312,
+        "plus_code": "7Q63F2XG+4W"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Joseph Landero",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "HIJParish@yahoo.com",
+        "phone": "TeleFax: 8821-2004",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/p/HIJP-Holy-Infant-Jesus-Parish-100077443461728/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62278"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62278"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62278",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129316",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:st-andrew-cathedral",
+      "slug": "st-andrew-cathedral",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "St. Andrew Cathedral",
+      "alt_name": null,
+      "short_name": "St. Andrew",
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": "parish 1863; Nuestra Señora del Buen Suceso de Parañaque canonically crowned 2000.09.08; cath. 2003",
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "La Huerta Quirino Ave., Parañaque City"
+      },
+      "geo": {
+        "lat": 14.500563,
+        "lng": 120.991687,
+        "plus_code": "7Q62GX2R+6M"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Tuesday: 05:00pm",
+          "Wednesday: 05:00pm",
+          "Thursday: 05:00pm",
+          "Friday: 05:00pm",
+          "Saturday: 06:00am, 12:00pm (English), 05:00pm, 06:00pm",
+          "Sunday: 05:30am, 07:00am, 08:30am, 10:00am (English), 03:30pm, 05:00pm, 06:30pm (English), 08:00pm",
+          "Weekdays: 06:00am, 12:00pm (English), 06:00pm"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Lamberto Legaspino",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "cathedralparishofstandrew@gmail.com",
+        "phone": "Tels: 8826-1760; 8820-7178 Fax: 8829-0388",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/standrew1580/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/1923"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/paranaque/",
+        "office_phone": "https://catholink.ph/paranaque/",
+        "office_email": "https://catholink.ph/paranaque/",
+        "vicariate": "https://gcatholic.org/churches/asia/1923"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/1923",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/paranaque/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=129286",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-paranaque:chapel-of-st-monica",
+      "slug": "chapel-of-st-monica",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-paranaque",
+      "jurisdiction_name": "Diocese of Parañaque",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "santa-rita-de-cascia",
+      "vicariate_name": "Santa Rita de Cascia",
+      "name": "Chapel of St. Monica",
+      "alt_name": null,
+      "short_name": "St. Monica",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Parañaque",
+        "region": "Metro Manila",
+        "formatted": "Parañaque, Metro Manila, Philippines"
+      },
+      "geo": {
+        "lat": 14.504562,
+        "lng": 120.993562,
+        "plus_code": "7Q62GX3V+RC"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/46527"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/46527"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/para9",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/46527",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

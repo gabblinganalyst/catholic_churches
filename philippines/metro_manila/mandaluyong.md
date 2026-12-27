@@ -1,6 +1,6 @@
 # Catholic Churches in Mandaluyong, Metro Manila
 
-- **Last checked:** 2026-12-10
+- **Last checked:** 2026-12-27
 - **Churches listed:** 10
 - **Diocese(s):** Metropolitan Archdiocese of Manila
 

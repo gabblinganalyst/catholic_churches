@@ -1,0 +1,52 @@
+# Catholic Parish Locator
+
+> Ad-free, static-first Catholic parish and jurisdiction locator with verified source provenance across 11 countries (447 ecclesiastical jurisdictions, 8722 parishes listed).
+
+## Coverage
+
+- Active countries (11): Philippines (PH), United States (US), Singapore (SG), Indonesia (ID), Malaysia (MY), Vietnam (VN), Thailand (TH), Japan (JP), South Korea (KR), Australia (AU), New Zealand (NZ)
+- Planned countries: All 11 target countries active
+- Schema version: 1.0.0
+- Updated: 2026-12-22T07:07:09Z
+
+## Static JSON Endpoints (Agent UI v1)
+
+- Countries registry: https://gabblinganalyst.github.io/catholic_churches/data/v1/countries.json
+- PH (87 jurisdictions, 3341 parishes): https://gabblinganalyst.github.io/catholic_churches/data/v1/ph/jurisdictions.json · https://gabblinganalyst.github.io/catholic_churches/data/v1/ph/search_index.json
+- US (195 jurisdictions, 0 parishes): https://gabblinganalyst.github.io/catholic_churches/data/v1/us/jurisdictions.json · https://gabblinganalyst.github.io/catholic_churches/data/v1/us/search_index.json
+- SG (1 jurisdictions, 33 parishes): https://gabblinganalyst.github.io/catholic_churches/data/v1/sg/jurisdictions.json · https://gabblinganalyst.github.io/catholic_churches/data/v1/sg/search_index.json
+- ID (39 jurisdictions, 1682 parishes): https://gabblinganalyst.github.io/catholic_churches/data/v1/id/jurisdictions.json · https://gabblinganalyst.github.io/catholic_churches/data/v1/id/search_index.json
+- MY (9 jurisdictions, 220 parishes): https://gabblinganalyst.github.io/catholic_churches/data/v1/my/jurisdictions.json · https://gabblinganalyst.github.io/catholic_churches/data/v1/my/search_index.json
+- VN (27 jurisdictions, 0 parishes): https://gabblinganalyst.github.io/catholic_churches/data/v1/vn/jurisdictions.json · https://gabblinganalyst.github.io/catholic_churches/data/v1/vn/search_index.json
+- TH (11 jurisdictions, 0 parishes): https://gabblinganalyst.github.io/catholic_churches/data/v1/th/jurisdictions.json · https://gabblinganalyst.github.io/catholic_churches/data/v1/th/search_index.json
+- JP (16 jurisdictions, 965 parishes): https://gabblinganalyst.github.io/catholic_churches/data/v1/jp/jurisdictions.json · https://gabblinganalyst.github.io/catholic_churches/data/v1/jp/search_index.json
+- KR (16 jurisdictions, 0 parishes): https://gabblinganalyst.github.io/catholic_churches/data/v1/kr/jurisdictions.json · https://gabblinganalyst.github.io/catholic_churches/data/v1/kr/search_index.json
+- AU (35 jurisdictions, 2099 parishes): https://gabblinganalyst.github.io/catholic_churches/data/v1/au/jurisdictions.json · https://gabblinganalyst.github.io/catholic_churches/data/v1/au/search_index.json
+- NZ (11 jurisdictions, 382 parishes): https://gabblinganalyst.github.io/catholic_churches/data/v1/nz/jurisdictions.json · https://gabblinganalyst.github.io/catholic_churches/data/v1/nz/search_index.json
+
+## Markdown Indexes
+
+- Philippines Index: https://gabblinganalyst.github.io/catholic_churches/docs/ph/index.md
+- United States Index: https://gabblinganalyst.github.io/catholic_churches/docs/us/index.md
+- Singapore Index: https://gabblinganalyst.github.io/catholic_churches/docs/sg/index.md
+- Indonesia Index: https://gabblinganalyst.github.io/catholic_churches/docs/id/index.md
+- Malaysia Index: https://gabblinganalyst.github.io/catholic_churches/docs/my/index.md
+- Vietnam Index: https://gabblinganalyst.github.io/catholic_churches/docs/vn/index.md
+- Thailand Index: https://gabblinganalyst.github.io/catholic_churches/docs/th/index.md
+- Japan Index: https://gabblinganalyst.github.io/catholic_churches/docs/jp/index.md
+- South Korea Index: https://gabblinganalyst.github.io/catholic_churches/docs/kr/index.md
+- Australia Index: https://gabblinganalyst.github.io/catholic_churches/docs/au/index.md
+- New Zealand Index: https://gabblinganalyst.github.io/catholic_churches/docs/nz/index.md
+
+## Recommended Agent Usage
+
+1. Fetch `./data/v1/<iso2>/jurisdictions.json` to discover jurisdiction slugs and see which shards have enriched parishes.
+2. Fetch only the needed `./data/v1/<iso2>/parishes/<jurisdiction-slug>.json` shard rather than loading all jurisdictions.
+3. Preserve `provenance` source URLs and `verification_status` when citing parish records.
+
+## Attribution & License
+
+- PH jurisdictions: CBCP (https://cbcp.ph/jurisdictions/)
+- SG directory: Catholic.sg (https://www.catholic.sg/dir/parishes/parish/)
+- Hierarchy & anchors: GCatholic.org (https://gcatholic.org/)
+- Code & directory published under the MIT License.

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-little-rock",
+    "slug": "diocese-of-little-rock",
+    "country_iso2": "us",
+    "name": "Diocese of Little Rock",
+    "short_name": "Little Rock",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Oklahoma City",
+    "ecclesiastical_province_slug": "oklahoma-city",
+    "parent_archdiocese_slug": "archdiocese-of-oklahoma-city",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/litt0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/litt0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-little-rock.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

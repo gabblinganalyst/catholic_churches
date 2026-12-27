@@ -39,6 +39,46 @@
       "check": "P8",
       "path": "philippines/**",
       "reason": "Public Catholic church street addresses & postal codes"
+    },
+    {
+      "check": "P2",
+      "path": "docs/data/v1/**",
+      "reason": "Publicly published Catholic parish office emails"
+    },
+    {
+      "check": "P4",
+      "path": "docs/data/v1/**",
+      "reason": "Publicly published Catholic parish office phone numbers"
+    },
+    {
+      "check": "P6",
+      "path": "docs/data/v1/**",
+      "reason": "Public parish phone numbers and URLs trigger Luhn regex"
+    },
+    {
+      "check": "P8",
+      "path": "docs/data/v1/**",
+      "reason": "Public Catholic church street addresses & postal codes"
+    },
+    {
+      "check": "P2",
+      "path": "docs/docs/**",
+      "reason": "Publicly published Catholic parish/jurisdiction markdown index"
+    },
+    {
+      "check": "P4",
+      "path": "docs/docs/**",
+      "reason": "Publicly published Catholic parish/jurisdiction markdown index"
+    },
+    {
+      "check": "P6",
+      "path": "docs/docs/**",
+      "reason": "Public parish/jurisdiction URLs trigger Luhn regex"
+    },
+    {
+      "check": "P8",
+      "path": "docs/docs/**",
+      "reason": "Public Catholic church street addresses & postal codes"
     }
   ]
 }

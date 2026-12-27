@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "vn",
+  "jurisdiction": {
+    "id": "vn:diocese-of-vinh-long",
+    "slug": "diocese-of-vinh-long",
+    "country_iso2": "vn",
+    "name": "Diocese of Vinh Long",
+    "short_name": "Vinh Long",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Thành-Phô Hô Chí Minh",
+    "ecclesiastical_province_slug": "thanh-pho-ho-chi-minh",
+    "parent_archdiocese_slug": "archdiocese-of-thanh-pho-ho-chi-minh",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/vinh1"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/vinh1",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/vn/parishes/diocese-of-vinh-long.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

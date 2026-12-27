@@ -1,0 +1,2458 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "ph",
+  "jurisdiction": {
+    "id": "ph:diocese-of-kalookan",
+    "slug": "diocese-of-kalookan",
+    "country_iso2": "ph",
+    "name": "Diocese of Kalookan",
+    "short_name": "Kalookan",
+    "type": "suffragan_diocese",
+    "type_label": "Suffragan Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_slug": "manila",
+    "ecclesiastical_province_name": "Manila",
+    "parent_archdiocese_slug": "archdiocese-of-manila",
+    "prelate": "Pablo Virgilio S. Cardinal David",
+    "additional_cbcp_prelates": [],
+    "cbcp_bishop_url": "https://cbcp.ph/bishops/pablo-virgilio-s-cardinal-david/",
+    "official_website": "https://dioceseofkalookan.ph/",
+    "social_url": null,
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/kalo1",
+      "cbcp_listed": true
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic_ph",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/kalo1",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "third_party_attribution",
+        "fields": [
+          "name",
+          "type",
+          "rite",
+          "ecclesiastical_province_name"
+        ]
+      },
+      {
+        "source_id": "cbcp_jurisdictions",
+        "source_name": "CBCP Official Jurisdictions Directory",
+        "source_url": "https://cbcp.ph/jurisdictions/",
+        "accessed_at": "2026-12-22T07:07:09Z",
+        "license": "first_party_public_directory",
+        "fields": [
+          "prelate",
+          "cbcp_bishop_url",
+          "official_website"
+        ]
+      }
+    ],
+    "aliases": [],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 5,
+    "parish_count": 27,
+    "parishes_url": "./data/v1/ph/parishes/diocese-of-kalookan.json"
+  },
+  "vicariates": [
+    {
+      "slug": "our-lady-of-grace",
+      "name": "Our Lady of Grace",
+      "parish_count": 5
+    },
+    {
+      "slug": "sacred-heart-of-jesus",
+      "name": "Sacred Heart of Jesus",
+      "parish_count": 5
+    },
+    {
+      "slug": "san-bartolome",
+      "name": "San Bartolome",
+      "parish_count": 6
+    },
+    {
+      "slug": "san-jose",
+      "name": "San Jose",
+      "parish_count": 6
+    },
+    {
+      "slug": "san-roque",
+      "name": "San Roque",
+      "parish_count": 5
+    }
+  ],
+  "parish_count": 27,
+  "parishes": [
+    {
+      "id": "ph:diocese-of-kalookan:church-of-the-sacred-heart-of-jesus",
+      "slug": "church-of-the-sacred-heart-of-jesus",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "sacred-heart-of-jesus",
+      "vicariate_name": "Sacred Heart of Jesus",
+      "name": "Church of the Sacred Heart of Jesus",
+      "alt_name": null,
+      "short_name": "Sacred Heart of Jesus",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "Pilar Rd., Morning Breeze Subdivision Caloocan City"
+      },
+      "geo": {
+        "lat": 14.661063,
+        "lng": 120.988312,
+        "plus_code": "7Q62MX6Q+C8"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Gaudioso Sustento",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sacredheartofjesus-morningbreeze@dioceseofkalookan.ph",
+        "phone": "Tel. 8-361-0570",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": "https://shjpmbs.wixsite.com/main",
+        "newsletter_url": null,
+        "events_url": "https://shjpmbs.wixsite.com/main/announcements",
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SHJPmb"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62189"
+      },
+      "source_tier": "tier1_parish_website",
+      "source_tier_label": "Tier 1: Parish Website",
+      "verification_status": "verified_first_party",
+      "field_sources": {
+        "parish_priest": "https://shjpmbs.wixsite.com/main",
+        "office_phone": "https://shjpmbs.wixsite.com/main",
+        "office_email": "https://shjpmbs.wixsite.com/main",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62189"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62189",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "parish_website",
+          "source_name": "Official Parish Website",
+          "source_url": "https://shjpmbs.wixsite.com/main",
+          "license": "first_party_public_directory"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:cathedral-of-san-roque",
+      "slug": "cathedral-of-san-roque",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-roque",
+      "vicariate_name": "San Roque",
+      "name": "Cathedral of San Roque",
+      "alt_name": null,
+      "short_name": "San Roque",
+      "designation": "Cathedral",
+      "rite": "Roman (Latin)",
+      "history": "cath. 2003",
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "A. Mabini Street cor. 10th Avenue Caloocan City"
+      },
+      "geo": {
+        "lat": 14.651562,
+        "lng": 120.972687,
+        "plus_code": "7Q62MX2F+J3"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Sunday: 05:00am, 06:15am, 06:30am, 07:30am, 09:00am, 10:30am, 04:00pm, 05:15pm, 08:00pm",
+          "Weekdays: 06:00am, 12:00pm, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Jeronimo Ma. Cruz",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanroquecathedral@dioceseofkalookan.ph",
+        "phone": "Tel. 8-288-5252 / 8-287-3693",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SRCDoK/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3071"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia/3071"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3071",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=128518",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-birhen-ng-lourdes",
+      "slug": "church-of-birhen-ng-lourdes",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "sacred-heart-of-jesus",
+      "vicariate_name": "Sacred Heart of Jesus",
+      "name": "Church of Birhen ng Lourdes",
+      "alt_name": null,
+      "short_name": "Birhen ng Lourdes",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "Malolos., Ave Bagong Barrio Caloocan City"
+      },
+      "geo": {
+        "lat": 14.664188,
+        "lng": 120.995812,
+        "plus_code": "7Q62MX7W+M8"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Monday: 07:00am",
+          "Tuesday: 06:00pm",
+          "Wednesday: 06:00pm",
+          "Thursday: 06:00pm",
+          "Friday: 06:00pm",
+          "Saturday: 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 04:00pm, 05:30pm, 07:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Mamerto Garcia, Jr., OMI",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "birhennglourdes@dioceseofkalookan.ph",
+        "phone": "Tel. 8-363-2681 /8-363-1611",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/BirhenngLourdesParish."
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62190"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62190"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62190",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105258",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-birhen-ng-lujan",
+      "slug": "church-of-birhen-ng-lujan",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "sacred-heart-of-jesus",
+      "vicariate_name": "Sacred Heart of Jesus",
+      "name": "Church of Birhen ng Lujan",
+      "alt_name": null,
+      "short_name": "Birhen ng Lujan",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": "quasi-parish 2010.05.08; parish 2016.12.12",
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "# 56 Malvar Street Bagong Barrio Caloocan City"
+      },
+      "geo": {
+        "lat": 14.663688,
+        "lng": 120.992688,
+        "plus_code": "7Q62MX7V+F3"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. James TY, IVE",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "ourladyoflujan@dioceseofkalookan.ph",
+        "phone": "365-5299, 366-1399",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/BIRHENNGLUJAN.PH"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/56123"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/56123"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/56123",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=128523",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-mary-help-of-christians",
+      "slug": "church-of-mary-help-of-christians",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-roque",
+      "vicariate_name": "San Roque",
+      "name": "Church of Mary Help of Christians",
+      "alt_name": null,
+      "short_name": "Mary Help of Christians",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "J.P Rizal St. Maypajo Caloocan City"
+      },
+      "geo": {
+        "lat": 14.637937,
+        "lng": 120.973437,
+        "plus_code": "7Q62JXQF+59"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 06:00pm",
+          "Thursday: 06:00pm",
+          "Friday: 06:00pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 10:30am, 04:30pm, 06:00pm",
+          "Weekdays: 06:00am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Ronaldo Pedroso",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "maryhelpofchristian@dioceseofkalookan.ph",
+        "phone": "Tel. 8-288-7284",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62202"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62202"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62202",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=105259",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-sagrada-familia",
+      "slug": "church-of-sagrada-familia",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-grace",
+      "vicariate_name": "Our Lady of Grace",
+      "name": "Church of Sagrada Familia",
+      "alt_name": null,
+      "short_name": "Sagrada Familia",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "Banal St., Caloocan City"
+      },
+      "geo": {
+        "lat": 14.645687,
+        "lng": 120.991687,
+        "plus_code": "7Q62JXWR+7M"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 06:00pm",
+          "Friday: 06:00pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 04:00pm, 06:00pm",
+          "Weekdays: 06:00am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Ildefonso De Guzman",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sagradafamilia@dioceseofkalookan.ph",
+        "phone": "Tel. 8-361-8244",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/officialSFP"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62186"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62186"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62186",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=128593",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-san-exequiel-moreno",
+      "slug": "church-of-san-exequiel-moreno",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-jose",
+      "vicariate_name": "San Jose",
+      "name": "Church of San Exequiel Moreno",
+      "alt_name": null,
+      "short_name": "San Exequiel Moreno",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "Labahita cor. Langaray Sts. Ph 2. Kaunlaran Village 1409 Caloocan City"
+      },
+      "geo": {
+        "lat": 14.648187,
+        "lng": 120.962312,
+        "plus_code": "7Q62JXX6+7W"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Gaudencio Salise",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanexequielmoreno@dioceseofkalookan.ph",
+        "phone": "Tel. 8-288-9050 / 8-288-2851",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62197"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62197"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62197",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-san-pancracio",
+      "slug": "church-of-san-pancracio",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-grace",
+      "vicariate_name": "Our Lady of Grace",
+      "name": "Church of San Pancracio",
+      "alt_name": null,
+      "short_name": "San Pancracio",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "La Loma Cemetery Compound East Side Grace Park, Caloocan City"
+      },
+      "geo": {
+        "lat": 14.637187,
+        "lng": 120.984313,
+        "plus_code": "7Q62JXPM+VP"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Francis Sarmiento",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanpancracio@dioceseofkalookan.ph",
+        "phone": "Tel. 8-361-6346",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62187"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62187"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62187",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-st-francis-of-assisi-and-santa-quiteria",
+      "slug": "church-of-st-francis-of-assisi-and-santa-quiteria",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "sacred-heart-of-jesus",
+      "vicariate_name": "Sacred Heart of Jesus",
+      "name": "Church of St. Francis of Assisi and Santa Quiteria",
+      "alt_name": null,
+      "short_name": "St. Francis of Assisi and Santa Quiteria",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "Tullahan Rd., Baesa Caloocan City"
+      },
+      "geo": {
+        "lat": 14.681063,
+        "lng": 121.009437,
+        "plus_code": "7Q63M2J5+CQ"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Benjie Dela Cuesta Balsamo, MSC",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "staquiteriaandstfrancisofasisi@dioceseofkalookan.ph",
+        "phone": "Tel. 8-984-3063",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/44729"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/44729"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/44729",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-st-gabriel-the-archangel",
+      "slug": "church-of-st-gabriel-the-archangel",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "sacred-heart-of-jesus",
+      "vicariate_name": "Sacred Heart of Jesus",
+      "name": "Church of St. Gabriel the Archangel",
+      "alt_name": null,
+      "short_name": "St. Gabriel the Archangel",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "Araneta Ave., cor. Caimito Rd., 1400 Caloocan City"
+      },
+      "geo": {
+        "lat": 14.658563,
+        "lng": 120.980562,
+        "plus_code": "7Q62MX5J+C6"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 07:15am, 08:30am, 09:45am, 04:00pm, 05:00pm, 06:00pm, 07:00pm",
+          "Weekdays: 06:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Leandro Magnait",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "saintgabriel1963@gmail.com",
+        "phone": "Tel. 8-361-8106",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/SGAParish/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62191"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62191"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62191",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=128521",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-st-joseph-the-workman",
+      "slug": "church-of-st-joseph-the-workman",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-roque",
+      "vicariate_name": "San Roque",
+      "name": "Church of St. Joseph the Workman",
+      "alt_name": null,
+      "short_name": "St. Joseph the Workman",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "31 Doña Rita Cor. Laon-Laan St., Sampalukan Caloocan City"
+      },
+      "geo": {
+        "lat": 14.643688,
+        "lng": 120.975812,
+        "plus_code": "7Q62JXVG+F8"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Alberto Caballero",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stjosephtheworkman@dioceseofkalookan.ph",
+        "phone": "Tel. 8-287-6113",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62203"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62203"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62203",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-the-hearts-of-jesus-and-mary",
+      "slug": "church-of-the-hearts-of-jesus-and-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-grace",
+      "vicariate_name": "Our Lady of Grace",
+      "name": "Church of the Hearts of Jesus and Mary",
+      "alt_name": null,
+      "short_name": "Hearts of Jesus and Mary",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "Nadurata Street, 8th Avenue Grace Park Caloocan City"
+      },
+      "geo": {
+        "lat": 14.648437,
+        "lng": 120.978562,
+        "plus_code": "7Q62JXXH+9C"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 06:00pm",
+          "Thursday: 06:00pm",
+          "Friday: 04:00pm, 06:00pm",
+          "Saturday: 06:30am, 06:00pm",
+          "Sunday: 06:30am, 09:00am (English), 06:00pm",
+          "Weekdays: 06:30am"
+        ],
+        "mass_languages": [
+          "English",
+          "Filipino"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Ruben Maybuena",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "heartofjesusandmary@dioceseofkalookan.ph",
+        "phone": "Tel. 8-362-0182",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/hjmpmyparish"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62188"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62188"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62188",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=128590",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:shrine-of-our-lady-of-grace",
+      "slug": "shrine-of-our-lady-of-grace",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-grace",
+      "vicariate_name": "Our Lady of Grace",
+      "name": "Shrine of Our Lady of Grace",
+      "alt_name": null,
+      "short_name": "Our Lady of Grace",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "11th Avenue Eugene de Mazenod Street Caloocan City"
+      },
+      "geo": {
+        "lat": 14.652688,
+        "lng": 120.984813,
+        "plus_code": "7Q62MX3M+3W"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Eduardo Vasquez Jr., OMI",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "contact@shrineourladyofgrace.com, sagradafamilia@dioceseofkalookan.ph, sanjoseagudo@dioceseofkalookan.ph, sanpancracio@dioceseofkalookan.ph, heartofjesusandmary@dioceseofkalookan.ph",
+        "phone": "Tel. 8-364-4734 / 8-364-5905",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/solgpcaloocanph"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/44727"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/44727"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/44727",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-san-antonio-de-padua",
+      "slug": "church-of-san-antonio-de-padua",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-bartolome",
+      "vicariate_name": "San Bartolome",
+      "name": "Church of San Antonio de Padua",
+      "alt_name": null,
+      "short_name": "San Antonio de Padua",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Malabon",
+        "region": "Metro Manila",
+        "formatted": "#64 Sanciangco St., Tonsuya Malabon City"
+      },
+      "geo": {
+        "lat": 14.663313,
+        "lng": 120.956812,
+        "plus_code": "7Q62MX74+8P"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Silverio Mutia",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanantoniodepadua@dioceseofkalookan.ph",
+        "phone": "Tel. 8-355-5427 / 8-448-4943",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62194"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62194"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62194",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-san-bartolome",
+      "slug": "church-of-san-bartolome",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-bartolome",
+      "vicariate_name": "San Bartolome",
+      "name": "Church of San Bartolome",
+      "alt_name": null,
+      "short_name": "San Bartolome",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Malabon",
+        "region": "Metro Manila",
+        "formatted": "# 6 Rizal Avenue San Agustin Malabon City"
+      },
+      "geo": {
+        "lat": 14.658437,
+        "lng": 120.951687,
+        "plus_code": "7Q62MX52+9M"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Elpidio Erlano",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanbartolome@dioceseofkalookan.ph",
+        "phone": "Tel. 8-283-3512 / 8-281-1266",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/44728"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/44728"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/44728",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-santo-rosario",
+      "slug": "church-of-santo-rosario",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-bartolome",
+      "vicariate_name": "San Bartolome",
+      "name": "Church of Santo Rosario",
+      "alt_name": null,
+      "short_name": "Santo Rosario",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Malabon",
+        "region": "Metro Manila",
+        "formatted": "Don Basilio Bautista Blvd., cor. M. Sioson St. Dampalit, Malabon City"
+      },
+      "geo": {
+        "lat": 14.683688,
+        "lng": 120.942562,
+        "plus_code": "7Q62MWMV+F2"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Martin Guarin",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "storosario@dioceseofkalookan.ph",
+        "phone": "Tel. 8-282-1416",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62196"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62196"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62196",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-the-exaltation-of-the-holy-cross",
+      "slug": "church-of-the-exaltation-of-the-holy-cross",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-bartolome",
+      "vicariate_name": "San Bartolome",
+      "name": "Church of the Exaltation of the Holy Cross",
+      "alt_name": null,
+      "short_name": "Exaltation of the Holy Cross",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Malabon",
+        "region": "Metro Manila",
+        "formatted": "31 A. Gerbacio Street Hulong Duhat Malabon City"
+      },
+      "geo": {
+        "lat": 14.678688,
+        "lng": 120.940438,
+        "plus_code": "7Q62MWHR+F5"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Lauro Toledo",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "exaltationoftheholycross@dioceseofkalookan.ph",
+        "phone": "Tel. 8-352-0182",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62192"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62192"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62192",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-the-immaculate-heart-of-mary",
+      "slug": "church-of-the-immaculate-heart-of-mary",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-roque",
+      "vicariate_name": "San Roque",
+      "name": "Church of the Immaculate Heart of Mary",
+      "alt_name": null,
+      "short_name": "Immaculate Heart of Mary",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Malabon",
+        "region": "Metro Manila",
+        "formatted": "359 M.H Del Pilar St. Maysilo Malabon City"
+      },
+      "geo": {
+        "lat": 14.680813,
+        "lng": 120.961437,
+        "plus_code": "7Q62MXJ6+8H"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Wednesday: 06:00pm",
+          "Friday: 06:00pm",
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 10:30am, 03:30pm, 05:00pm, 06:30pm",
+          "Weekdays: 06:00am"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Larry Frias",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "immaculateheartofmary@dioceseofkalookan.ph",
+        "phone": "Tel. 8-277-2548",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/ihmpmalabon"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62205"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62205"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62205",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=53793",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:shrine-of-the-immaculate-conception",
+      "slug": "shrine-of-the-immaculate-conception",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-bartolome",
+      "vicariate_name": "San Bartolome",
+      "name": "Shrine of the Immaculate Conception",
+      "alt_name": null,
+      "short_name": "Immaculate Conception",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Malabon",
+        "region": "Metro Manila",
+        "formatted": "272 Gen. Luna Street Concepcion Malabon City"
+      },
+      "geo": {
+        "lat": 14.669062,
+        "lng": 120.947187,
+        "plus_code": "7Q62MW9W+JV"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Joey Enriquez",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "immaculateconception@dioceseofkalookan.ph",
+        "phone": "Tel. 8-281-5001 / 8-281-8496",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62193"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62193"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62193",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-san-ildefonso",
+      "slug": "church-of-san-ildefonso",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-jose",
+      "vicariate_name": "San Jose",
+      "name": "Church of San Ildefonso",
+      "alt_name": null,
+      "short_name": "San Ildefonso",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Navotas",
+        "region": "Metro Manila",
+        "formatted": "Estrella St. cor. M. Naval St. Navotas East Navotas City"
+      },
+      "geo": {
+        "lat": 14.655063,
+        "lng": 120.949063,
+        "plus_code": "7Q62MW4X+2J"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Monday: 06:00am",
+          "Tuesday: 06:30am",
+          "Wednesday: 06:30am",
+          "Thursday: 06:30am",
+          "Friday: 06:30am",
+          "Saturday: 06:00am, 06:30pm",
+          "Sunday: 06:00am, 08:00am, 04:00pm, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Amado Gino",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanildefonso@dioceseofkalookan.ph",
+        "phone": "Tel. 8-281-0453",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/sipfamily/"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62200"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62200"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62200",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=128594",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-san-lorenzo-ruiz-and-companion-martyrs",
+      "slug": "church-of-san-lorenzo-ruiz-and-companion-martyrs",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-jose",
+      "vicariate_name": "San Jose",
+      "name": "Church of San Lorenzo Ruiz and Companion Martyrs",
+      "alt_name": null,
+      "short_name": "San Lorenzo Ruiz and Companion Martyrs",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Navotas",
+        "region": "Metro Manila",
+        "formatted": "Phase 1-C, Kaunlaran Village North Bay Boulevard South Navotas City"
+      },
+      "geo": {
+        "lat": 14.644813,
+        "lng": 120.958187,
+        "plus_code": "7Q62JXV5+W7"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 04:00pm, 05:30pm, 07:00pm",
+          "Weekdays: 06:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Allan Lopez, OP",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanlorenzoruizandmartyrs@dioceseofkalookan.ph",
+        "phone": "Tel. 8-351-0886",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/slrcmp"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62198"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62198"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62198",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=128598",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-san-roque",
+      "slug": "church-of-san-roque",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-jose",
+      "vicariate_name": "San Jose",
+      "name": "Church of San Roque",
+      "alt_name": null,
+      "short_name": "San Roque",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Navotas",
+        "region": "Metro Manila",
+        "formatted": "M.Naval St. San Roque Navotas City"
+      },
+      "geo": {
+        "lat": 14.671938,
+        "lng": 120.937938,
+        "plus_code": "7Q62MWCQ+Q5"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Efren Reyes, MJ",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanroque@dioceseofkalookan.ph",
+        "phone": "Tel. 8-282-0052",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62201"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62201"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62201",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-santa-cruz",
+      "slug": "church-of-santa-cruz",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-bartolome",
+      "vicariate_name": "San Bartolome",
+      "name": "Church of Santa Cruz",
+      "alt_name": null,
+      "short_name": "Santa Cruz",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Navotas",
+        "region": "Metro Manila",
+        "formatted": "E. Rodriguez Street Tanza, Navotas"
+      },
+      "geo": {
+        "lat": 14.677063,
+        "lng": 120.935438,
+        "plus_code": "7Q62MWGP+R5"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Romeo Tuazon",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "stacruz@dioceseofkalookan.ph",
+        "phone": "Tel. 8-373-0583",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62195"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/62195"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62195",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:shrine-of-san-jose-de-navotas",
+      "slug": "shrine-of-san-jose-de-navotas",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-jose",
+      "vicariate_name": "San Jose",
+      "name": "Shrine of San Jose de Navotas",
+      "alt_name": null,
+      "short_name": "San Jose de Navotas",
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": "diocesan shrine 2021.05.01",
+      "address": {
+        "city_or_municipality": "Navotas",
+        "region": "Metro Manila",
+        "formatted": "M. Naval St., San Jose Navotas City"
+      },
+      "geo": {
+        "lat": 14.662813,
+        "lng": 120.944812,
+        "plus_code": "7Q62MW7V+4W"
+      },
+      "schedules": {
+        "mass_lines": [
+          "Saturday: 06:00am, 06:00pm",
+          "Sunday: 06:00am, 07:30am, 09:00am, 04:00pm, 05:15pm, 06:30pm",
+          "Weekdays: 06:00am, 06:00pm"
+        ],
+        "mass_languages": [
+          "English"
+        ]
+      },
+      "clergy": {
+        "parish_priest": "Rev. Fr. Rufino Yabut",
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": "sanjosedenavotas@dioceseofkalookan.ph",
+        "phone": "Tel. 8-282-9126",
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {
+          "facebook": "https://www.facebook.com/sanjosedenavotasshrine"
+        }
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/44723"
+      },
+      "source_tier": "tier2_diocesan_directory",
+      "source_tier_label": "Tier 2: Official Diocesan Directory",
+      "verification_status": "verified_diocesan_directory",
+      "field_sources": {
+        "parish_priest": "https://catholink.ph/kalookan/",
+        "office_phone": "https://catholink.ph/kalookan/",
+        "office_email": "https://catholink.ph/kalookan/",
+        "vicariate": "https://gcatholic.org/churches/asia-east/44723"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/44723",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "catholink_ph",
+          "source_name": "Catholink PH Directory",
+          "source_url": "https://catholink.ph/kalookan/",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "masstimes",
+          "source_name": "MassTimes.org",
+          "source_url": "https://masstimes.org/church-information?id=120285",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:chapel-of-st-pancratius",
+      "slug": "chapel-of-st-pancratius",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "our-lady-of-grace",
+      "vicariate_name": "Our Lady of Grace",
+      "name": "Chapel of St. Pancratius",
+      "alt_name": null,
+      "short_name": "St. Pancratius",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Caloocan",
+        "region": "Metro Manila",
+        "formatted": "Caloocan, Metro Manila, Philippines"
+      },
+      "geo": {
+        "lat": 14.636062,
+        "lng": 120.987187,
+        "plus_code": "7Q62JXPP+CV"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/66920"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/66920"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/66920",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-santa-clara",
+      "slug": "church-of-santa-clara",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-jose",
+      "vicariate_name": "San Jose",
+      "name": "Church of Santa Clara",
+      "alt_name": null,
+      "short_name": "Santa Clara",
+      "designation": "Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Malabon",
+        "region": "Metro Manila",
+        "formatted": "Malabon, Metro Manila, Philippines"
+      },
+      "geo": {
+        "lat": 14.652812,
+        "lng": 120.959312,
+        "plus_code": "7Q62MX35+4P"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62199"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/62199"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62199",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "ph:diocese-of-kalookan:church-of-the-sacred-heart-of-jesus-malabon",
+      "slug": "church-of-the-sacred-heart-of-jesus-malabon",
+      "country_iso2": "ph",
+      "jurisdiction_slug": "diocese-of-kalookan",
+      "jurisdiction_name": "Diocese of Kalookan",
+      "ecclesiastical_province_slug": "manila",
+      "ecclesiastical_province_name": "Manila",
+      "vicariate_slug": "san-roque",
+      "vicariate_name": "San Roque",
+      "name": "Church of the Sacred Heart of Jesus",
+      "alt_name": null,
+      "short_name": "Sacred Heart of Jesus",
+      "designation": "Parish, Church",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Malabon",
+        "region": "Metro Manila",
+        "formatted": "Malabon, Metro Manila, Philippines"
+      },
+      "geo": {
+        "lat": 14.661688,
+        "lng": 120.970062,
+        "plus_code": "7Q62MX6C+M2"
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/62204"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": "https://gcatholic.org/churches/asia-east/62204"
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/local/kalo1",
+          "license": "third_party_attribution"
+        },
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/62204",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-springfield-in-illinois",
+    "slug": "diocese-of-springfield-in-illinois",
+    "country_iso2": "us",
+    "name": "Diocese of Springfield in Illinois",
+    "short_name": "Springfield in Illinois",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Chicago",
+    "ecclesiastical_province_slug": "chicago",
+    "parent_archdiocese_slug": "archdiocese-of-chicago",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/spri0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/spri0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-springfield-in-illinois.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "vn",
+  "jurisdiction": {
+    "id": "vn:diocese-of-quy-nhon",
+    "slug": "diocese-of-quy-nhon",
+    "country_iso2": "vn",
+    "name": "Diocese of Quy Nhon",
+    "short_name": "Quy Nhon",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Huê",
+    "ecclesiastical_province_slug": "hue",
+    "parent_archdiocese_slug": "archdiocese-of-hue",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/quyn0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/quyn0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/vn/parishes/diocese-of-quy-nhon.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

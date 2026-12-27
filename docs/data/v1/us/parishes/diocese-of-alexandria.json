@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "us",
+  "jurisdiction": {
+    "id": "us:diocese-of-alexandria",
+    "slug": "diocese-of-alexandria",
+    "country_iso2": "us",
+    "name": "Diocese of Alexandria",
+    "short_name": "Alexandria",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "New Orleans",
+    "ecclesiastical_province_slug": "new-orleans",
+    "parent_archdiocese_slug": "archdiocese-of-new-orleans",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/alex3"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/alex3",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/us/parishes/diocese-of-alexandria.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

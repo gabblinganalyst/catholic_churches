@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "sg",
+  "country_name": "Singapore",
+  "accessed_at": "2026-12-22T07:07:09Z",
+  "total_jurisdictions": 1,
+  "enriched_jurisdictions": 1,
+  "total_parishes": 33,
+  "type_counts": {
+    "archdiocese": 1
+  },
+  "ecclesiastical_provinces": [
+    {
+      "slug": "immediately-subject-to-holy-see",
+      "name": "Immediately Subject to Holy See",
+      "jurisdiction_count": 1,
+      "parish_count": 33
+    }
+  ],
+  "jurisdictions": [
+    {
+      "slug": "archdiocese-of-singapore",
+      "name": "Archdiocese of Singapore",
+      "type": "archdiocese",
+      "type_label": "Archdiocese",
+      "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+      "ecclesiastical_province_name": "Immediately Subject to Holy See",
+      "parent_archdiocese_slug": null,
+      "prelate": null,
+      "official_website": "https://www.catholic.sg/",
+      "social_url": null,
+      "aliases": [
+        "Singapore",
+        "SG"
+      ],
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sing0.htm"
+      },
+      "coverage_status": "enriched_verified",
+      "vicariate_count": 0,
+      "parish_count": 33,
+      "parishes_url": "./data/v1/sg/parishes/archdiocese-of-singapore.json"
+    }
+  ]
+}

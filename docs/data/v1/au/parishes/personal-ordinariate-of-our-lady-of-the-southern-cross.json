@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "au",
+  "jurisdiction": {
+    "id": "au:personal-ordinariate-of-our-lady-of-the-southern-cross",
+    "slug": "personal-ordinariate-of-our-lady-of-the-southern-cross",
+    "country_iso2": "au",
+    "name": "Personal Ordinariate of Our Lady of the Southern Cross",
+    "short_name": "Our Lady of the Southern Cross",
+    "type": "personal_ordinariate",
+    "type_label": "Personal Ordinariate",
+    "rite": "Anglican",
+    "ecclesiastical_province_name": "Immediately Subject to Holy See",
+    "ecclesiastical_province_slug": "immediately-subject-to-holy-see",
+    "parent_archdiocese_slug": null,
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/sout0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/sout0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "backbone_only",
+    "vicariate_count": 0,
+    "parish_count": 0,
+    "parishes_url": "./data/v1/au/parishes/personal-ordinariate-of-our-lady-of-the-southern-cross.json"
+  },
+  "vicariates": [],
+  "parish_count": 0,
+  "parishes": []
+}

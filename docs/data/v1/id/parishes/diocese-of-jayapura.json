@@ -1,0 +1,2280 @@
+{
+  "schema_version": "1.0.0",
+  "country_iso2": "id",
+  "jurisdiction": {
+    "id": "id:diocese-of-jayapura",
+    "slug": "diocese-of-jayapura",
+    "country_iso2": "id",
+    "name": "Diocese of Jayapura",
+    "short_name": "Jayapura",
+    "type": "suffragan_diocese",
+    "type_label": "Diocese",
+    "rite": "Roman",
+    "ecclesiastical_province_name": "Merauke",
+    "ecclesiastical_province_slug": "merauke",
+    "parent_archdiocese_slug": "archdiocese-of-merauke",
+    "prelate": null,
+    "official_website": null,
+    "social_url": null,
+    "aliases": [],
+    "external_ids": {
+      "gcatholic_url": "https://gcatholic.org/dioceses/diocese/jaya0"
+    },
+    "provenance": [
+      {
+        "source_id": "gcatholic",
+        "source_name": "GCatholic.org",
+        "source_url": "https://gcatholic.org/dioceses/diocese/jaya0",
+        "license": "third_party_attribution"
+      }
+    ],
+    "coverage_status": "enriched_verified",
+    "vicariate_count": 0,
+    "parish_count": 32,
+    "parishes_url": "./data/v1/id/parishes/diocese-of-jayapura.json"
+  },
+  "vicariates": [],
+  "parish_count": 32,
+  "parishes": [
+    {
+      "id": "id:diocese-of-jayapura:gereja-bintang-timur",
+      "slug": "gereja-bintang-timur",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Bintang Timur",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Abmisibil",
+        "region": "National Capital Region",
+        "formatted": "Abmisibil, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119894"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119894",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-petrus",
+      "slug": "gereja-santo-petrus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Church of St. Peter",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ampas",
+        "region": "National Capital Region",
+        "formatted": "Ampas, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119881"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119881",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:church-of-gua-maria-sandurun-sanggaria-yaner-fowor",
+      "slug": "church-of-gua-maria-sandurun-sanggaria-yaner-fowor",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Gua Maria Sandurun Sanggaria Yaner Fowor",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Arso",
+        "region": "National Capital Region",
+        "formatted": "Arso, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153006"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153006",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-willibrordus",
+      "slug": "gereja-santo-willibrordus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Willibrordus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Arso Kota",
+        "region": "National Capital Region",
+        "formatted": "Arso Kota, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119876"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119876",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-emanuel",
+      "slug": "gereja-santo-emanuel",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Emanuel",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Elagaima",
+        "region": "National Capital Region",
+        "formatted": "Elagaima, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119885"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119885",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-kristus-penebus",
+      "slug": "gereja-kristus-penebus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Penebus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Hepuba",
+        "region": "National Capital Region",
+        "formatted": "Hepuba, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119884"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119884",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-kristus-bangkit",
+      "slug": "gereja-kristus-bangkit",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Bangkit",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Iwur",
+        "region": "National Capital Region",
+        "formatted": "Iwur, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119892"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119892",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:church-of-gua-maria-buper",
+      "slug": "church-of-gua-maria-buper",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Gua Maria Buper",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jayapura",
+        "region": "National Capital Region",
+        "formatted": "Jayapura, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153004"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153004",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-gembala-baik",
+      "slug": "gereja-gembala-baik",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Gembala Baik",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jayapura",
+        "region": "National Capital Region",
+        "formatted": "Jayapura, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119871"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119871",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-kristus-juru-selamat",
+      "slug": "gereja-kristus-juru-selamat",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Juru Selamat",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jayapura",
+        "region": "National Capital Region",
+        "formatted": "Jayapura, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119870"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119870",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-kristus-terang-dunia",
+      "slug": "gereja-kristus-terang-dunia",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Terang Dunia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jayapura",
+        "region": "National Capital Region",
+        "formatted": "Jayapura, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119872"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119872",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-fransiskus-assisi",
+      "slug": "gereja-santo-fransiskus-assisi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Assisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jayapura",
+        "region": "National Capital Region",
+        "formatted": "Jayapura, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119868"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119868",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-petrus-dan-paulus",
+      "slug": "gereja-santo-petrus-dan-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus dan Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jayapura",
+        "region": "National Capital Region",
+        "formatted": "Jayapura, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119869"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119869",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:katedral-kristus-raja",
+      "slug": "katedral-kristus-raja",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Katedral Kristus Raja",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Cathedral, Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jayapura",
+        "region": "National Capital Region",
+        "formatted": "Jayapura, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia/3539"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia/3539",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:seminari-tinggi-interdiosesan-yerusalem-baru",
+      "slug": "seminari-tinggi-interdiosesan-yerusalem-baru",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Seminari Tinggi Interdiosesan Yerusalem Baru",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Seminary",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Jayapura",
+        "region": "National Capital Region",
+        "formatted": "Jayapura, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/150565"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/150565",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-stefanus",
+      "slug": "gereja-santo-stefanus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Stefanus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Kimbim",
+        "region": "National Capital Region",
+        "formatted": "Kimbim, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119886"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119886",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-roh-kudus",
+      "slug": "gereja-roh-kudus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Roh Kudus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Mabilabol",
+        "region": "National Capital Region",
+        "formatted": "Mabilabol, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119891"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119891",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-fransiskus-asisi",
+      "slug": "gereja-santo-fransiskus-asisi",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Fransiskus Asisi",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Musatfak",
+        "region": "National Capital Region",
+        "formatted": "Musatfak, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119887"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119887",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-petrus-oklip",
+      "slug": "gereja-santo-petrus-oklip",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Petrus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Oklip",
+        "region": "National Capital Region",
+        "formatted": "Oklip, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119893"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119893",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:church-of-gua-maria-sibil-buk",
+      "slug": "church-of-gua-maria-sibil-buk",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Church of Gua Maria Sibil Buk",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Shrine",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Oksibil",
+        "region": "National Capital Region",
+        "formatted": "Oksibil, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/153005"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/153005",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-bunda-maria",
+      "slug": "gereja-bunda-maria",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Bunda Maria",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pikhe",
+        "region": "National Capital Region",
+        "formatted": "Pikhe, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119890"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119890",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-kristus-gembala-kita",
+      "slug": "gereja-kristus-gembala-kita",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Gembala Kita",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Pugima",
+        "region": "National Capital Region",
+        "formatted": "Pugima, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119889"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119889",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-antonius",
+      "slug": "gereja-santo-antonius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Antonius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sarmi",
+        "region": "National Capital Region",
+        "formatted": "Sarmi, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119875"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119875",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-sang-penebus",
+      "slug": "gereja-sang-penebus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Sang Penebus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Sentani",
+        "region": "National Capital Region",
+        "formatted": "Sentani, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119873"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119873",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-sang-penabur",
+      "slug": "gereja-sang-penabur",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Sang Penabur",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Skanto",
+        "region": "National Capital Region",
+        "formatted": "Skanto, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119877"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119877",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santa-clara",
+      "slug": "gereja-santa-clara",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Clara",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Tajah Lereh",
+        "region": "National Capital Region",
+        "formatted": "Tajah Lereh, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119874"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119874",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-bonifasius",
+      "slug": "gereja-santo-bonifasius",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Bonifasius",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Ubrub",
+        "region": "National Capital Region",
+        "formatted": "Ubrub, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119879"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119879",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-kristus-jaya",
+      "slug": "gereja-kristus-jaya",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Jaya",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Wamena",
+        "region": "National Capital Region",
+        "formatted": "Wamena, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119882"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119882",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-mikael",
+      "slug": "gereja-santo-mikael",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Mikael",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Waris",
+        "region": "National Capital Region",
+        "formatted": "Waris, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119880"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119880",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santo-paulus",
+      "slug": "gereja-santo-paulus",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santo Paulus",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Welesi",
+        "region": "National Capital Region",
+        "formatted": "Welesi, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119883"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119883",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-kristus-terang-dunia-yiwika",
+      "slug": "gereja-kristus-terang-dunia-yiwika",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Kristus Terang Dunia",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Yiwika",
+        "region": "National Capital Region",
+        "formatted": "Yiwika, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119888"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119888",
+          "license": "third_party_attribution"
+        }
+      ]
+    },
+    {
+      "id": "id:diocese-of-jayapura:gereja-santa-maria-bunda-allah",
+      "slug": "gereja-santa-maria-bunda-allah",
+      "country_iso2": "id",
+      "jurisdiction_slug": "diocese-of-jayapura",
+      "jurisdiction_name": "Diocese of Jayapura",
+      "ecclesiastical_province_slug": "merauke",
+      "ecclesiastical_province_name": "Merauke",
+      "vicariate_slug": null,
+      "vicariate_name": null,
+      "name": "Gereja Santa Maria Bunda Allah",
+      "alt_name": null,
+      "short_name": null,
+      "designation": "Parish",
+      "rite": "Roman (Latin)",
+      "history": null,
+      "address": {
+        "city_or_municipality": "Yuruf",
+        "region": "National Capital Region",
+        "formatted": "Yuruf, National Capital Region, Indonesia"
+      },
+      "geo": {
+        "lat": null,
+        "lng": null,
+        "plus_code": null
+      },
+      "schedules": {
+        "mass_lines": [],
+        "mass_languages": []
+      },
+      "clergy": {
+        "parish_priest": null,
+        "assistant_priests": null,
+        "parish_priest_email": null,
+        "parish_priest_phone": null
+      },
+      "office": {
+        "hours": null,
+        "email": null,
+        "phone": null,
+        "clerk": null
+      },
+      "digital": {
+        "homepage_url": null,
+        "newsletter_url": null,
+        "events_url": null,
+        "rss_url": null,
+        "socials": {}
+      },
+      "external_ids": {
+        "gcatholic_url": "https://gcatholic.org/churches/asia-east/119878"
+      },
+      "source_tier": "tier3_gcatholic_catalog",
+      "source_tier_label": "Tier 3: GCatholic.org",
+      "verification_status": "verified_gcatholic_catalog",
+      "field_sources": {
+        "parish_priest": null,
+        "office_phone": null,
+        "office_email": null,
+        "vicariate": null
+      },
+      "provenance": [
+        {
+          "source_id": "gcatholic",
+          "source_name": "GCatholic.org",
+          "source_url": "https://gcatholic.org/churches/asia-east/119878",
+          "license": "third_party_attribution"
+        }
+      ]
+    }
+  ]
+}
